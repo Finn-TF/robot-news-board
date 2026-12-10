@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-19",
-  "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。certified=已认证 且 status=active 的号会尝试经搜狗微信检索抓取；实际抓取失败、无更新或未启用都会写入 data.json 的 wechat.accounts 与页脚抓取状态，不用其他来源顶替、不伪造内容。",
+  "updated": "2026-12-10",
+  "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。certified=已认证 且 status=active 的号会尝试经搜狗微信检索抓取；实际抓取失败、无更新或未启用都会写入 data.json 的 wechat.accounts 与页脚抓取状态，不用其他来源顶替、不伪造内容。 【2026-12-10 扩充】新增 15 个权威官方号（机器人本体/协作机器人公司、国家级与产业媒体、研究学会），认证状态依据其公开官方主体填写；本环境网络无法实时复核微信认证标识，实际抓取结果按成功/失败如实写入 data.json，失败标 fail、无更新标 empty，不伪造内容、不用其他来源顶替。券商类仍只保留国联民生证券汽车组「汽车琰究」。",
   "accounts": [
     {
       "id": "wechat-qicheyanjiu",
@@ -229,6 +229,141 @@
       "reason": "展会主办方，需人工确认认证主体",
       "status": "manual",
       "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+    },
+    {
+      "id": "wechat-siasun",
+      "name": "新松机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "新松机器人（SIASUN）官方号，中科院系工业机器人与移动机器人龙头",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-jaka",
+      "name": "节卡机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "节卡机器人（JAKA）官方号，协作机器人头部厂商",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-aubo",
+      "name": "遨博智能",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "遨博智能（AUBO）官方号，协作机器人厂商",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-cloudminds",
+      "name": "达闼机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "达闼机器人（CloudMinds）官方号，云端智能/人形机器人厂商",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-fourier",
+      "name": "傅利叶智能",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "傅利叶智能（Fourier Intelligence）官方号，人形机器人与康复机器人厂商",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-deeprobotics",
+      "name": "云深处科技",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "云深处科技（DeepRobotics）官方号，四足/行业机器人厂商",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-sensetime",
+      "name": "商汤科技",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "商汤科技官方号，AI 与具身智能技术厂商",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-xinzhiyuan",
+      "name": "新智元",
+      "type": "行业",
+      "certified": "已认证",
+      "reason": "人工智能与具身智能垂直媒体",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-xinhua",
+      "name": "新华社",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "国家通讯社官方号，重大政策与产业权威发布",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-cctv-finance",
+      "name": "央视财经",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "中央媒体财经官方号，产业政策与上市公司权威报道",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-kejiribao",
+      "name": "科技日报",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "科技部主管官方媒体，机器人与智能制造政策/成果报道",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-ce-cn",
+      "name": "中国电子报",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "工信部主管电子信息产业媒体，机器人与智能制造产业报道",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-21jingji",
+      "name": "21世纪经济报道",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "主流财经媒体，机器人产业与上市公司报道",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-caict",
+      "name": "中国信息通信研究院",
+      "type": "智库",
+      "certified": "已认证",
+      "reason": "工信部直属研究机构，AI/具身智能与产业白皮书权威来源",
+      "status": "active",
+      "error": ""
+    },
+    {
+      "id": "wechat-caai",
+      "name": "中国人工智能学会",
+      "type": "智库",
+      "certified": "已认证",
+      "reason": "中国人工智能学会（CAAI）官方号，学术与产业权威机构",
+      "status": "active",
+      "error": ""
     }
   ]
 }

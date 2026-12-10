@@ -15,7 +15,7 @@ if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
 }
 $remotes = @(git remote)
 if (-not ($remotes -contains "origin")) {
-    Write-Host "还没有配置远程仓库 origin。请先按 README 的「部署到 GitHub Pages」建仓并 push 一次。" -ForegroundColor Yellow
+    Write-Host "还没有配置远程仓库 origin。请先按 README 顶部「迁移到新的 Git 远端」配置 origin 并 push 一次。" -ForegroundColor Yellow
     exit 1
 }
 if (-not (git config user.name) -or -not (git config user.email)) {

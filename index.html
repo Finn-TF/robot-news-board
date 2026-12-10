@@ -34,6 +34,8 @@ a{color:inherit;text-decoration:none}
 .head-tools{margin-left:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .arch{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;color:var(--ink3)}
 .arch select{font:inherit;font-size:11.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 8px;max-width:190px}
+.poster-entry{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:#7a5a1c;background:#fffaf0;border:1px solid #eadcbf;border-radius:999px;padding:5px 12px;white-space:nowrap}
+.poster-entry:hover{border-color:#d6c39a;background:#fff6e3;color:#5f4311}
 .pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11px;font-weight:600;color:var(--ink2);background:#fff;white-space:nowrap}
 .pill i{width:6px;height:6px;border-radius:50%;background:var(--green);display:block}
 .pill.warn{border-color:#f3d7c9;color:var(--accent);background:var(--accent-soft)}
@@ -291,6 +293,7 @@ details[open] summary:before{content:"−"}
       <span class="dot"></span>
       <span id="updateLabel">数据更新 —</span>
       <div class="head-tools">
+        <a class="poster-entry" href="posters.html">海报画报</a>
         <label class="arch">往期
           <select id="archSelect" aria-label="选择往期日报"></select>
         </label>
