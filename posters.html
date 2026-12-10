@@ -216,7 +216,7 @@ footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:va
         });
       }
     }
-    $("latestText").textContent=(state.kind==="daily"?"最新每日版 ":"最新每周版 ")+(it.label||it.key);
+    $("latestText").textContent=(state.kind==="daily"?"当前每日版 ":"当前每周版 ")+(it.label||it.key);
   }
 
   var tabs=document.querySelectorAll(".tab");
