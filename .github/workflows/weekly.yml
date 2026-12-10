@@ -1,0 +1,83 @@
+name: 每周日生成科技风周报画报
+
+# 北京时间每周日 09:40 = UTC 周日 01:40（GitHub cron 只认 UTC）
+# 排在每天 09:00 的正式日报之后，确保当周最后一天（周日）的归档已生成，
+# 再汇总最近一个完整自然周（周一至周日）出三张一套的科技风周报。
+on:
+  schedule:
+    - cron: "40 1 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装周报依赖（Pillow + 中文字体）
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          python -m pip install --upgrade Pillow
+
+      - name: 生成当日日报以补齐当周归档
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        # 周日前一天的数据可能来自常规抓取而非正式日报；这里补跑一次正式日报，
+        # 保证周日这一期 top_news / 主线 / 上市公司字段齐全，周报内容完整。
+        run: python fetch_news.py --daily --max 60 --per-source 16
+
+      - name: 生成科技风每周画报（3 张）
+        # --weekly 只汇总 archive/ 中最近一个完整自然周，不生成每日海报。
+        run: python make_posters.py --weekly
+
+      - name: 提交周报画报
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json data.js archive posters
+          if git diff --cached --quiet; then
+            echo "周报无变化，跳过提交"
+          else
+            git commit -m "chore: 机器人产业科技风周报（$(date -u +'%Y-%m-%d') UTC）"
+            git push
+          fi
+
+  deploy:
+    needs: weekly
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 准备静态站点文件
+        run: |
+          mkdir -p _site
+          cp index.html posters.html data.json data.js _site/
+          if [ -d archive ]; then cp -r archive _site/; fi
+          if [ -d posters ]; then cp -r posters _site/; fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

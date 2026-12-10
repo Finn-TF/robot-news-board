@@ -2,6 +2,7 @@ name: 每日 9 点生成日报
 
 # 北京时间每天 09:00 = UTC 01:00（GitHub cron 只认 UTC）
 # 这里只负责“正式日报”：拉取最新候选池 → DeepSeek 排序/撰写 → 归档当日一期 → 发布
+# 每日画报已取消；科技风每周画报由 weekly.yml 在每周日单独生成。
 on:
   schedule:
     - cron: "0 1 * * *"
@@ -29,12 +30,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 安装海报依赖（Pillow + 中文字体）
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk
-          python -m pip install --upgrade Pillow
-
       - name: 生成当日日报（DeepSeek，失败自动降级规则式）
         env:
           # 在仓库 Settings → Secrets and variables → Actions 配置；
@@ -58,16 +53,12 @@ jobs:
           assert age < 45, "日报数据不是本轮新抓的，停止发布"
           PY
 
-      - name: 生成每日 / 每周海报
-        # 每日版取 data.json 最新一期；每周版汇总 archive/ 中最近一个完整自然周。
-        # 海报只读仓库数据，不联网；失败会让本轮任务标红，便于及时发现。
-        run: python make_posters.py --all
-
-      - name: 提交日报、归档与海报
+      - name: 提交日报与归档
+        # 每日画报已取消；每周画报由 weekly.yml 在每周日单独生成。
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json data.js archive posters
+          git add data.json data.js archive
           if git diff --cached --quiet; then
             echo "日报无变化，跳过提交"
           else

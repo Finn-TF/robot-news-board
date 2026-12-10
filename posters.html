@@ -3,68 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>海报画报 · 机器人产业日报</title>
+<meta name="theme-color" content="#050c1c">
+<title>每周画报 · 机器人产业周报</title>
 <style>
 :root{
-  --paper:#ffffff;--ink:#0c0e11;--ink2:#464c55;--ink3:#8c929a;
-  --line:#e7e9ec;--line2:#f2f3f5;--bg2:#fafbfc;
-  --accent:#e8401f;--accent-soft:#fff1ec;--blue:#0b57d0;--blue-soft:#eef3fe;
-  --gold:#bc9653;--gold-soft:#f7f0e2;--navy:#0b2340;
+  --bg:#050c1c;--bg2:#0a1a33;--panel:#0c1e3a;--panel2:#102744;
+  --ink:#eaf6ff;--ink2:#9fb8d0;--ink3:#6c88a6;
+  --line:#1b3a5c;--line2:#15304d;
+  --cyan:#22e0ff;--cyan-soft:rgba(34,224,255,.10);--blue:#347cff;
+  --gold:#ffc45c;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.62;-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(1200px 600px at 50% -10%,#0e2b4d 0%,var(--bg) 55%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.62;-webkit-font-smoothing:antialiased;min-height:100vh}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:22px 22px 64px}
-.head{padding-bottom:16px;border-bottom:2px solid var(--ink)}
-.kicker{font-size:11px;letter-spacing:1.4px;color:var(--accent);font-weight:700;text-transform:uppercase}
-.head h1{margin:8px 0 0;font-size:30px;line-height:1.12;letter-spacing:-1px;font-weight:800}
-.head-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:9px;font-size:12.5px;color:var(--ink2)}
-.head-row .dot{width:3px;height:3px;border-radius:50%;background:#c3c8ce}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 22px 64px}
+.head{padding-bottom:18px;border-bottom:1px solid var(--line);position:relative}
+.head:after{content:"";position:absolute;left:0;bottom:-1px;width:120px;height:2px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.kicker{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:700;text-transform:uppercase}
+.head h1{margin:9px 0 0;font-size:32px;line-height:1.12;letter-spacing:-1px;font-weight:800;text-shadow:0 0 22px rgba(34,224,255,.28)}
+.head h1 span{font-size:12px;font-weight:700;color:var(--cyan);letter-spacing:2px;vertical-align:middle}
+.head-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--ink2)}
+.head-row .dot{width:3px;height:3px;border-radius:50%;background:var(--line)}
 .head-row .spacer{margin-left:auto}
-.back{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:650;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff}
-.back:hover{border-color:#cfd4da;color:var(--ink)}
-.note{margin:16px 0 4px;padding:11px 14px;border:1px solid var(--line);background:var(--bg2);border-radius:9px;font-size:12px;color:var(--ink2);line-height:1.7}
-.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:18px 0 10px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:650;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--panel)}
+.back:hover{border-color:var(--cyan);color:var(--cyan)}
+.note{margin:18px 0 4px;padding:12px 15px;border:1px solid var(--line);border-left:3px solid var(--cyan);background:var(--panel);border-radius:9px;font-size:12px;color:var(--ink2);line-height:1.7}
+.note b{color:var(--cyan)}
+.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:20px 0 10px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tab{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink2);font:inherit;font-size:12.5px;font-weight:600;padding:7px 16px;border-radius:999px;cursor:pointer}
-.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--ink2);font:inherit;font-size:12.5px;font-weight:600;padding:7px 16px;border-radius:999px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--cyan);border-color:var(--cyan);color:#04121f;box-shadow:0 0 16px rgba(34,224,255,.45)}
 .sel{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--ink3)}
-.sel select{font:inherit;font-size:11.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 9px;max-width:260px}
-.hero{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:stretch;border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(180deg,#fffdf8,#fff)}
-.cover{display:block;border-radius:10px;overflow:hidden;border:1px solid #eee6d6;background:#f7f3ea;box-shadow:0 6px 24px rgba(30,40,60,.10)}
+.sel select{font:inherit;font-size:11.5px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 9px;max-width:260px}
+.hero{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:stretch;border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(180deg,var(--panel),var(--bg2))}
+.cover{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#050c1c;box-shadow:0 6px 30px rgba(0,180,255,.14)}
 .cover img{display:block;width:100%;height:auto}
 .hero-main{display:flex;flex-direction:column;min-width:0}
-.kind{font-size:10.5px;font-weight:800;letter-spacing:1.2px;color:var(--gold);text-transform:uppercase}
+.kind{font-size:10.5px;font-weight:800;letter-spacing:1.6px;color:var(--cyan);text-transform:uppercase}
 .hero h2{margin:7px 0 0;font-size:23px;line-height:1.35;letter-spacing:-.4px;font-weight:800}
 .hero .range{font-size:12px;color:var(--ink3);margin-top:6px}
 .hero p.sum{margin:12px 0 0;font-size:13.5px;line-height:1.75;color:var(--ink2);max-width:640px}
 .stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:11.5px;color:var(--ink3)}
-.stats b{font-family:"SFMono-Regular",Consolas,Menlo,monospace;color:var(--ink);font-size:14px;margin-right:3px}
+.stats b{font-family:"SFMono-Regular",Consolas,Menlo,monospace;color:var(--cyan);font-size:14px;margin-right:3px}
 .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:18px}
-.btn{appearance:none;display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:12.5px;font-weight:650;border-radius:9px;padding:9px 15px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer}
-.btn:hover{border-color:#cfd4da;color:var(--ink)}
-.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
-.btn.primary:hover{background:#153a63}
+.btn{appearance:none;display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:12.5px;font-weight:650;border-radius:9px;padding:9px 15px;border:1px solid var(--line);background:var(--panel);color:var(--ink2);cursor:pointer}
+.btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#04121f;box-shadow:0 0 18px rgba(34,224,255,.35)}
+.btn.primary:hover{background:#67ecff}
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.thumb{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.thumb .im{display:block;background:#f7f3ea;position:relative;overflow:hidden}
+.thumb{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
+.thumb .im{display:block;background:#050c1c;position:relative;overflow:hidden}
 .thumb .im img{display:block;width:100%;height:230px;object-fit:cover;object-position:top center}
-.thumb .im:hover img{opacity:.94}
-.thumb .cap{padding:10px 12px;font-size:12px;font-weight:650;color:var(--ink2);border-top:1px solid var(--line2)}
+.thumb .im:hover img{opacity:.9}
+.thumb .cap{padding:10px 12px;font-size:12px;font-weight:650;color:var(--ink);border-top:1px solid var(--line2)}
 .thumb .cap span{display:block;font-weight:400;font-size:11px;color:var(--ink3);margin-top:2px}
 .history{margin-top:26px}
-.history h3{margin:0 0 10px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink2)}
+.history h3{margin:0 0 10px;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--cyan)}
 .hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.hcard{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;transition:.15s}
-.hcard:hover{border-color:#d6c8ac;box-shadow:0 4px 16px rgba(30,40,60,.06)}
+.hcard{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);transition:.15s}
+.hcard:hover{border-color:var(--cyan);box-shadow:0 4px 18px rgba(0,180,255,.14)}
 .hcard img{display:block;width:100%;height:210px;object-fit:cover;object-position:top}
-.hcard .t{padding:8px 10px;font-size:11.5px;font-weight:650;color:var(--ink2)}
+.hcard .t{padding:8px 10px;font-size:11.5px;font-weight:650;color:var(--ink)}
 .hcard .d{padding:0 10px 9px;font-size:10.5px;color:var(--ink3)}
 .empty{padding:50px 20px;text-align:center;color:var(--ink3);border:1px dashed var(--line);border-radius:14px;margin-top:16px}
 .empty b{display:block;color:var(--ink2);font-size:15px;margin-bottom:6px}
-footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:var(--ink3);font-size:11.5px;line-height:1.75}
+footer{margin-top:38px;border-top:1px solid var(--line);padding-top:15px;color:var(--ink3);font-size:11.5px;line-height:1.75}
 @media (max-width:760px){
   .wrap{padding:16px 15px 52px}
   .head h1{font-size:24px}
@@ -81,9 +85,9 @@ footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:va
 <div class="wrap">
   <header class="head">
     <div class="kicker">国联民生研究所 · 汽车组 · 机器人产业研究</div>
-    <h1>海报画报 <span style="font-size:13px;font-weight:600;color:var(--accent)">每日 / 每周</span></h1>
+    <h1>每周画报 <span>WEEKLY INSIGHT</span></h1>
     <div class="head-row">
-      <span>机器人产业日报</span><span class="dot"></span>
+      <span>机器人产业周报</span><span class="dot"></span>
       <span id="latestText">加载中…</span>
       <span class="spacer"></span>
       <a class="back" href="index.html">← 返回日报</a>
@@ -91,14 +95,13 @@ footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:va
   </header>
 
   <div class="note">
-    海报由仓库内的真实数据自动生成：每日版取 <b>data.json</b> 最新一期，每周版汇总 <b>archive/</b> 中最近一个完整自然周（周一至周日）。
-    图片可直接点开查看，也可用「保存图片」下载；新一天的数据跑完后会自动更新。
+    每周日自动汇总 archive/ 中最近一个完整自然周（周一至周日）的真实数据，生成三张一套的科技风周报：<b>封面 → 一周要闻 → 本周数据</b>。
+    主视觉为具身智能人形机器人。图片可点开看大图、右键或长按保存。
   </div>
 
   <div class="toolbar">
     <div class="tabs" role="tablist" aria-label="海报类型">
-      <button class="tab" role="tab" data-kind="daily" aria-selected="true">每日画报</button>
-      <button class="tab" role="tab" data-kind="weekly" aria-selected="false">每周画报</button>
+      <button class="tab" role="tab" data-kind="weekly" aria-selected="true">每周画报</button>
     </div>
     <label class="sel">往期
       <select id="histSelect" aria-label="选择往期海报"></select>
@@ -108,7 +111,7 @@ footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:va
   <div id="content"></div>
 
   <footer>
-    <div>海报版式：封面 → 看点 / 要闻 → 数据映射，配色沿用深海军蓝 + 淡金，正文只写结论与事实。</div>
+    <div>每周画报版式：封面（具身智能机器人主视觉）→ 一周要闻 → 本周数据，深空蓝底 + 青色辉光的科技风格，正文只写结论与事实。</div>
     <div>数据口径：公开 RSS、定向检索、大厂官方博客与已认证公众号白名单；海报中的重点、公司与信号均来自对应日期的 <b>data.json</b> / <b>archive</b>，不额外编造。</div>
     <div style="margin-top:6px">本资料仅供交流参考，不构成投资建议。</div>
   </footer>
@@ -119,7 +122,7 @@ footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:va
 (function(){
   "use strict";
   var MANIFEST = window.ROBOT_POSTERS || {daily:[],weekly:[],latest_daily:"",latest_weekly:""};
-  var state = {kind:"daily", key:""};
+  var state = {kind:"weekly", key:""};
   var $ = function(id){ return document.getElementById(id); };
   var esc = function(s){
     return String(s==null?"":s).replace(/[&<>"']/g, function(c){
@@ -167,7 +170,7 @@ footer{margin-top:38px;border-top:2px solid var(--ink);padding-top:15px;color:va
     var it=find(state.kind,state.key);
     var root=$("content");
     if(!it){
-      root.innerHTML='<div class="empty"><b>还没有生成海报</b>运行 <code>python make_posters.py --all</code>，或等下一次每日抓取任务完成后刷新本页。</div>';
+      root.innerHTML='<div class="empty"><b>还没有生成周报</b>运行 <code>python make_posters.py --weekly</code>，或等本周日定时任务完成后刷新本页。</div>';
       $("latestText").textContent="暂无海报";
       return;
     }
