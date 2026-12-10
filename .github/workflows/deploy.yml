@@ -30,6 +30,8 @@ jobs:
           if [ -d archive ]; then cp -r archive _site/; fi
           # 每日 / 每周海报（若存在）
           if [ -d posters ]; then cp -r posters _site/; fi
+          # 周报主视觉素材（具身智能机器人图）
+          if [ -d assets ]; then cp -r assets _site/; fi
           ls -lh _site
 
       - uses: actions/upload-pages-artifact@v3
