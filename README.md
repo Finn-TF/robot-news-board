@@ -1,9 +1,94 @@
 # 机器人产业日报 · 国联民生研究所汽车组
 
-面向客户的机器人产业日报产品（静态页面）：首屏是成品日报，固定结构为**今日主线 → 关键变化（近 3 天）→ 利好利空判断（按产业链环节）→ 受影响的中国上市公司 → 重点新闻 TOP 3–5 → 值得跟踪的信号 → 四板块详情**，下方保留国内新闻、海外新闻、机器人大厂、近期段子四个分类详表，支持搜索、时间与公司筛选、多方来源核对。
+面向客户的机器人产业日报产品（静态页面）：首屏是成品日报，固定结构为**今日主线 → 关键变化（近 3 天）→ 利好利空判断（按产业链环节）→ 受影响的中国上市公司 → 重点新闻 TOP 3–5 → 值得跟踪的信号 → 四板块详情**，下方保留国内新闻、海外新闻、机器人大厂、近期段子四个分类详表，支持搜索、时间与公司筛选、多方来源核对。页面右上角新增「海报画报」入口，提供每日 / 每周两套可保存的图片海报。
 
-- 线上地址：<https://finn-tf.github.io/robot-news-board/>（仓库 <https://github.com/Finn-TF/robot-news-board>）
-- 技术栈：纯静态 HTML + Python 标准库脚本，无需构建、无外部依赖。
+- 原线上地址：<https://finn-tf.github.io/robot-news-board/>（原仓库 <https://github.com/Finn-TF/robot-news-board>）
+- 本目录是面向迁移整理的自洽 Git 仓库：源码、数据、公众号白名单、抓取脚本、海报生成脚本、定时 workflow 与已生成海报都在仓库内，**不依赖旧环境的绝对路径或本地凭据**。
+- 技术栈：纯静态 HTML + Python 标准库脚本（海报渲染额外依赖 Pillow 与 Noto CJK 字体），无需构建。
+
+## 迁移到新的 Git 远端（workbuddy）
+
+### 1. 换远端并推送
+
+```bash
+# 查看当前远端（迁移快照已移除旧 origin）
+git remote -v
+
+# 方式 A：直接改 origin
+git remote set-url origin <新仓库地址>
+git push -u origin main
+
+# 方式 B：保留 origin，另加一个 workbuddy 远端
+git remote add workbuddy <新仓库地址>
+git push -u workbuddy main
+```
+
+本包是**单次提交的迁移快照**（不携带旧仓库的大量自动更新历史），可直接 `git push` 到新平台；旧历史仍保留在原 GitHub 仓库，不影响使用。
+
+### 2. 需要按新平台修改的路径 / 密钥 / 账号
+
+| 项目 | 位置 | 迁移时要做什么 |
+| --- | --- | --- |
+| Git 远端 | `git remote -v` | 改成 workbuddy 提供的新仓库地址；不要继续推到旧仓库 |
+| DeepSeek Key（可选） | 仓库 Secret `DEEPSEEK_API_KEY` | 新平台 Actions/CI 的 Secret 里重新建同名变量；不配也能跑，日报自动降级为规则式 |
+| DeepSeek 接口 | `config.json` → `llm.base_url` / `model` / `api_key_env` | 换供应商时改这三项；`enabled` 为 `true` 时必须有对应 Secret，否则自动降级 |
+| 静态站点发布 | `.github/workflows/*.yml` 的 `deploy` job | 新平台若不是 GitHub Pages，按平台方式托管 `_site/`（目录内是 `index.html`、`posters.html`、`data.*`、`archive/`、`posters/`） |
+| 站点域名 / 仓库地址 | `README.md` 顶部、本节的占位符 | 换成新平台的访问地址；页面代码里没有硬编码域名 |
+| Actions 权限 | 仓库 Settings → Actions → Workflow permissions | 需要 `contents: write`（提交数据/海报）与 Pages 发布权限；新平台若用别的 CI，按等价权限配置 |
+| 公众号白名单 | `wechat_sources.json`、`wechat_articles.json` | **不需要改**，是内容来源配置，不含账号密码；如需增删号直接编辑这两个文件 |
+| 段子内容 | `data.json` → `boards.jokes.items` | 手动维护，不随迁移变化 |
+
+仓库内所有脚本通过 `os.path.dirname(os.path.abspath(__file__))` 定位文件，**没有 `/Users/...`、`C:\...` 之类的绝对路径**；除可选的 DeepSeek Key 外不读取任何本机凭据。
+
+### 3. 每天怎么跑
+
+**方式 A：平台支持 GitHub Actions（推荐）**
+
+直接沿用 `.github/workflows/`：
+
+- `morning.yml`：每天 UTC 00:50（北京 08:50）全量抓取；
+- `daily.yml`：每天 UTC 01:00（北京 09:00）生成正式日报 → 生成每日/每周海报 → 提交 → 发布；
+- `fetch.yml`：每 30 分钟抓取并发布（不生成海报，沿用最近一次海报）；
+- `deploy.yml`：push 到 `main` 后发布静态站点。
+
+**方式 B：普通服务器 cron**
+
+```cron
+# 北京 08:50 早间抓取
+50 0 * * * cd /path/to/robot-news-board && python3 fetch_news.py --max 60 --per-source 16
+# 北京 09:00 正式日报 + 海报
+0 1 * * * cd /path/to/robot-news-board && python3 fetch_news.py --daily --max 60 --per-source 16 && python3 make_posters.py --all
+```
+
+**方式 C：常驻进程**
+
+```bash
+python3 fetch_news.py --daemon          # 按 config.json 的 interval_minutes 循环抓取
+# 另开一个每日定时任务生成海报：
+python3 make_posters.py --all
+```
+
+依赖（只需装一次）：
+
+```bash
+python3 -m pip install Pillow
+sudo apt-get install -y fonts-noto-cjk    # Ubuntu/Debian；其余系统装任意 Noto Sans/Serif CJK
+```
+
+没有 Pillow 或中文字体时，抓取与页面仍正常，只有海报生成会失败并在日志中明确报错。
+
+### 4. 海报在哪取
+
+| 产物 | 路径 |
+| --- | --- |
+| 每日封面 | `posters/daily/YYYY-MM-DD/01-cover.png` |
+| 每日看点 | `posters/daily/YYYY-MM-DD/02-highlights.png` |
+| 每日数据 | `posters/daily/YYYY-MM-DD/03-market.png` |
+| 每周封面 / 要闻 / 数据 | `posters/weekly/YYYY-Www/01-cover.png`、`02-highlights.png`、`03-market.png` |
+| 海报索引 | `posters/manifest.json`、`posters/manifest.js` |
+| 在线浏览 | 站点根目录的 `posters.html`（日报页右上角「海报画报」入口） |
+
+每期海报目录下还有 `meta.json`（日期、摘要、板块条数、图片清单）；`posters.html` 读取 `manifest.js`，按每日/每周分组展示封面、三张正文图、往期切换与「保存图片」。
 
 ## 日报是怎么生成的
 
@@ -24,6 +109,30 @@
 
 日报写入 `data.json` 的 `report` 字段，页面直接渲染。
 
+## 海报画报（每日 / 每周）
+
+海报由 `make_posters.py` 用仓库内的真实数据离线渲染，**不联网、不调用模型、不额外编造内容**。每期是一套 3 张的组合：
+
+1. **封面**：品牌、期号/日期区间、今日主线（周报为本周焦点）、4 条看点；
+2. **看点**：每日版为「今日主线 + 重点新闻 TOP 3–5 + 关键变化 + 跟踪信号」，每周版为「本周主线 + 一周要闻」；
+3. **数据**：板块分布、产业链环节、利好利空方向、受影响上市公司；每周版另有 7 天入库柱状图与本周累计。
+
+- **每日版**：取 `data.json` 最新一期 `report`，输出到 `posters/daily/YYYY-MM-DD/`；
+- **每周版**：汇总 `archive/YYYY-MM-DD.json` 中**最近一个完整自然周（周一至周日）**，输出到 `posters/weekly/YYYY-Www/`；每天运行会按同一周重算一次，结果稳定，不会出现半天半周的海报；
+- **视觉**：参照公众号「周报封面」方向——米白纸面、深海军蓝 + 淡金、衬线大标题、细金线、编号看点、线描机器人主视觉；不依赖任何外部图片素材；
+- **索引**：自动生成 `posters/manifest.json` 与 `posters/manifest.js`，`posters.html` 直接读取，支持每日/每周切换、往期浏览、查看大图与保存。
+
+生成命令：
+
+```bash
+python make_posters.py --all                 # 每日 + 每周（默认按 data.json 日期）
+python make_posters.py --daily               # 只生成每日
+python make_posters.py --weekly              # 只生成每周
+python make_posters.py --date 2026-11-23     # 指定基准日期
+```
+
+`daily.yml` 在每天 9:00 生成日报后会自动执行 `python make_posters.py --all`，并随数据一起提交、发布；无需手动操作。30 分钟的常规抓取不重算海报，只沿用最近一次结果，避免无意义地反复写图。
+
 ## 时间安排
 
 | 任务 | 频率 | 北京时间 | GitHub cron（UTC） | 是否会调用 DeepSeek |
@@ -31,10 +140,12 @@
 | 常规抓取（`fetch.yml`） | 每 30 分钟 | 每小时 00 / 30 分（09:00 那轮跳过） | `*/30 * * * *` | 否，只更新列表与规则式日报 |
 | 早间抓取（`morning.yml`） | 每天一次 | 08:50 | `50 0 * * *` | 否，只刷新数据 |
 | 正式日报（`daily.yml`） | 每天一次 | 09:00 | `0 1 * * *` | 是（有 key 时），失败自动降级 |
+| 海报生成（`daily.yml` 内） | 每天一次 | 09:00 日报后 | 同上 | 否，只读数据渲染 |
 
 - GitHub Actions 的 cron **只认 UTC**；北京时间 08:50 = UTC 00:50，09:00 = UTC 01:00。
 - **08:50 早间抓取**：刷新全部网页/检索通道、公众号白名单和「汽车琰究」文章栏（`wechat_articles.json`），不调用模型，只把最新数据写回 `data.json` 与当日归档。
 - **09:00 正式日报**：`--daily` 内部会**重新执行一次完整抓取**，不是读 08:50 的结果；因此 08:50 延迟或没跑完也不会用旧数据。生成后还有一步「数据新鲜度校验」，超过 30 分钟直接停止发布。
+- **09:00 海报**：数据落盘并通过新鲜度校验后，`daily.yml` 运行 `make_posters.py --all` 生成当日版与最近完整周版，和 `data.json` / `archive` 一起提交发布。
 - **顺序保障**：三条 workflow 共用 `concurrency: group: pages`（`cancel-in-progress: false`），后到的任务排队等待前一个结束，不会并发写 `data.json`；`fetch.yml` 在 UTC 01:00-01:14 主动跳过，避免和日报抢队列。
 - 30 分钟的常规抓取**不会**调用 DeepSeek；当天已有 DeepSeek 日报时保持不覆盖，只刷新下方列表。
 - 若 9:00 那次 DeepSeek 调用失败（超时、限流、key 无效、JSON 解析失败等），自动用规则式生成当日日报并照常归档，不会出现「当天没有日报」；失败原因写入 `report.llm.error` 与 Actions 日志（不含 key）。
@@ -68,7 +179,7 @@ key 在 DeepSeek 开放平台 <https://platform.deepseek.com> 的 **API keys** �
 
 ### 第二步：把 key 加到 GitHub 仓库（图文步骤）
 
-1. 打开仓库 <https://github.com/Finn-TF/robot-news-board>；
+1. 打开迁移后的新仓库页面（workbuddy 提供的 Git 仓库地址）；
 2. 点右上角 **Settings**（仓库设置，不是个人账号设置）；
 3. 左侧栏找到 **Secrets and variables** → 点下面的 **Actions**；
 4. 页面分两块：**Environment secrets** 和 **Repository secrets**。**只用下面那块 Repository secrets**，Environment secrets 不用管；
@@ -127,7 +238,13 @@ python fetch_news.py --no-translate  # 不翻译，英文保留原文
 python fetch_news.py --max 80        # 每板块最多条数（默认 60）
 python fetch_news.py --sync-only     # 不联网，仅用当前 data.json 重新生成 data.js
 python fetch_news.py --daemon        # 常驻定时抓取（间隔读 config.json，默认 30 分钟）
+
+python make_posters.py --all         # 生成每日 + 每周海报与索引（读 data.json / archive/）
+python make_posters.py --daily       # 只生成每日海报
+python make_posters.py --weekly      # 只生成每周海报
 ```
+
+海报依赖：`python -m pip install Pillow`，并安装 Noto CJK 字体（Ubuntu：`sudo apt-get install -y fonts-noto-cjk`）。没有依赖时抓取与页面不受影响，只是不生成海报。
 
 `config.json` 字段：
 
@@ -148,7 +265,7 @@ python fetch_news.py --daemon        # 常驻定时抓取（间隔读 config.jso
 
 固定顺序，不随日期漂移：
 
-1. **报头**：`机器人产业日报 · 第 N 期`、日期与星期、国联民生研究所汽车组、数据更新时间、往期下拉、通道状态；
+1. **报头**：`机器人产业日报 · 第 N 期`、日期与星期、国联民生研究所汽车组、数据更新时间、往期下拉、通道状态，以及右上角「海报画报」入口；
 2. **今日主线**：一句话概括近三日机器人板块核心变化，并列出窗口条数、当日条数、多家印证条数、媒体数、通道成功率；
 3. **关键变化**：近 3 天的关键事件，当日条目置顶并标「今天」，其余按日期倒序，每条带日期、来源与原文链接；
 4. **利好利空判断**：先给整体方向（整体偏利好 / 整体偏利空 / 多空交织中性 / 暂无方向性信号），再按产业链环节（本体、减速器、伺服/电机、丝杠、轴承、灵巧手、执行器、传感器、电子皮肤、控制器、机器视觉、软件/具身智能、结构件、连接器、材料、热管理、应用场景）给出方向与「事件 → 环节 → 订单/成本/估值」的传导逻辑；
@@ -255,7 +372,10 @@ python fetch_news.py --daemon        # 常驻定时抓取（间隔读 config.jso
 
 | 文件 | 作用 |
 | --- | --- |
-| `index.html` | 日报页面入口，无外部依赖，双击可用 |
+| `index.html` | 日报页面入口，无外部依赖，双击可用；右上角「海报画报」跳转 `posters.html` |
+| `posters.html` | 海报画报画廊：每日/每周切换、往期浏览、查看大图、保存图片 |
+| `make_posters.py` | 海报生成器：读取 `data.json` / `archive/`，输出每日/每周 3 张图与 `manifest` |
+| `posters/` | 已生成海报（`daily/YYYY-MM-DD/`、`weekly/YYYY-Www/`、`manifest.json`、`manifest.js`） |
 | `fetch_news.py` | 抓取 + 候选池 + 日报生成（规则 / DeepSeek）+ 归档 |
 | `data.json` | 最新一期完整数据：`report`（日报）+ `boards`（分类详表）+ `source_report`（通道状态） |
 | `data.js` | `data.json` 的内嵌副本 + 归档索引，供 `file://` 双击打开时使用 |
@@ -268,10 +388,10 @@ python fetch_news.py --daemon        # 常驻定时抓取（间隔读 config.jso
 | `translate_cache.json` | 英文翻译缓存（本地运行加速，不提交仓库） |
 | `daemon.log` | 常驻模式日志（运行后生成，不提交） |
 | `update.ps1` | 一键 commit + push（Windows） |
-| `.github/workflows/deploy.yml` | push 到 main 后发布 Pages |
-| `.github/workflows/fetch.yml` | 每 30 分钟抓取 → 提交 → 发布（9:00 那轮跳过） |
+| `.github/workflows/deploy.yml` | push 到 main 后发布 Pages（含 `posters/`） |
+| `.github/workflows/fetch.yml` | 每 30 分钟抓取 → 提交 → 发布（9:00 那轮跳过，沿用最近海报） |
 | `.github/workflows/morning.yml` | 每天 UTC 00:50（北京 08:50）全量抓取 → 提交 → 发布 |
-| `.github/workflows/daily.yml` | 每天 UTC 01:00（北京 09:00）生成正式日报 → 归档 → 发布 |
+| `.github/workflows/daily.yml` | 每天 UTC 01:00（北京 09:00）生成正式日报 → 海报 → 归档 → 发布 |
 
 ## 免责声明
 
