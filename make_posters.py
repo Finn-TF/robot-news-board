@@ -603,6 +603,39 @@ def save_png(im, path, quantize=True):
 
 
 # ---------------------------------------------------------------- 每周版 ----
+def backfill_event_sources(events, snaps, threshold=0.18):
+    """给缺来源的要点回溯原始条目：按标题相似度在同周归档里找回署名与链接。
+
+    只补 source/url，不改写标题与结论；找不到就保持空值，由版面显式标注，
+    绝不用「综合报道」之类含糊说法替代真实来源。
+    """
+    pool = []
+    for _day, snap in snaps:
+        for it in all_board_items(snap):
+            title = (it.get("title") or "").strip()
+            src = (it.get("source") or "").strip()
+            if title and src:
+                pool.append((title, src, it.get("url") or ""))
+    if not pool:
+        return
+    for ev in events:
+        if ev.get("source"):
+            continue
+        title = ev.get("event") or ""
+        if len(re.sub(r"[\s\W_]+", "", title)) < 6:
+            continue
+        best, best_sim = None, threshold
+        for cand_title, cand_src, cand_url in pool:
+            sim = title_sim(title, cand_title)
+            if sim >= best_sim:
+                best, best_sim = (cand_src, cand_url), sim
+        if best:
+            ev["source"] = best[0]
+            ev["source_backfilled"] = True
+            if not ev.get("links"):
+                ev["links"] = [{"source": best[0], "url": best[1], "title": title}]
+
+
 def collect_week(week_end):
     start = week_end - timedelta(days=6)
     snaps, events, listed, seg, counts, per_day, mains = [], [], {}, Counter(), Counter(), [], []
@@ -624,12 +657,16 @@ def collect_week(week_end):
                 "impact": it.get("impact") or it.get("detail") or "",
                 "source": source_of(it), "level": it.get("level") or "",
                 "count": it.get("count") or 1,
+                "links": it.get("links") or [],
             })
         for it in rep.get("key_changes") or []:
+            # key_changes 同样带 links，此前把 source 写成空串导致来源丢失；
+            # 这里统一走 source_of，缺来源时下游还会按标题回溯回填。
             events.append({
                 "date": it.get("date") or ds, "event": it.get("text") or "",
-                "impact": "", "source": "", "level": it.get("level") or "",
+                "impact": "", "source": source_of(it), "level": it.get("level") or "",
                 "count": it.get("count") or 1,
+                "links": it.get("links") or [],
             })
         for it in rep.get("listed_companies") or []:
             code = it.get("code") or it.get("name") or ""
@@ -645,6 +682,7 @@ def collect_week(week_end):
                 seg[name] += 1
     events = dedupe_similar(dedupe_events(events))
     events.sort(key=lambda e: e.get("date") or "", reverse=True)
+    backfill_event_sources(events, snaps)
     iso = start.isocalendar()
     key = f"{iso[0]}-W{iso[1]:02d}"
     return {
@@ -773,9 +811,10 @@ def collect_week_news(w):
             "title": title, "summary": (ev.get("impact") or "").strip(),
             "source": ev.get("source") or "", "date": ev.get("date") or str(w["end"]),
             "board": "domestic", "verify": ev.get("count") or 1,
-            "url": "", "lang": "zh",
+            "url": ((ev.get("links") or [{}])[0].get("url") or ""), "lang": "zh",
         })
-    # 先做标题相似度去重，再剔除高噪声的行情快讯与二手周报汇总。
+    # 先修复被截断的标题，再做相似度去重，避免断尾标题抢先占位。
+    raw = _repair_truncated_titles(raw)
     raw = dedupe_similar(raw, threshold=0.22)
     clean = []
     for it in raw:
@@ -810,7 +849,7 @@ def collect_week_news(w):
 
 
 def weekly_cover(w):
-    H = 1980
+    H = 2200
     c = PaperCanvas(H, seed=w["key"])
     d = c.draw
     c.header("国联民生研究所 · 汽车组", "WEEKLY INSIGHT")
@@ -854,18 +893,26 @@ def weekly_cover(w):
     d.text((W - M, yk + 8), "TOP 4", font=font("sans", 13), fill=GOLD_R, anchor="ra")
     gold_line(d, M, W - M, yk + 44, GOLD_RL, 2)
     yy = yk + 60
+    tf = font("sans_bold", 21)
     for i, it in enumerate(w["events"][:4]):
-        rounded(d, (M, yy, W - M, yy + 58), 12,
+        # 看点标题完整展示（最多两行），不再用省略号截断关键信息。
+        tlines = wrap(d, it["event"], tf, W - M * 2 - 186, max_lines=2)
+        ch = 14 + len(tlines) * 30 + 30
+        rounded(d, (M, yy, W - M, yy + ch), 12,
                 fill=WHITE_R if i % 2 == 0 else (244, 247, 252), outline=LINE_R, width=1)
-        d.text((M + 18, yy + 4), f"{i + 1:02d}", font=font("serif_bold", 32), fill=GOLD_R, anchor="la")
-        d.text((M + 80, yy + 8), ellipsis(d, it["event"], font("sans_bold", 22), W - M * 2 - 170),
-               font=font("sans_bold", 22), fill=NAVY_R, anchor="la")
-        meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or "来源未标注"] if x])
-        d.text((W - M - 16, yy + 40), ellipsis(d, meta, font("sans", 14), 460),
-               font=font("sans", 14), fill=INK_R3, anchor="ra")
-        yy += 68
+        d.text((M + 18, yy + 8), f"{i + 1:02d}", font=font("serif_bold", 30), fill=GOLD_R, anchor="la")
+        ly = yy + 12
+        for line in tlines:
+            d.text((M + 80, ly), line, font=tf, fill=NAVY_R, anchor="la")
+            ly += 30
+        meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or ""] if x])
+        if meta:
+            d.text((W - M - 16, yy + ch - 22), ellipsis(d, meta, font("sans", 14), 460),
+                   font=font("sans", 14), fill=INK_R3, anchor="ra")
+        yy += ch + 10
     d.text((M, yy + 8), "资料来源：公开 RSS、官方博客与权威公众号；分类新闻见后续四页（公司 / 技术 / 政策资本 / 产业链）。",
            font=font("sans", 14), fill=INK_R3, anchor="la")
+    c.h = int(yy + 46)   # 按实际内容收边，避免底部留白
     return c.crop()
 
 
@@ -873,37 +920,172 @@ NEWS_COLORS = {"company": GOLD_R, "application": GREEN, "tech": BLUE_R,
               "supply": GOLD_R, "policy": NAVY_R2, "capital": RED}
 
 
-def _news_digest(text, limit=150):
+def _news_digest(text, limit=160):
+    """按句末标点收尾，避免把一句话截在半截；确实需要裁剪时明确标「节选」。"""
     s = re.sub(r"\s+", " ", str(text or "")).strip()
     s = re.split(r"图片来源|本文来源|文章来源|原文链接|appeared first", s, flags=re.I)[0].strip()
-    if len(s) > limit:
-        s = s[:limit - 1].rstrip("，。；、 ") + "…"
+    # 版权/转载声明与征订信息不是正文，切掉。
+    s = re.split(r"未经.{0,20}授权|严禁转载|如需转载[^。！？]{0,30}|转载请联系|"
+                 r"版权归.{0,12}所有|点击(阅读原文|查看详情)|扫描二维码|关注我们",
+                 s, flags=re.I)[0].strip()
+    s = re.sub(r"^每经\s*AI\s*快讯[，,]\s*", "", s)
+    s = re.sub(r"^每经\s*\d{1,2}\s*月\s*\d{1,2}\s*日(电|讯)[，,]\s*", "", s)
+    s = s.rstrip("…，,、；;：: ")
+    s = re.sub(r"[\s。，,；;]*(阅读全文|查看全文|全文完|未完待续|点击关注|扫码关注)\s*$", "", s)
+    s = re.sub(r"[\s。，,；;]*(全文约?\d+字[^。]{0,20})\s*$", "", s)
+    if len(s) <= limit:
+        return s
+    kept = ""
+    for part in re.split(r"(?<=[。！？!?])", s):
+        if len(kept) + len(part) <= limit:
+            kept += part
+        else:
+            break
+    if len(kept) >= limit * 0.5:
+        return kept.strip()
+    cut = s[:limit]
+    pos = max(cut.rfind("，"), cut.rfind("；"), cut.rfind("、"))
+    if pos > limit * 0.5:
+        return cut[:pos + 1].rstrip("，；、 ") + "…（节选）"
+    return cut.rstrip("，。；、 ") + "…（节选）"
+
+
+def _clean_title(text):
+    s = re.sub(r"\s+", " ", str(text or "")).strip()
+    # 标题开头的电头（“财联社11月19日电，”）对读者没有信息量，去掉但不动事实。
+    s = re.sub(r"^[\u4e00-\u9fa5A-Za-z]{2,12}\d{1,2}月\d{1,2}日电[，,：:]\s*", "", s)
+    s = re.sub(r"^(本报讯|快讯|独家)[，,：:丨|]\s*", "", s)
+    # 清掉抓取源末尾常带的悬空分隔符与省略号，避免出现“主打 ...”“丨...”这类断尾。
+    s = re.sub(r"[\s丨|·,，、]*\.{3,}\s*$", "", s)
+    s = re.sub(r"[\s丨|·,，、]*…+\s*$", "", s)
+    s = re.sub(r"\s+([，,、；;：:！!？?])", r"\1", s)   # 标点前多余空格
+    s = s.rstrip("。；，、 ")
+    # 中英混排时数字/英文与汉字之间补空格（“5项”→“5 项”），仅影响版式不改事实。
+    s = re.sub(r"(?<=[\u4e00-\u9fa5])(?=[A-Za-z0-9])", " ", s)
+    s = re.sub(r"(?<=[A-Za-z0-9%])(?=[\u4e00-\u9fa5])", " ", s)
+    s = re.sub(r"\s{2,}", " ", s)
+    return s.strip()
+
+
+def _is_truncated_title(text):
+    t = str(text or "").strip()
+    return bool(re.search(r"(\.{3,}|…)\s*$", t)) or t.endswith("丨")
+
+
+_DANGLING_TAIL = (
+    "主打", "启动", "登陆", "完成", "训练", "落地", "进入", "上市", "增长", "下滑",
+    "亮相", "发布", "推出", "实现", "拓展", "布局", "正式", "首次", "计划", "即将",
+    "将", "能", "及", "和", "与", "或", "在", "为", "的", "了", "是", "有", "对",
+    "从", "到", "占", "达", "超", "破", "并", "而", "以", "把", "被", "让", "使", "称",
+)
+
+
+def _drop_dangling_fragment(title):
+    """截断标题末尾常只剩半截词（如“… 主打”“…股份将”），逐层剥掉使其语义完整。
+
+    先剥尾词；若尾段仍是短小的半句，再退到上一个分隔符，让标题停在完整分句上。
+    """
+    s = (title or "").strip()
+    for _ in range(6):
+        before = s
+        s = s.rstrip("，,、；;：:·| 　")
+        for w in _DANGLING_TAIL:
+            if s.endswith(w) and len(s) > len(w) + 6:
+                s = s[: -len(w)]
+                break
+        if s == before:
+            break
+    s = s.rstrip("，,、；;：:·| 　")
+    # 尾段过短说明这一分句没写完，退到上一个分隔符。
+    for _ in range(4):
+        marks = [m.end() for m in re.finditer(r"[，,、；;：:]", s)]
+        if not marks:
+            break
+        tail = s[marks[-1]:].strip()
+        if len(tail) >= 12 and not any(tail.endswith(w) for w in _DANGLING_TAIL):
+            break
+        s = s[:marks[-1] - 1].rstrip("，,、；;：:·| 　")
+    return s if len(s) >= 8 else (title or "")
+
+
+def _repair_truncated_titles(raw):
+    """抓取源会截断长标题；用同一事件在别处的完整标题替换，找不到则收紧到完整分句。"""
+    pool = [(it["title"], it["source"], it["date"]) for it in raw]
+    for it in raw:
+        if not _is_truncated_title(it["title"]):
+            continue
+        base = _clean_title(it["title"])
+        best, best_sim = None, 0.45
+        for cand_title, cand_src, cand_date in pool:
+            if _is_truncated_title(cand_title):
+                continue
+            if len(cand_title) <= len(base):
+                continue
+            sim = title_sim(base, cand_title)
+            if sim >= best_sim:
+                best, best_sim = (cand_title, cand_src, cand_date), sim
+        if best:
+            it["title"] = best[0]
+            if not (it.get("source") or "").strip():
+                it["source"] = best[1]
+        else:
+            it["title"] = _drop_dangling_fragment(base)
+    return raw
+
+
+def _strip_leading_index(text):
+    """摘要开头的列表序号、电头署名与“导语/摘要”标签，单独成段时读起来像被截了开头。"""
+    s = str(text or "").strip()
+    s = re.sub(r"^[①②③④⑤⑥⑦⑧⑨⑩]\s*", "", s)
+    s = re.sub(r"^\d{1,2}[、.．)）]\s*", "", s)
+    s = re.sub(r"^【[^】]{2,20}(记者|通讯员|报道|编译)[^】]{0,12}】\s*", "", s)
+    s = re.sub(r"^(本报讯|据[^，,。]{2,12}报道)[，,：:]\s*", "", s)
+    s = re.sub(r"^(导语|摘要|编者按|划重点|核心要点)\s*[：:]\s*", "", s)
     return s
+
+
+def _wrap_marked(draw, text, f, max_w, max_lines):
+    """限制行数的换行；被截断时补省略号，避免句子无声断在中间。"""
+    lines = wrap(draw, text, f, max_w, max_lines=max_lines)
+    if not lines:
+        return lines
+    shown = "".join(lines).replace(" ", "")
+    full = re.sub(r"\s+", "", str(text or ""))
+    if len(shown) < len(full) - 2:
+        last = lines[-1].rstrip("，,、；;：: “\"'（( ")
+        lines[-1] = last + "…"
+    return lines
 
 
 def _draw_news_card(c, y, it, idx, category):
     d = c.draw
-    tf = font("sans_bold", 23)
-    bf = font("sans", 18)
-    title = _news_digest(it.get("title"), 120)
-    body = _news_digest(it.get("summary"), 150)
-    tlines = wrap(d, title, tf, W - M * 2 - 112, max_lines=2)
-    blines = wrap(d, body, bf, W - M * 2 - 112, max_lines=2) if body else []
-    ch = 20 + len(tlines) * 32 + (8 + len(blines) * 27 if blines else 0) + 34
+    tf = font("sans_bold", 22)
+    bf = font("sans", 17)
+    # 标题完整展示：清掉断尾标点，不做长度截断。
+    title = _clean_title(it.get("title"))
+    body_raw = _news_digest(_strip_leading_index(it.get("summary")), 160)
+    # 摘要若只是标题的复述（转载页常见），直接省略，避免同义重复占版面。
+    if body_raw and title_sim(title, body_raw) >= 0.55:
+        body_raw = ""
+    tlines = _wrap_marked(d, title, tf, W - M * 2 - 112, 3)
+    blines = _wrap_marked(d, body_raw, bf, W - M * 2 - 112, 3) if body_raw else []
+    ch = 16 + len(tlines) * 31 + (6 + len(blines) * 26 if blines else 0) + 30
     rounded(d, (M, y, W - M, y + ch), 11, fill=WHITE_R, outline=LINE_R, width=1)
+
     d.rectangle((M, y + 10, M + 4, y + ch - 10), fill=NEWS_COLORS.get(category, GOLD_R))
     d.text((M + 20, y + 14), f"{idx:02d}", font=font("serif_bold", 28),
            fill=NEWS_COLORS.get(category, GOLD_R), anchor="la")
     yy = y + 16
     for line in tlines:
         d.text((M + 82, yy), line, font=tf, fill=NAVY_R, anchor="la")
-        yy += 32
+        yy += 31
     if blines:
         yy += 6
         for line in blines:
             d.text((M + 82, yy), line, font=bf, fill=INK_R2, anchor="la")
-            yy += 27
-    meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or "来源未标注"] if x] or ["来源未标注"])
+            yy += 26
+    src = (it.get("source") or "").strip()
+    meta = " · ".join([x for x in [it.get("date", "")[5:], src or "待核来源"] if x])
     if int(it.get("verify") or 1) > 1:
         meta += " · 多家印证"
     d.text((W - M - 16, y + ch - 24), ellipsis(d, meta, font("sans", 14), 560),
@@ -912,7 +1094,7 @@ def _draw_news_card(c, y, it, idx, category):
 
 
 def _weekly_news_page(w, title, en, section_keys, seed, with_mainline=False):
-    c = PaperCanvas(5200, seed=w["key"] + seed)
+    c = PaperCanvas(8000, seed=w["key"] + seed)
     d = c.draw
     y = c.header("ROBOTICS WEEKLY · 分类新闻",
                  f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}")
