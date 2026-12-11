@@ -41,7 +41,7 @@ jobs:
         # 保证周日这一期 top_news / 主线 / 上市公司字段齐全，周报内容完整。
         run: python fetch_news.py --daily --max 60 --per-source 16
 
-      - name: 生成研报风每周画报（3 张）
+      - name: 生成研报风每周画报（5 张）
         # --weekly 只汇总 archive/ 中最近一个完整自然周，不生成每日海报。
         run: python make_posters.py --weekly
 

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:09:38+08:00",
+ "generated_at": "2026-12-11T15:42:10+08:00",
  "latest_daily": "2026-12-10",
  "latest_weekly": "2026-W47",
  "daily": [
@@ -76,7 +76,7 @@
    "label": "2026年11月16日 — 11月22日 · 第 47 周",
    "range": "2026.11.16 — 2026.11.22",
    "summary": "智元与蓝思科技战略合作，精灵G2部署手机测试产线。",
-   "generated_at": "2026-12-11T15:09:38+08:00",
+   "generated_at": "2026-12-11T15:42:10+08:00",
    "images": [
     {
      "file": "weekly/2026-W47/01-cover.png",
@@ -84,13 +84,23 @@
      "kind": "weekly"
     },
     {
-     "file": "weekly/2026-W47/02-highlights.png",
-     "title": "要闻 · 本周主线与重点事件",
+     "file": "weekly/2026-W47/02-companies.png",
+     "title": "公司动态 · 整机商业化与场景落地",
      "kind": "weekly"
     },
     {
-     "file": "weekly/2026-W47/03-market.png",
-     "title": "技术 · 产业链与资料来源",
+     "file": "weekly/2026-W47/03-technology.png",
+     "title": "技术进展 · 具身模型与供应链",
+     "kind": "weekly"
+    },
+    {
+     "file": "weekly/2026-W47/04-policy.png",
+     "title": "政策资本 · 标准规范与投融资",
+     "kind": "weekly"
+    },
+    {
+     "file": "weekly/2026-W47/05-market.png",
+     "title": "产业映射 · 产业链与公司",
      "kind": "weekly"
     }
    ]

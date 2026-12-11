@@ -13,8 +13,10 @@
   posters/daily/YYYY-MM-DD/03-market.png
   posters/daily/YYYY-MM-DD/meta.json
   posters/weekly/YYYY-Www/01-cover.png
-  posters/weekly/YYYY-Www/02-highlights.png
-  posters/weekly/YYYY-Www/03-market.png
+  posters/weekly/YYYY-Www/02-companies.png
+  posters/weekly/YYYY-Www/03-technology.png
+  posters/weekly/YYYY-Www/04-policy.png
+  posters/weekly/YYYY-Www/05-market.png
   posters/weekly/YYYY-Www/meta.json
   posters/manifest.json / posters/manifest.js
 
@@ -653,6 +655,160 @@ def collect_week(week_end):
     }
 
 
+# ---------------------------------------------------------------- 周报新闻分类 ----
+NEWS_RULES = {
+    "policy": ["政策", "工信部", "科技部", "国务院", "发改委", "标准", "监管", "立法",
+               "谈判", "公示", "典型应用", "农业领域", "规划", "方案", "伦理", "安全规范"],
+    "capital": ["融资", "投资", "上市", "IPO", "登陆", "第一股", "上市辅导", "股价", "业绩",
+                "财报", "营收", "利润", "中标", "招标", "基金", "银行", "贷款", "估值",
+                "股份", "注册资本", "入股", "合资", "ETF", "股息", "涨停", "跌停", "分拆", "收购"],
+    "tech": ["模型", "算法", "数据集", "论文", "训练", "推理", "VLA", "世界模型", "仿真",
+             "视觉语言", "动作模型", "神经网络", "强化学习", "模仿学习", "基础模型",
+             "大脑", "小脑", "泛化", "榜单", "控制率", "具身智能", "GR00T", "OpenAI",
+             "昇腾", "算力", "Gemini Robotics", "DeepMind", "CoRL", "Isaac", "Astra"],
+    "supply": ["减速器", "丝杠", "执行器", "关节", "电机", "传感器", "激光雷达", "灵巧手",
+               "电池", "驱动", "材料", "供应链", "零部件", "轴承", "编码器", "控制器",
+               "散热", "结构件", "外壳", "谐波", "行星滚柱", "热管理", "动力", "线束",
+               "芯片", "半导体", "伺服", "传动"],
+    "application": ["应用", "场景", "汽车", "3C", "手机", "电子", "仓储", "物流", "家庭",
+                    "医疗", "养老", "教育", "安防", "巡检", "清洁", "康养", "商业服务",
+                    "工业", "晶圆厂", "产线", "工厂", "农业", "粮储", "演唱会", "娱乐",
+                    "半导体", "进厂", "上岗", "家务"],
+    "company": ["人形", "四足", "机器狗", "机器人", "具身", "整机", "发布", "交付", "量产",
+                "订单", "落地", "上车", "家用", "展示", "演示", "跑步", "行走", "产品",
+                "合作", "战略"],
+}
+
+NEWS_LABELS = {
+    "company": "整机与商业化",
+    "application": "行业应用与场景",
+    "tech": "具身技术与模型",
+    "supply": "零部件与供应链",
+    "policy": "政策与标准",
+    "capital": "投融资与资本市场",
+}
+
+NEWS_AUTHORITY = {
+    "财联社", "第一财经", "每日经济新闻", "界面新闻", "澎湃新闻", "新浪财经", "腾讯网",
+    "网易科技", "IT之家", "电子工程专辑", "盖世汽车", "智东西", "雷峰网", "机器之心",
+    "量子位", "钛媒体", "证券时报", "中国新闻网", "人民网", "新华网", "科技日报",
+    "北京商报", "经济观察网", "格隆汇", "快科技", "OFweek机器人网",
+}
+
+NEWS_NOISE = [
+    "成交额", "人气排名", "融资买入", "融资融券余额", "溢折价", "穿搭", "热议", "翻红",
+    "跌超", "涨超", "震荡回升", "局部异动", "直线涨停", "机器人ETF", "行业周报",
+    "周报(", "周报（", "股价异动", "龙虎榜",
+]
+
+
+def _news_category(title, summary):
+    """标题权重高于摘要；同分时按政策、技术、供应链、应用、公司顺序取舍。"""
+    title_l = (title or "").lower()
+    summary_l = (summary or "").lower()
+    # 明确政府/标准/监管表述优先进入政策栏目，避免被摘要中的融资词带走。
+    policy_strong = ["工信部", "科技部", "国务院", "发改委", "政策", "标准", "监管", "立法",
+                     "反倾销", "征求意见", "安全规范", "伦理", "行动方案", "典型应用场景"]
+    if any(x in title_l for x in policy_strong):
+        return "policy"
+    scores = {}
+    for key, words in NEWS_RULES.items():
+        scores[key] = sum(3 if w.lower() in title_l else (1 if w.lower() in summary_l else 0)
+                          for w in words)
+    order = ["policy", "capital", "tech", "supply", "application", "company"]
+    best = max(order, key=lambda k: scores[k])
+    return best if scores[best] >= 3 else "company"
+
+
+def _news_score(it):
+    src = it.get("source") or ""
+    return ((int(it.get("verify") or 1) * 5)
+            + (4 if it.get("board") == "bigtech" else 0)
+            + (3 if src in NEWS_AUTHORITY else 0)
+            + (1 if it.get("lang") == "zh" else 0)
+            + min(len(it.get("title") or ""), 40) / 100)
+
+
+def collect_week_news(w):
+    """从整周归档原始新闻中抽取分类素材；只读真实字段，不做内容生成。"""
+    raw, seen = [], set()
+    for day, snap in w["snaps"]:
+        for it in all_board_items(snap):
+            if it.get("is_placeholder"):
+                continue
+            title = (it.get("title") or "").strip()
+            if not title:
+                continue
+            pub = (it.get("published") or str(day))[:10]
+            if not (str(w["start"]) <= pub <= str(w["end"])):
+                continue
+            # 画报以中文正文为主；海外源保留在日报页，周报优先选用已有中文报道。
+            if not any("\u4e00" <= ch <= "\u9fff" for ch in title):
+                continue
+            key = norm_key(title)
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            raw.append({
+                "title": title,
+                "summary": (it.get("summary") or "").strip(),
+                "source": it.get("source") or "",
+                "date": pub,
+                "board": it.get("board") or "",
+                "verify": (it.get("verify") or {}).get("count") or 1,
+                "url": it.get("url") or "",
+                "lang": "zh",
+            })
+    # 合入日报提炼事件，防止原始列表里遗漏重点事件。
+    for ev in w["events"]:
+        title = (ev.get("event") or "").strip()
+        key = norm_key(title)
+        ev_date = (ev.get("date") or "")[:10]
+        if not title or not key or key in seen or not any("\u4e00" <= ch <= "\u9fff" for ch in title):
+            continue
+        if ev_date and not (str(w["start"]) <= ev_date <= str(w["end"])):
+            continue
+        seen.add(key)
+        raw.append({
+            "title": title, "summary": (ev.get("impact") or "").strip(),
+            "source": ev.get("source") or "", "date": ev.get("date") or str(w["end"]),
+            "board": "domestic", "verify": ev.get("count") or 1,
+            "url": "", "lang": "zh",
+        })
+    # 先做标题相似度去重，再剔除高噪声的行情快讯与二手周报汇总。
+    raw = dedupe_similar(raw, threshold=0.22)
+    clean = []
+    for it in raw:
+        if any(x.lower() in it["title"].lower() for x in NEWS_NOISE):
+            continue
+        it["category"] = _news_category(it["title"], it["summary"])
+        clean.append(it)
+    grouped = {k: [] for k in NEWS_LABELS}
+    for it in sorted(clean, key=_news_score, reverse=True):
+        grouped[it["category"]].append(it)
+    # 每个栏目控制来源多样性，避免同一事件的不同转载挤满版面。
+    limits = {"company": 12, "application": 8, "tech": 12, "supply": 8,
+              "policy": 8, "capital": 12}
+    selected = {}
+    selected_all = []
+    for key, limit in limits.items():
+        picked, source_count = [], Counter()
+        for it in grouped[key]:
+            src = it["source"] or "未知来源"
+            if source_count[src] >= 2:
+                continue
+            # 跨栏目再去重一次，防止同一事件同时出现在“公司动态”和“场景应用”。
+            if any(title_sim(it["title"], prev["title"]) >= 0.20 for prev in selected_all):
+                continue
+            picked.append(it)
+            selected_all.append(it)
+            source_count[src] += 1
+            if len(picked) >= limit:
+                break
+        selected[key] = picked
+    return selected
+
+
 def weekly_cover(w):
     H = 1980
     c = PaperCanvas(H, seed=w["key"])
@@ -704,69 +860,109 @@ def weekly_cover(w):
         d.text((M + 18, yy + 4), f"{i + 1:02d}", font=font("serif_bold", 32), fill=GOLD_R, anchor="la")
         d.text((M + 80, yy + 8), ellipsis(d, it["event"], font("sans_bold", 22), W - M * 2 - 170),
                font=font("sans_bold", 22), fill=NAVY_R, anchor="la")
-        meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or ""] if x])
+        meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or "来源未标注"] if x])
         d.text((W - M - 16, yy + 40), ellipsis(d, meta, font("sans", 14), 460),
                font=font("sans", 14), fill=INK_R3, anchor="ra")
         yy += 68
-    d.text((M, yy + 8), "资料来源：公开 RSS、官方博客与权威公众号；本周要闻与技术动态见后续页面。",
+    d.text((M, yy + 8), "资料来源：公开 RSS、官方博客与权威公众号；分类新闻见后续四页（公司 / 技术 / 政策资本 / 产业链）。",
            font=font("sans", 14), fill=INK_R3, anchor="la")
     return c.crop()
 
 
-def weekly_highlights(w):
-    c = PaperCanvas(2900, seed=w["key"] + "h")
+NEWS_COLORS = {"company": GOLD_R, "application": GREEN, "tech": BLUE_R,
+              "supply": GOLD_R, "policy": NAVY_R2, "capital": RED}
+
+
+def _news_digest(text, limit=150):
+    s = re.sub(r"\s+", " ", str(text or "")).strip()
+    s = re.split(r"图片来源|本文来源|文章来源|原文链接|appeared first", s, flags=re.I)[0].strip()
+    if len(s) > limit:
+        s = s[:limit - 1].rstrip("，。；、 ") + "…"
+    return s
+
+
+def _draw_news_card(c, y, it, idx, category):
     d = c.draw
-    y = c.header("ROBOTICS WEEKLY · 一周要闻",
+    tf = font("sans_bold", 23)
+    bf = font("sans", 18)
+    title = _news_digest(it.get("title"), 120)
+    body = _news_digest(it.get("summary"), 150)
+    tlines = wrap(d, title, tf, W - M * 2 - 112, max_lines=2)
+    blines = wrap(d, body, bf, W - M * 2 - 112, max_lines=2) if body else []
+    ch = 20 + len(tlines) * 32 + (8 + len(blines) * 27 if blines else 0) + 34
+    rounded(d, (M, y, W - M, y + ch), 11, fill=WHITE_R, outline=LINE_R, width=1)
+    d.rectangle((M, y + 10, M + 4, y + ch - 10), fill=NEWS_COLORS.get(category, GOLD_R))
+    d.text((M + 20, y + 14), f"{idx:02d}", font=font("serif_bold", 28),
+           fill=NEWS_COLORS.get(category, GOLD_R), anchor="la")
+    yy = y + 16
+    for line in tlines:
+        d.text((M + 82, yy), line, font=tf, fill=NAVY_R, anchor="la")
+        yy += 32
+    if blines:
+        yy += 6
+        for line in blines:
+            d.text((M + 82, yy), line, font=bf, fill=INK_R2, anchor="la")
+            yy += 27
+    meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or "来源未标注"] if x] or ["来源未标注"])
+    if int(it.get("verify") or 1) > 1:
+        meta += " · 多家印证"
+    d.text((W - M - 16, y + ch - 24), ellipsis(d, meta, font("sans", 14), 560),
+           font=font("sans", 14), fill=INK_R3, anchor="ra")
+    return y + ch + 12
+
+
+def _weekly_news_page(w, title, en, section_keys, seed, with_mainline=False):
+    c = PaperCanvas(5200, seed=w["key"] + seed)
+    d = c.draw
+    y = c.header("ROBOTICS WEEKLY · 分类新闻",
                  f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}")
-    d.text((M, y + 8), "一周要闻与主线", font=font("serif_bold", 62), fill=NAVY_R, anchor="la")
-    d.text((W - M, y + 38), "WEEKLY BRIEF", font=font("sans", 15), fill=GOLD_R, anchor="ra")
-    gold_line(d, M, W - M, y + 96, GOLD_RL, 2)
-    y += 132
-    mainline = w["mains"][-1][1] if w["mains"] else "本周暂无主线判断"
-    lines = wrap(d, mainline, font("sans", 24), W - M * 2 - 56)
-    bh = 70 + len(lines) * 38 + 30
-    rounded(d, (M, y, W - M, y + bh), 14, fill=WHITE_R, outline=GOLD_RL, width=2)
-    d.rectangle((M, y + 16, M + 5, y + bh - 16), fill=GOLD_R)
-    d.text((M + 28, y + 18), "本周主线", font=font("sans_bold", 18), fill=GOLD_R, anchor="la")
-    draw_lines(d, (M + 28, y + 60), lines, font("sans", 24), INK_R, 38)
-    y += bh + 40
-    y = c.section(y, "重点事件", "KEY EVENTS")
-    events = w["events"][:8]
-    if not events:
-        d.text((M, y + 8), "本周暂无入库要闻。", font=font("sans", 22), fill=INK_R3, anchor="la")
-        y += 60
-    for i, it in enumerate(events):
-        tf = font("sans_bold", 25)
-        tlines = wrap(d, it["event"], tf, W - M * 2 - 100, max_lines=3)
-        imf = font("sans", 20)
-        ilines = wrap(d, it.get("impact") or "", imf, W - M * 2 - 100, max_lines=2)
-        ch = 26 + len(tlines) * 38 + (len(ilines) * 30 + 10 if ilines else 0) + 34
-        rounded(d, (M, y, W - M, y + ch), 12, fill=WHITE_R, outline=LINE_R, width=1)
-        d.rectangle((M, y + 12, M + 4, y + ch - 12), fill=GOLD_R if i % 2 == 0 else BLUE_R)
-        d.text((M + 24, y + 16), f"{i + 1:02d}", font=font("serif_bold", 32), fill=GOLD_R, anchor="la")
-        yy = y + 18
-        for line in tlines:
-            d.text((M + 92, yy), line, font=tf, fill=NAVY_R, anchor="la")
-            yy += 38
-        if ilines:
-            yy += 4
-            for line in ilines:
-                d.text((M + 92, yy), line, font=imf, fill=INK_R2, anchor="la")
-                yy += 30
-        meta = " · ".join([x for x in [it.get("date", "")[5:], it.get("source") or ""] if x])
-        if it.get("level") == "cross":
-            meta += " · 多家印证"
-        d.text((W - M - 18, y + ch - 26), ellipsis(d, meta, font("sans", 14), 470),
-               font=font("sans", 14), fill=INK_R3, anchor="ra")
-        y += ch + 14
-    y += 8
-    fe = c.footer(y + 10, [
+    d.text((M, y + 8), title, font=font("serif_bold", 58), fill=NAVY_R, anchor="la")
+    d.text((W - M, y + 36), en, font=font("sans", 15), fill=GOLD_R, anchor="ra")
+    gold_line(d, M, W - M, y + 92, GOLD_RL, 2)
+    y += 124
+    if with_mainline:
+        mainline = w["mains"][-1][1] if w["mains"] else "本周主线仍在演化，建议结合后续分类新闻持续跟踪。"
+        lines = wrap(d, _news_digest(mainline, 220), font("sans", 22), W - M * 2 - 56, max_lines=3)
+        bh = 54 + len(lines) * 34 + 22
+        rounded(d, (M, y, W - M, y + bh), 13, fill=WHITE_R, outline=GOLD_RL, width=2)
+        d.rectangle((M, y + 14, M + 5, y + bh - 14), fill=GOLD_R)
+        d.text((M + 26, y + 16), "本周主线", font=font("sans_bold", 18), fill=GOLD_R, anchor="la")
+        draw_lines(d, (M + 26, y + 52), lines, font("sans", 22), INK_R, 34)
+        y += bh + 34
+    news = collect_week_news(w)
+    for sec_i, key in enumerate(section_keys):
+        y = c.section(y, NEWS_LABELS[key], key.upper(), num=f"{sec_i + 1:02d}")
+        items = news.get(key) or []
+        if not items:
+            d.text((M + 12, y + 6), "本周归档中暂无该类新闻，不作补写。",
+                   font=font("sans", 20), fill=INK_R3, anchor="la")
+            y += 58
+            continue
+        for i, it in enumerate(items, 1):
+            y = _draw_news_card(c, y, it, i, key)
+        y += 18
+    fe = c.footer(y + 12, [
         f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}",
-        "信息来源：公开 RSS、官方博客与权威公众号白名单；原帖日期按发布日期，均来自对应归档快照。",
-        "本资料仅供交流参考，不构成投资建议",
+        "正文为归档新闻的凝练摘录；来源与日期随条标注，原文链接可在日报页回溯。",
+        "抓取覆盖有限，本刊不对信息完整性作保证；不构成投资建议",
     ])
     c.h = fe + 6
     return c.crop()
+
+
+def weekly_companies(w):
+    return _weekly_news_page(w, "公司动态与场景落地", "COMPANIES & DEPLOYMENT",
+                             ["company", "application"], "c", with_mainline=True)
+
+
+def weekly_technology(w):
+    return _weekly_news_page(w, "技术进展与供应链", "TECHNOLOGY & SUPPLY CHAIN",
+                             ["tech", "supply"], "t")
+
+
+def weekly_policy(w):
+    return _weekly_news_page(w, "政策标准与资本市场", "POLICY & CAPITAL",
+                             ["policy", "capital"], "p")
 
 
 def weekly_market(w):
@@ -851,8 +1047,10 @@ def build_weekly(week_end, out_root):
     os.makedirs(out_dir, exist_ok=True)
     imgs = [
         ("01-cover.png", "封面 · 本周焦点与看点", weekly_cover(w)),
-        ("02-highlights.png", "要闻 · 本周主线与重点事件", weekly_highlights(w)),
-        ("03-market.png", "技术 · 产业链与资料来源", weekly_market(w)),
+        ("02-companies.png", "公司动态 · 整机商业化与场景落地", weekly_companies(w)),
+        ("03-technology.png", "技术进展 · 具身模型与供应链", weekly_technology(w)),
+        ("04-policy.png", "政策资本 · 标准规范与投融资", weekly_policy(w)),
+        ("05-market.png", "产业映射 · 产业链与公司", weekly_market(w)),
     ]
     files = []
     for name, title, im in imgs:
@@ -869,7 +1067,7 @@ def build_weekly(week_end, out_root):
     }
     with open(os.path.join(out_dir, "meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
-    print(f"      每周海报：{out_dir}（3 张）")
+    print(f"      每周海报：{out_dir}（{len(imgs)} 张）")
     return meta
 
 
