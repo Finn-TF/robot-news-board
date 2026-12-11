@@ -382,6 +382,15 @@ SOURCES = [
      "url": "https://udn.com/rssfeed/news/2/6649?ch=news", "filter": "zh_title"},
     {"id": "techorange", "name": "科技橘报", "board": "domestic", "lang": "zh",
      "url": "https://buzzorange.com/techorange/feed/", "filter": "zh_title"},
+
+    # ---- 具身智能一手信源补充（2026-12-11） ----
+    # 仅保留实测可解析的公开订阅源；与公众号白名单互补，不冒充公众号直连，
+    # 也不承诺覆盖全网。官网若无 RSS，不添加会静默失败的伪通道。
+    {"id": "sanctuary-ai", "name": "Sanctuary AI", "board": "bigtech", "lang": "en",
+     "url": "https://sanctuary.ai/feed", "filter": "robot_only"},
+    {"id": "arxiv-embodied", "name": "arXiv 具身智能论文", "board": "overseas", "lang": "en",
+     "url": "https://export.arxiv.org/api/query?search_query=%28all%3Ahumanoid+OR+all%3A%22embodied+AI%22+OR+all%3A%22vision-language-action%22%29+AND+all%3Arobot&sortBy=submittedDate&sortOrder=descending&max_results=40",
+     "filter": "robot_only"},
 ]
 
 # ---------------------------------------------------------------- 工具 ----

@@ -1,8 +1,8 @@
-name: 每周日生成科技风周报画报
+name: 每周日生成研报风周报画报
 
 # 北京时间每周日 09:40 = UTC 周日 01:40（GitHub cron 只认 UTC）
 # 排在每天 09:00 的正式日报之后，确保当周最后一天（周日）的归档已生成，
-# 再汇总最近一个完整自然周（周一至周日）出三张一套的科技风周报。
+# 再汇总最近一个完整自然周（周一至周日）出三张一套的研报风周报。
 on:
   schedule:
     - cron: "40 1 * * 0"
@@ -41,7 +41,7 @@ jobs:
         # 保证周日这一期 top_news / 主线 / 上市公司字段齐全，周报内容完整。
         run: python fetch_news.py --daily --max 60 --per-source 16
 
-      - name: 生成科技风每周画报（3 张）
+      - name: 生成研报风每周画报（3 张）
         # --weekly 只汇总 archive/ 中最近一个完整自然周，不生成每日海报。
         run: python make_posters.py --weekly
 

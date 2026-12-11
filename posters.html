@@ -157,12 +157,10 @@ footer{margin-top:38px;border-top:1px solid var(--line);padding-top:15px;color:v
     sel.value=state.key;
   }
   function statsHtml(it){
-    var c=it.counts||{};
+    // 不展示“入库 X 条”等计数：抓取覆盖有限，这类数字不可当作全网统计。
     var parts=[];
-    if(c.domestic!=null) parts.push("<span><b>"+c.domestic+"</b>国内</span>");
-    if(c.overseas!=null) parts.push("<span><b>"+c.overseas+"</b>海外</span>");
-    if(c.bigtech!=null) parts.push("<span><b>"+c.bigtech+"</b>大厂</span>");
-    if(it.issue_no) parts.unshift("<span>第 <b>"+esc(it.issue_no)+"</b> 期</span>");
+    if(it.range) parts.push("<span>覆盖 <b>"+esc(it.range)+"</b></span>");
+    if(it.date) parts.push("<span>发布 <b>"+esc(String(it.date).slice(0,10))+"</b></span>");
     return parts.join("");
   }
   function render(){
