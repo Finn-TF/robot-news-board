@@ -995,18 +995,19 @@ def weekly_cover(w):
     hero = os.path.join(BASE_DIR, "assets", "robot_hero.png")
     if os.path.exists(hero):
         him = Image.open(hero).convert("RGBA")
-        iw = 660
-        ih = int(him.height * iw / him.width)
+        # 按高度约束缩放，适配封面为机器人预留的区域（约 410→1300），
+        # 兼容透明背景的亲和人形机器人主视觉。
+        ih = 900
+        iw = int(him.width * ih / him.height)
         him = him.resize((iw, ih), Image.LANCZOS)
         hx = (W - iw) // 2
-        hy = 410
+        hy = 400
         layer = Image.new("RGBA", c.img.size, (0, 0, 0, 0))
         layer.alpha_composite(him, (hx, hy))
         c.img = Image.alpha_composite(c.img, layer)
         c.draw = ImageDraw.Draw(c.img, "RGBA")
         d = c.draw
-        d.rectangle((hx, hy, hx + iw, hy + ih), outline=TECH_CYAN + (70,), width=2)
-        d.text((W - M, hy + ih - 26), "EMBODIED AI", font=font("sans", 15),
+        d.text((W - M, hy + ih - 10), "EMBODIED AI", font=font("sans", 15),
                fill=TECH_CYAN + (200,), anchor="ra")
 
     yd = 1360
