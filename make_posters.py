@@ -4,7 +4,7 @@
 科技画报生成器（每周，五页一套）
 --------------------------------
 只读取仓库内的真实数据，不联网、不调用模型：
-  - 每周版：archive/YYYY-MM-DD.json（最近一个完整自然周，周一至周日）
+  - 每周版：archive/YYYY-MM-DD.json（当前自然周，周一至周日，按北京时间取周）
 
 输出：
   posters/weekly/YYYY-Www/01-cover.png … 05-market.png / meta.json
@@ -405,7 +405,7 @@ def dedupe_similar(items, threshold=0.36):
 
 
 def week_bounds(day):
-    """返回最近一个完整自然周（周一至周日）。"""
+    """返回自然周边界：周日当天为本周，其余日期回退到最近一个周日。"""
     if day.weekday() == 6:  # 周日当天视为本周完整
         end = day
     else:
@@ -1404,19 +1404,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true", help="生成每周画报（默认）")
     ap.add_argument("--weekly", action="store_true", help="生成每周海报")
-    ap.add_argument("--date", default=None, help="以指定日期为准（YYYY-MM-DD），默认最新 data.json")
+    ap.add_argument("--date", default=None, help="以指定日期为准（YYYY-MM-DD），默认按北京时间今天")
     ap.add_argument("--out", default=POSTER_DIR, help="输出目录（默认 posters/）")
     args = ap.parse_args()
-    payload = load_json(DATA_JSON)
-    rep_date = args.date or (payload.get("report") or {}).get("date") \
-        or (payload.get("generated_at") or "")[:10]
-    if not rep_date:
-        raise SystemExit("data.json 缺少日期，无法生成海报")
-    day = parse_date(rep_date)
-    print(f"[海报] 基准日期 {day}，输出 {args.out}", flush=True)
 
-    end = day if day.weekday() == 6 else day - timedelta(days=day.weekday() + 1)
-    # 指定日期时按该日期所在完整周；否则取最近一个完整自然周
+    # 周报按北京时间取“当前这一周”（周一至周日）；周日当天生成时 end=今天，
+    # 周一至周六则回退到最近一个已结束的周日，避免 UTC 与北京时差把周期算错。
+    ref = parse_date(args.date) if args.date else datetime.now(CST).date()
+    end = ref - timedelta(days=(ref.weekday() + 1) % 7)
+    print(f"[海报] 基准日期 {ref}（北京时间），本周 {end - timedelta(days=6)} — {end}", flush=True)
+
     build_weekly(end, args.out)
     manifest = rebuild_manifest(args.out)
     print(f"[海报] 完成：每周 {len(manifest['weekly'])} 期", flush=True)

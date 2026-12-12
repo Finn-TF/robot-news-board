@@ -12,7 +12,7 @@
 - **结构更清楚**：本周核心观点 → 三条关键催化 → 分板块精炼（全部 / 国内 / 海外 / 大厂 / 段子）→ 产业链判断与公司 → 跟踪信号 → 抓取状态，后三块默认折叠。
 - **画报重做**：白底科技网格 + 品牌蓝/电光青/红色强调，五页一套（封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射），封面主视觉使用仓库内宇树 H2-X 真实素材 `assets/robot_hero_light.png`。
 - **字统一**：页面与画报优先使用 Microsoft YaHei（微软雅黑）；无法安装时自动降级 PingFang / Noto Sans CJK，见「字体说明」。
-- **更新更快**：常规抓取每 30 分钟一次；每天 09:00 生成正式日报；每周日 09:40 生成五页科技画报；页面「⚡ 手动更新」可触发一次云端 `daily.yml`。
+- **更新更快**：常规抓取每 30 分钟一次；每天 09:00 生成正式日报；每周日 17:00 生成五页科技画报；页面「⚡ 手动更新」可触发一次云端 `daily.yml`。
 - **信源更多**：内置 173 个抓取通道（国内 88 / 海外 44 / 大厂 41）+ 62 个公众号白名单（54 个自动、8 个待核验）+ 用户自定义信源；其中 22 个号已接 WeWe-RSS 单号 feed。
 - **可自填信源**：页面「➕ 添加信源」做基础合规校验，导出或同步 `custom_sources.json` 后进入下一轮抓取与展示链路。
 - **已删除**页面上「建议结合原文核对细节」这句话。
@@ -61,7 +61,7 @@ git push -u origin main
 |---|---|---|
 | 每 30 分钟 | `fetch.yml` | 抓取最新新闻，更新 `data.json` / `data.js` / `archive/` 并发布；**不重算画报** |
 | 每天 09:00 | `daily.yml` | 全量抓取 + DeepSeek/规则日报 → 提交 `data`、`archive` → 发布；不生成画报 |
-| 每周日 09:40 | `weekly.yml` | 汇总最近完整自然周，生成五页周报画报并发布 |
+| 每周日 17:00 | `weekly.yml` | 汇总当前自然周（周一至周日），生成五页周报画报并发布 |
 | 手动 | 页面「⚡ 手动更新」 | 调 GitHub Actions `daily.yml` 的 `workflow_dispatch`；填一次 Token 即可 |
 
 - **并发控制**：`fetch.yml` / `daily.yml` / `morning.yml` / `weekly.yml` 各用独立并发组；部署统一复用 `deploy.yml`，调用方在 `pages-queue`、实际发布在 `pages-deploy` 排队（`cancel-in-progress: false` + `queue: max`），抓取和日报不会再顶掉部署。
@@ -94,7 +94,7 @@ git push -u origin main
 
 ```bash
 python3 -m pip install Pillow
-python3 make_posters.py --weekly                # 最近一个完整自然周，五页
+python3 make_posters.py --weekly                # 当前自然周（按北京时间），五页
 python3 make_posters.py --weekly --date 2026-11-23
 ```
 
@@ -178,7 +178,7 @@ python3 make_posters.py --weekly --date 2026-11-23
 ```bash
 python3 fetch_news.py --daily --max 60 --per-source 16   # 正式日报 + 归档
 python3 fetch_news.py --max 60 --per-source 16           # 常规抓取（规则式）
-python3 make_posters.py --weekly                         # 每周五页（最近一个完整自然周）
-python3 make_posters.py --weekly --date 2026-11-23       # 指定周所在的完整自然周
+python3 make_posters.py --weekly                         # 每周五页（当前自然周，北京时间）
+python3 make_posters.py --weekly --date 2026-11-23       # 指定日期所在的自然周
 python3 check_llm.py                                     # 检查 DEEPSEEK_API_KEY
 ```
