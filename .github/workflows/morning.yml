@@ -31,6 +31,8 @@ jobs:
           python-version: "3.12"
 
       - name: 早间全量抓取（不调用模型）
+        env:
+          WEWE_RSS_BASE_URL: ${{ secrets.WEWE_RSS_BASE_URL }}
         run: python fetch_news.py --max 60 --per-source 16
 
       - name: 提交数据变更

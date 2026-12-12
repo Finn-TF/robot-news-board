@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-19",
-  "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。certified=已认证 且 status=active 的号会尝试经搜狗微信检索抓取；实际抓取失败、无更新或未启用都会写入 data.json 的 wechat.accounts 与页脚抓取状态，不用其他来源顶替、不伪造内容。",
+  "updated": "2026-12-12",
+  "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。支持四种抓取方式（按优先级）：1) 全局 WEWE_RSS_BASE_URL（自动匹配 /feeds/all.json，无需逐号填 feed_id）或单号 rss_url；2) 微信公开合集直连（biz + albums，原生免验证码）；3) 搜狗微信检索（带反爬熔断）；4) links 固定文章直链补收。",
   "accounts": [
     {
       "id": "wechat-qicheyanjiu",
@@ -9,7 +9,22 @@
       "certified": "已认证",
       "reason": "国联民生证券汽车组官方公众号，日报固定信源",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": "",
+      "biz": "MzU3ODYzODA1MQ==",
+      "albums": [
+        {
+          "album_id": "3603837058327773191",
+          "label": "琰究小鹏汽车系列报告",
+          "count": 20
+        },
+        {
+          "album_id": "3621238449392320515",
+          "label": "历史合集（2024 汽车出海系列）",
+          "count": 20
+        }
+      ]
     },
     {
       "id": "wechat-unitree",
@@ -18,7 +33,9 @@
       "certified": "已认证",
       "reason": "宇树科技官方号，头部人形/四足机器人公司",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-ubtech",
@@ -27,7 +44,9 @@
       "certified": "已认证",
       "reason": "优必选官方号，人形机器人上市公司",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-agibot",
@@ -36,7 +55,9 @@
       "certified": "已认证",
       "reason": "智元机器人官方号，具身智能头部公司",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-tesla",
@@ -45,7 +66,9 @@
       "certified": "已认证",
       "reason": "特斯拉官方号，Optimus 人形机器人进展的一手来源",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-nvidia",
@@ -54,7 +77,9 @@
       "certified": "已认证",
       "reason": "英伟达官方号，Isaac/GR00T 机器人平台的一手来源",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-estun",
@@ -63,7 +88,9 @@
       "certified": "待核验",
       "reason": "工业机器人本体公司，需人工确认认证主体",
       "status": "manual",
-      "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+      "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-inovance",
@@ -72,7 +99,9 @@
       "certified": "待核验",
       "reason": "伺服与运动控制龙头，需人工确认认证主体",
       "status": "manual",
-      "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+      "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-leaderdrive",
@@ -81,7 +110,9 @@
       "certified": "待核验",
       "reason": "谐波减速器公司，需人工确认认证主体",
       "status": "manual",
-      "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+      "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-robot-lecture",
@@ -90,7 +121,9 @@
       "certified": "已认证",
       "reason": "机器人产业垂直媒体，行业活动与技术解读",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-gg-robot",
@@ -99,7 +132,9 @@
       "certified": "已认证",
       "reason": "高工机器人（GGII）产业媒体，出货与订单数据",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-leiphone",
@@ -108,7 +143,9 @@
       "certified": "已认证",
       "reason": "科技与机器人产业报道媒体",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-qbitai",
@@ -120,7 +157,9 @@
       "error": "",
       "links": [
         "https://mp.weixin.qq.com/s/pwTOua2ccmqJL2nv47pk_g"
-      ]
+      ],
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-jiqizhixin",
@@ -129,7 +168,9 @@
       "certified": "已认证",
       "reason": "人工智能与机器人技术媒体",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-zhidx",
@@ -138,7 +179,9 @@
       "certified": "已认证",
       "reason": "智能产业媒体，机器人与具身智能报道",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-cnrobot",
@@ -147,7 +190,9 @@
       "certified": "待核验",
       "reason": "机器人行业门户，需人工确认认证主体",
       "status": "manual",
-      "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+      "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-cls",
@@ -156,7 +201,9 @@
       "certified": "已认证",
       "reason": "主流财经新闻机构，快讯与产业链信息",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-yicai",
@@ -165,7 +212,9 @@
       "certified": "已认证",
       "reason": "主流财经媒体，产业与公司报道",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-nbd",
@@ -174,7 +223,9 @@
       "certified": "已认证",
       "reason": "主流财经媒体，上市公司与产业新闻",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-stcn",
@@ -183,7 +234,9 @@
       "certified": "已认证",
       "reason": "主流财经媒体，资本市场与产业报道",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-jiemian",
@@ -192,7 +245,9 @@
       "certified": "已认证",
       "reason": "主流财经媒体，产业与公司报道",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-thepaper",
@@ -201,7 +256,9 @@
       "certified": "已认证",
       "reason": "主流新闻机构，科技与产业报道",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-cria",
@@ -210,7 +267,9 @@
       "certified": "待核验",
       "reason": "行业机构，产业数据与政策口径，需人工确认认证主体",
       "status": "manual",
-      "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+      "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-cie",
@@ -219,7 +278,9 @@
       "certified": "已认证",
       "reason": "行业学会，世界机器人大会主办方之一",
       "status": "active",
-      "error": ""
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     },
     {
       "id": "wechat-wrc",
@@ -228,7 +289,185 @@
       "certified": "待核验",
       "reason": "展会主办方，需人工确认认证主体",
       "status": "manual",
-      "error": "认证状态与公众号全称需人工核验，暂不自动抓取"
+      "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-galbot",
+      "name": "银河通用机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "银河通用官方号，全尺寸人形机器人与 AstraBrain 具身大模型头部公司",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-fourier",
+      "name": "傅利叶Fourier",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "傅利叶智能官方号，GR 系列通用人形机器人量产厂商",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-engineai",
+      "name": "众擎机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "众擎机器人官方号，高动态双足人形机器人创新企业",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-robotera",
+      "name": "星动纪元",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "星动纪元官方号，清华系原生通用人形机器人与灵巧手厂商",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-booster",
+      "name": "加速进化",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "加速进化官方号，开发者友好型人形机器人整机厂商",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-noetix",
+      "name": "松延动力",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "松延动力官方号，仿生与双足人形机器人研发企业",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-leju",
+      "name": "乐聚机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "乐聚机器人官方号，夸父人形机器人与华为生态合作厂商",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-limx",
+      "name": "逐际动力LimX Dynamics",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "逐际动力官方号，通用足式与具身人形机器人运动控制领先企业",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-rokae",
+      "name": "珞石机器人",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "珞石机器人官方号，柔性协作与工业机器人（已启动 A 股上市辅导）",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-deeprobotics",
+      "name": "云深处科技",
+      "type": "公司",
+      "certified": "已认证",
+      "reason": "云深处科技官方号，四足与人形具身机器人行业应用龙头",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-embodied-heart",
+      "name": "具身智能之心",
+      "type": "行业",
+      "certified": "已认证",
+      "reason": "具身智能与 VLA/机器人算法前沿垂直媒体",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-xinzhiyuan",
+      "name": "新智元",
+      "type": "行业",
+      "certified": "已认证",
+      "reason": "AI 与具身智能前沿科技媒体，更新速度快",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-latepost",
+      "name": "晚点LatePost",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "深度商业科技报道，常首发头部机器人公司融资与高管动向",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-36kr-wx",
+      "name": "36氪",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "创投科技核心媒体，机器人一级市场融资与新品首发阵地",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-huxiu-wx",
+      "name": "虎嗅APP",
+      "type": "新闻",
+      "certified": "已认证",
+      "reason": "商业科技产业深度报道媒体",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
+    },
+    {
+      "id": "wechat-yingke",
+      "name": "硬氪",
+      "type": "行业",
+      "certified": "已认证",
+      "reason": "硬科技与机器人产业链垂直媒体，高频覆盖供应链与融资",
+      "status": "active",
+      "error": "",
+      "rss_url": "",
+      "feed_id": ""
     }
   ]
 }

@@ -50,20 +50,25 @@ M = 82
 CST = timezone(timedelta(hours=8))
 
 # ---------------------------------------------------------------- 配色 ----
-PAPER = (247, 244, 236)
-PAPER_2 = (242, 237, 226)
-NAVY = (11, 35, 64)
-NAVY_2 = (22, 52, 88)
-GOLD = (188, 150, 83)
-GOLD_L = (214, 186, 132)
-GOLD_PALE = (236, 224, 201)
-INK = (41, 45, 52)
-INK_2 = (92, 97, 105)
-INK_3 = (140, 144, 151)
+# 国联民生证券品牌视觉（深海金融蓝 + 民生正红 + 科技电光青 + 香槟金）
+PAPER = (8, 18, 38)         # 国联深海金融蓝 #081226
+PAPER_2 = (13, 28, 58)      # 次级深蓝面板 #0D1C3A
+BRAND_RED = (209, 31, 42)   # 国联民生品牌正红 #D11F2A
+NAVY = (248, 251, 255)      # 标题高亮冰白 #F8FBFF
+NAVY_2 = (158, 212, 255)    # 副标题科技冰蓝 #9ED4FF
+GOLD = (34, 211, 238)       # 科技电光青 #22D3EE
+GOLD_L = (226, 180, 90)     # 投研香槟金 #E2B45A
+GOLD_PALE = (34, 64, 108)   # 科技感描边 #22406C
+INK = (241, 245, 249)       # 高对比冰白正文字 #F1F5F9
+INK_2 = (191, 210, 234)     # 银蓝次级字 #BFD2EA
+INK_3 = (132, 157, 192)     # 辅助标注字 #849DC0
 WHITE = (255, 255, 255)
-GREEN = (47, 107, 79)
-RED = (165, 58, 46)
-GRAY = (120, 124, 130)
+CARD_BG = (13, 27, 54)      # 科技卡片底 #0D1B36
+CARD_HI = (18, 36, 72)      # 高亮摘要盒 #122448
+LINE_SUB = (28, 52, 92)     # 细分割线 #1C345C
+GREEN = (16, 185, 129)      # 利好翠绿 #10B981
+RED = (239, 68, 68)         # 警示/利空红 #EF4444
+GRAY = (148, 163, 184)      # 中性冷灰
 
 BOARD_NAMES = {"domestic": "国内新闻", "overseas": "海外新闻", "bigtech": "大厂重点"}
 DIR_COLOR = {"利好": GREEN, "利空": RED, "中性": GRAY, "暂无": GRAY}
@@ -72,31 +77,35 @@ DIR_COLOR = {"利好": GREEN, "利空": RED, "中性": GRAY, "暂无": GRAY}
 # ---------------------------------------------------------------- 字体 ----
 FONT_CANDIDATES = {
     "serif_bold": [
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.otf",
-        "/System/Library/Fonts/Supplemental/Songti.ttc",
-        "C:/Windows/Fonts/simsun.ttc",
-        "assets/fonts/NotoSerifCJK-Bold.ttc",
-    ],
-    "serif": [
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.otf",
-        "/System/Library/Fonts/Supplemental/Songti.ttc",
-        "C:/Windows/Fonts/simsun.ttc",
-        "assets/fonts/NotoSerifCJK-Regular.ttc",
-    ],
-    "sans_bold": [
+        "C:/Windows/Fonts/msyhbd.ttc",
+        "assets/fonts/msyhbd.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.otf",
         "/System/Library/Fonts/PingFang.ttc",
-        "C:/Windows/Fonts/msyhbd.ttc",
         "assets/fonts/NotoSansCJK-Bold.ttc",
     ],
-    "sans": [
+    "serif": [
+        "C:/Windows/Fonts/msyh.ttc",
+        "assets/fonts/msyh.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.otf",
         "/System/Library/Fonts/PingFang.ttc",
+        "assets/fonts/NotoSansCJK-Regular.ttc",
+    ],
+    "sans_bold": [
+        "C:/Windows/Fonts/msyhbd.ttc",
+        "assets/fonts/msyhbd.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.otf",
+        "/System/Library/Fonts/PingFang.ttc",
+        "assets/fonts/NotoSansCJK-Bold.ttc",
+    ],
+    "sans": [
         "C:/Windows/Fonts/msyh.ttc",
+        "assets/fonts/msyh.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.otf",
+        "/System/Library/Fonts/PingFang.ttc",
         "assets/fonts/NotoSansCJK-Regular.ttc",
     ],
 }
@@ -290,7 +299,7 @@ def robot_head(draw, cx, cy, s=1.0):
             fill=NAVY, outline=None)
     # 头部
     rounded(draw, (cx - 112 * s, cy - 118 * s, cx + 112 * s, cy + 104 * s), 52 * s,
-            fill=(255, 255, 255), outline=navy, width=max(3, int(5 * s)))
+            fill=(16, 36, 68), outline=GOLD, width=max(3, int(5 * s)))
     # 面屏
     rounded(draw, (cx - 86 * s, cy - 70 * s, cx + 86 * s, cy + 30 * s), 34 * s,
             fill=NAVY, outline=GOLD, width=max(2, int(2 * s)))
@@ -435,12 +444,18 @@ class Canvas:
 
     def header(self, kicker, right, y=66):
         d = self.draw
-        d.text((M, y), kicker, font=font("sans_bold", 20), fill=GOLD, anchor="la")
-        right_w = text_w(d, right, font("sans", 19))
-        d.text((W - M - right_w, y + 1), right, font=font("sans", 19), fill=INK_3, anchor="la")
-        hline(d, M, W - M, y + 43, GOLD_L, 2)
-        diamond(d, W / 2, y + 43, 4, GOLD)
-        return y + 74
+        # 顶部国联民生品牌红蓝识别缎带
+        d.rectangle((0, 0, W, 8), fill=BRAND_RED)
+        d.rectangle((int(W * 0.62), 0, W, 8), fill=GOLD)
+        # 左侧民生红竖标 + 署名
+        d.rectangle((M, y + 3, M + 6, y + 25), fill=BRAND_RED)
+        d.text((M + 16, y), kicker, font=font("sans_bold", 21), fill=WHITE, anchor="la")
+        right_w = text_w(d, right, font("sans_bold", 18))
+        d.text((W - M - right_w, y + 2), right, font=font("sans_bold", 18), fill=GOLD, anchor="la")
+        hline(d, M, W - M, y + 44, GOLD_PALE, 2)
+        hline(d, M, M + 220, y + 44, BRAND_RED, 3)
+        diamond(d, W / 2, y + 44, 4, GOLD_L)
+        return y + 76
 
     def title_block(self, title, en, sub=None, y=None):
         d = self.draw
@@ -464,7 +479,7 @@ class Canvas:
         hline(d, M, W - M, y + 54, GOLD_PALE, 2)
         return y + 74
 
-    def footer(self, y, lines, brand="国联民生研究所 · 汽车组"):
+    def footer(self, y, lines, brand="国联民生证券研究所 · 汽车组"):
         d = self.draw
         hline(d, M, W - M, y, GOLD_L, 2)
         diamond(d, W / 2, y, 4, GOLD)
@@ -487,7 +502,7 @@ def chip(draw, x, y, text, fg, bg, border, fs=18, padx=12, h=32):
 
 
 def bar(draw, x, y, w, h, ratio, label, value, color=NAVY):
-    rounded(draw, (x, y, x + w, y + h), h / 2, fill=(232, 225, 211))
+    rounded(draw, (x, y, x + w, y + h), h / 2, fill=(24, 41, 72))
     fw = max(8, int(w * max(0.0, min(1.0, ratio))))
     if fw > 4:
         rounded(draw, (x, y, x + fw, y + h), h / 2, fill=color)
@@ -544,7 +559,7 @@ def daily_cover(a):
     H = 1640
     c = Canvas(H, seed=a["date"] or "daily")
     d = c.draw
-    y = c.header("国联民生研究所 · 汽车组", "DAILY INSIGHT")
+    y = c.header("国联民生证券研究所 · 汽车组", "DAILY INSIGHT")
     # 标题
     d.text((W / 2, 168), "机器人产业日报", font=font("serif_bold", 96), fill=NAVY, anchor="ma")
     draw_spaced(d, (W / 2 - 0, 292), "ROBOTICS INDUSTRY DAILY", font("sans", 18), GOLD, 5, "ma")
@@ -583,7 +598,7 @@ def daily_cover(a):
             d.text((W - M, yy + 7), mt, font=font("sans", 16), fill=INK_3, anchor="ra")
         yy += 62
         if i < len(rows) - 1:
-            hline(d, M + 66, W - M, yy - 18, (238, 232, 221), 1)
+            hline(d, M + 66, W - M, yy - 18, LINE_SUB, 1)
     c.footer(1490, [
         f"统计截至 {a['generated'] or a['date']} · 数据来自公开新闻与已认证公众号白名单",
         "本资料仅供交流参考，不构成投资建议",
@@ -603,7 +618,7 @@ def daily_highlights(a):
     fm = font("sans", 25)
     lines = wrap(d, a["mainline"], fm, W - M * 2 - 56)
     box_h = 76 + len(lines) * 40 + 34
-    rounded(d, (M, y, W - M, y + box_h), 16, fill=(255, 253, 247), outline=GOLD_PALE, width=2)
+    rounded(d, (M, y, W - M, y + box_h), 16, fill=CARD_HI, outline=GOLD_PALE, width=2)
     d.rectangle((M, y + 18, M + 5, y + box_h - 18), fill=GOLD)
     d.text((M + 30, y + 20), "今日主线", font=font("sans_bold", 19), fill=GOLD, anchor="la")
     draw_lines(d, (M + 30, y + 66), lines, fm, INK, 40)
@@ -623,7 +638,7 @@ def daily_highlights(a):
         imf = font("sans", 22)
         ilines = wrap(d, impact, imf, W - M * 2 - 108, max_lines=3) if impact else []
         ch = 32 + len(tlines) * 44 + (len(ilines) * 34 + 16 if ilines else 0) + 44
-        rounded(d, (M, y, W - M, y + ch), 14, fill=WHITE, outline=(235, 228, 215), width=1)
+        rounded(d, (M, y, W - M, y + ch), 14, fill=CARD_BG, outline=LINE_SUB, width=1)
         d.text((M + 28, y + 24), f"{i + 1:02d}", font=font("serif_bold", 40), fill=GOLD, anchor="la")
         yy = y + 26
         for line in tlines:
@@ -656,7 +671,7 @@ def daily_highlights(a):
             d.text((M + 96, yy), line, font=font("sans", 23), fill=INK, anchor="la")
             yy += 36
         y = max(y + 40, yy) + 16
-        hline(d, M, W - M, y - 8, (238, 232, 221), 1)
+        hline(d, M, W - M, y - 8, LINE_SUB, 1)
     y += 8
     # 信号
     y = c.section(y, "值得跟踪", "SIGNALS")
@@ -667,7 +682,7 @@ def daily_highlights(a):
         y += 60
     for it in sigs:
         tag = it.get("tag") or "信号"
-        tw = chip(d, M, y, tag, GOLD, (250, 245, 233), GOLD_L, 17, 12, 30)
+        tw = chip(d, M, y, tag, GOLD, (10, 38, 66), GOLD_PALE, 17, 12, 30)
         tp = wrap(d, it.get("text") or "", font("sans", 22), W - M * 2 - tw - 24, max_lines=2)
         yy = y + 1
         for line in tp:
@@ -716,7 +731,7 @@ def daily_market(a):
     jsum = (a["judgement"] or {}).get("summary") or "暂无明确方向性信号。"
     lines = wrap(d, jsum, font("sans", 23), W - M * 2 - 40)
     box_h = len(lines) * 36 + 40
-    rounded(d, (M, y, W - M, y + box_h), 14, fill=(255, 253, 247), outline=GOLD_PALE, width=2)
+    rounded(d, (M, y, W - M, y + box_h), 14, fill=CARD_HI, outline=GOLD_PALE, width=2)
     draw_lines(d, (M + 20, y + 20), lines, font("sans", 23), INK, 36)
     y += box_h + 16
     for it in (a["judgement"] or {}).get("items", [])[:5]:
@@ -744,7 +759,7 @@ def daily_market(a):
         row = i // 2
         x = M + col * (colw + 18)
         yy = y + row * 104
-        rounded(d, (x, yy, x + colw, yy + 92), 12, fill=WHITE, outline=(235, 228, 215), width=1)
+        rounded(d, (x, yy, x + colw, yy + 92), 12, fill=CARD_BG, outline=LINE_SUB, width=1)
         d.text((x + 18, yy + 14), ellipsis(d, co.get("name") or "", font("sans_bold", 25), colw - 90),
                font=font("sans_bold", 25), fill=NAVY, anchor="la")
         d.text((x + 18, yy + 50), str(co.get("code") or ""), font=font("sans", 16), fill=INK_3, anchor="la")
@@ -848,7 +863,7 @@ def weekly_cover(w):
     H = 1640
     c = Canvas(H, seed=w["key"])
     d = c.draw
-    y = c.header("国联民生研究所 · 汽车组", "WEEKLY INSIGHT")
+    y = c.header("国联民生证券研究所 · 汽车组", "WEEKLY INSIGHT")
     d.text((W / 2, 168), "机器人产业周报", font=font("serif_bold", 96), fill=NAVY, anchor="ma")
     draw_spaced(d, (W / 2 - 0, 292), "ROBOTICS WEEKLY", font("sans", 18), GOLD, 8, "ma")
     rng = f"{w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%m.%d')}  ·  第 {int(w['key'][-2:])} 周"
@@ -881,7 +896,7 @@ def weekly_cover(w):
         d.text((W - M, yy + 7), it.get("date", "")[5:], font=font("sans", 16), fill=INK_3, anchor="ra")
         yy += 62
         if i < len(rows) - 1:
-            hline(d, M + 66, W - M, yy - 18, (238, 232, 221), 1)
+            hline(d, M + 66, W - M, yy - 18, LINE_SUB, 1)
     c.footer(1490, [
         f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')} · 覆盖 {len(w['snaps'])} 期日报",
         "本资料仅供交流参考，不构成投资建议",
@@ -901,7 +916,7 @@ def weekly_highlights(w):
     mainline = w["mains"][-1][1] if w["mains"] else "本周暂无主线判断"
     lines = wrap(d, mainline, font("sans", 25), W - M * 2 - 56)
     box_h = 76 + len(lines) * 40 + 34
-    rounded(d, (M, y, W - M, y + box_h), 16, fill=(255, 253, 247), outline=GOLD_PALE, width=2)
+    rounded(d, (M, y, W - M, y + box_h), 16, fill=CARD_HI, outline=GOLD_PALE, width=2)
     d.rectangle((M, y + 18, M + 5, y + box_h - 18), fill=GOLD)
     d.text((M + 30, y + 20), "本周主线", font=font("sans_bold", 19), fill=GOLD, anchor="la")
     draw_lines(d, (M + 30, y + 66), lines, font("sans", 25), INK, 40)
@@ -917,7 +932,7 @@ def weekly_highlights(w):
         imf = font("sans", 21)
         ilines = wrap(d, it.get("impact") or "", imf, W - M * 2 - 108, max_lines=2)
         ch = 30 + len(tlines) * 40 + (len(ilines) * 32 + 12 if ilines else 0) + 38
-        rounded(d, (M, y, W - M, y + ch), 14, fill=WHITE, outline=(235, 228, 215), width=1)
+        rounded(d, (M, y, W - M, y + ch), 14, fill=CARD_BG, outline=LINE_SUB, width=1)
         d.text((M + 26, y + 20), f"{i + 1:02d}", font=font("serif_bold", 36), fill=GOLD, anchor="la")
         yy = y + 22
         for line in tlines:
@@ -1000,7 +1015,7 @@ def weekly_market(w):
         row = i // 2
         x = M + col * (colw + 18)
         yy = y + row * 104
-        rounded(d, (x, yy, x + colw, yy + 92), 12, fill=WHITE, outline=(235, 228, 215), width=1)
+        rounded(d, (x, yy, x + colw, yy + 92), 12, fill=CARD_BG, outline=LINE_SUB, width=1)
         d.text((x + 18, yy + 14), ellipsis(d, co.get("name") or "", font("sans_bold", 25), colw - 90),
                font=font("sans_bold", 25), fill=NAVY, anchor="la")
         d.text((x + 18, yy + 50), str(co.get("code") or ""), font=font("sans", 16), fill=INK_3, anchor="la")
@@ -1091,6 +1106,12 @@ def main():
         args.all = True
 
     payload = load_json(DATA_JSON)
+    if args.date and (args.all or args.daily):
+        # 历史日期从归档取数，保证 --date 对每日版也生效
+        archived = load_archive(args.date)
+        if not archived:
+            raise SystemExit(f"archive/{args.date}.json 不存在，无法生成该日海报")
+        payload = archived
     rep_date = args.date or (payload.get("report") or {}).get("date") \
         or (payload.get("generated_at") or "")[:10]
     if not rep_date:

@@ -47,18 +47,21 @@ jobs:
 
       - name: 执行抓取并写入日报 / 归档
         # 常规轮次不调用大模型：脚本内部强制关闭 llm，只更新列表与规则式日报
+        env:
+          WEWE_RSS_BASE_URL: ${{ secrets.WEWE_RSS_BASE_URL }}
         run: python fetch_news.py --max 60 --per-source 16
 
       - name: 提交数据变更
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json data.js archive
+          git add -A data.json data.js archive
           if git diff --cached --quiet; then
             echo "数据无变化，跳过提交"
           else
             git commit -m "chore: 自动更新机器人日报（$(date -u +'%Y-%m-%d %H:%M') UTC）"
-            git push
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
           fi
 
   deploy:

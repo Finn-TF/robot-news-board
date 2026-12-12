@@ -3,1042 +3,1028 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>机器人产业日报 · 国联民生研究所汽车组</title>
+<meta name="theme-color" content="#071124">
+<title>机器人产业周报 · 国联民生证券研究所 · 汽车组</title>
 <style>
 :root{
-  --paper:#ffffff;--ink:#0c0e11;--ink2:#464c55;--ink3:#8c929a;
-  --line:#e7e9ec;--line2:#f2f3f5;--bg2:#fafbfc;
-  --accent:#e8401f;--accent-soft:#fff1ec;--blue:#0b57d0;--blue-soft:#eef3fe;
-  --amber:#a86400;--amber-soft:#fdf3e0;--green:#0b7b45;
-  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  --bg:#F4F6FA;
+  --surface:#FFFFFF;
+  --navy:#071124;
+  --navy2:#0F1E3A;
+  --cyan:#00B8E6;
+  --cyan-soft:#E6F9FF;
+  --blue:#1D4ED8;
+  --blue-soft:#EEF4FF;
+  --ink:#0F172A;
+  --ink2:#475569;
+  --ink3:#8494AA;
+  --line:#E2E8F0;
+  --line2:#F1F5F9;
+  --green:#059669;
+  --green-bg:#ECFDF5;
+  --red:#E11D48;
+  --red-bg:#FFF1F2;
+  --amber:#D97706;
+  --amber-bg:#FFFBEB;
+  --font:"Microsoft YaHei","微软雅黑","PingFang SC","Hiragino Sans GB",sans-serif;
 }
 *{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{
-  background:var(--paper);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-  font-size:14px;line-height:1.62;-webkit-font-smoothing:antialiased;
-}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px;line-height:1.58;-webkit-font-smoothing:antialiased}
+button,input,select{font-family:var(--font)}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:22px 22px 64px}
 
-/* ---------- 报头 ---------- */
-.rpt-head{padding-bottom:16px;border-bottom:2px solid var(--ink)}
-.kicker{font-size:11px;letter-spacing:1.4px;color:var(--accent);font-weight:700;text-transform:uppercase}
-.rpt-head h1{margin:8px 0 0;font-size:30px;line-height:1.12;letter-spacing:-1px;font-weight:800;display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
-.rpt-head h1 .issue{font-family:var(--mono);font-size:12.5px;letter-spacing:0;color:var(--accent);font-weight:700;border:1px solid #f2c9bd;background:var(--accent-soft);border-radius:999px;padding:2px 10px;transform:translateY(-4px)}
-.head-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:9px;font-size:12.5px;color:var(--ink2)}
-.head-row .dot{width:3px;height:3px;border-radius:50%;background:#c3c8ce}
-.head-row .team{font-weight:650;color:var(--ink)}
-.head-tools{margin-left:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.arch{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;color:var(--ink3)}
-.arch select{font:inherit;font-size:11.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 8px;max-width:190px}
-.poster-entry{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:#7a5a1c;background:#fffaf0;border:1px solid #eadcbf;border-radius:999px;padding:5px 12px;white-space:nowrap}
-.poster-entry:hover{border-color:#d6c39a;background:#fff6e3;color:#5f4311}
-.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11px;font-weight:600;color:var(--ink2);background:#fff;white-space:nowrap}
-.pill i{width:6px;height:6px;border-radius:50%;background:var(--green);display:block}
-.pill.warn{border-color:#f3d7c9;color:var(--accent);background:var(--accent-soft)}
-.pill.warn i{background:var(--accent)}
-.past-bar{display:none;margin-top:12px;padding:9px 12px;border:1px solid #d5e2fb;background:var(--blue-soft);border-radius:9px;font-size:12px;color:#1d4ed8;align-items:center;gap:10px;flex-wrap:wrap}
-.past-bar.on{display:flex}
-.past-bar button{appearance:none;font:inherit;font-size:11.5px;font-weight:650;color:#fff;background:var(--blue);border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
-
-/* ---------- 今日主线 ---------- */
-.mainline{padding:20px 0 18px;border-bottom:1px solid var(--line)}
-.sec-label{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:1.5px;font-weight:800;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
-.sec-label:before{content:"";width:7px;height:7px;background:var(--accent);border-radius:1px;transform:rotate(45deg)}
-.sec-label .sub{font-size:10.5px;letter-spacing:.6px;color:var(--ink3);font-weight:600;text-transform:none;margin-left:auto}
-.mainline p{margin:0;font-size:18px;line-height:1.62;font-weight:650;letter-spacing:-.2px;max-width:960px}
-.mainline .facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:13px;font-size:11.5px;color:var(--ink3)}
-.mainline .facts b{font-family:var(--mono);color:var(--ink);font-size:14px;margin-right:3px;font-variant-numeric:tabular-nums}
-
-/* ---------- 关键变化 ---------- */
-.keychanges{padding:18px 0 14px;border-bottom:1px solid var(--line)}
-.kc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
-.kc{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line2)}
-.kd{font-family:var(--mono);font-size:10.5px;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
-.kd.today{color:var(--accent);font-weight:700}
-.kt{font-size:13.5px;line-height:1.58;font-weight:600;min-width:0}
-.kt a:hover{color:var(--blue)}
-.ks{font-size:10.5px;color:var(--ink3);white-space:nowrap}
-
-/* ---------- 利好利空 ---------- */
-.judgement{padding:18px 0 16px;border-bottom:1px solid var(--line)}
-.j-sum{margin:0 0 12px;font-size:15.5px;line-height:1.65;font-weight:650;letter-spacing:-.1px}
-.j-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.j-item{display:grid;grid-template-columns:54px 88px 1fr;gap:11px;align-items:start;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
-.jdir{font-size:10.5px;font-weight:800;border-radius:999px;padding:2px 7px;text-align:center;white-space:nowrap;justify-self:start}
-.jdir.bull{color:#12703a;background:#eaf7ef;border:1px solid #cbe8d7}
-.jdir.bear{color:#b3261e;background:#fdeceb;border:1px solid #f6cfcb}
-.jdir.flat{color:var(--ink2);background:#eef0f2;border:1px solid var(--line)}
-.jseg{font-size:12px;font-weight:750;color:var(--ink2);padding-top:3px}
-.jlogic{font-size:13px;line-height:1.72;color:#2f353c;min-width:0}
-
-/* ---------- 受影响上市公司 ---------- */
-.listed{padding:18px 0 16px;border-bottom:1px solid var(--line)}
-.co-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
-.co-card{border:1px solid var(--line);border-radius:10px;padding:12px 13px;background:#fff}
-.co-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.co-name{font-size:14.5px;font-weight:750;letter-spacing:-.2px}
-.co-code{font-family:var(--mono);font-size:11px;color:var(--ink3)}
-.co-seg{font-size:10.5px;color:var(--blue);background:var(--blue-soft);border-radius:4px;padding:1px 6px;font-weight:600}
-.co-dir{font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 7px;margin-left:auto;white-space:nowrap}
-.co-reason{margin:7px 0 0;font-size:12.5px;line-height:1.68;color:var(--ink2)}
-.co-meta{margin-top:7px;font-size:10.5px;color:var(--ink3);display:flex;gap:12px;flex-wrap:wrap}
-.co-note{margin:10px 0 0;font-size:11px;color:var(--ink3);line-height:1.6}
-
-/* ---------- 重点新闻 ---------- */
-.top-news{padding:20px 0 6px;border-bottom:1px solid var(--line)}
-.tcard{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:17px 0;border-top:1px solid var(--line)}
-.tcard:first-of-type{border-top:0}
-.tcard.lead{background:linear-gradient(180deg,#fffdfb,#fff);border:1px solid #f0d9d1;border-radius:14px;padding:18px;margin-bottom:6px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
-.trank{font-family:var(--mono);font-size:20px;font-weight:800;color:#d9dde2;line-height:1.15;letter-spacing:-1px;padding-top:1px}
-.tcard.lead .trank{color:var(--accent)}
-.tevent{margin:0;font-size:17.5px;line-height:1.45;font-weight:750;letter-spacing:-.3px}
-.tcard.lead .tevent{font-size:19.5px}
-.tevent a:hover{color:var(--blue)}
-.tdetail{margin:7px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.65}
-.timpact{margin-top:10px;padding:9px 11px;background:var(--bg2);border-left:2px solid var(--accent);border-radius:0 7px 7px 0;font-size:13px;line-height:1.68;color:#2f353c}
-.timpact b{color:var(--accent);font-weight:700;margin-right:6px;font-size:11.5px;letter-spacing:.3px}
-.tmeta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:10px;font-size:11px;color:var(--ink3)}
-.tmeta .vsrc a{color:var(--ink2);border-bottom:1px dotted #d4d8de}
-.tmeta .vsrc a:hover{color:var(--blue)}
-.tmeta .goto{margin-left:auto;font-family:var(--mono);font-size:10.5px}
-.tmeta .goto:hover{color:var(--blue)}
-.vbadge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;border-radius:999px;padding:1px 8px 1px 6px;font-weight:650;cursor:default}
-.vbadge.cross{color:#12703a;background:#eaf7ef;border:1px solid #cbe8d7}
-.vbadge.single{color:#96601a;background:#fdf4e3;border:1px solid #f1dfbd}
-
-/* ---------- 跟踪信号 ---------- */
-.signals{padding:20px 0 16px;border-bottom:1px solid var(--line)}
-.sig-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
-.sig{display:grid;grid-template-columns:92px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line2)}
-.stag{font-size:10.5px;font-weight:700;color:var(--amber);background:var(--amber-soft);border-radius:4px;padding:2px 7px;white-space:nowrap;justify-self:start}
-.stext{font-size:13.5px;line-height:1.55;font-weight:600}
-.stext a:hover{color:var(--blue)}
-.sdate{font-family:var(--mono);font-size:10.5px;color:var(--ink3);white-space:nowrap}
-.sig-empty{padding:12px 0;font-size:12.5px;color:var(--ink3)}
-
-/* ---------- 分类详表 ---------- */
-.dash{padding-top:22px}
-.toolbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);padding:2px 0 0}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tab{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink2);font:inherit;font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:.15s}
-.tab:hover{border-color:#cfd4da;color:var(--ink)}
-.tab b{font-family:var(--mono);font-weight:600;font-size:11px;color:var(--ink3);font-variant-numeric:tabular-nums}
-.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.tab[aria-selected="true"] b{color:rgba(255,255,255,.65)}
-.tab:focus-visible,.chip:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.filters{display:flex;flex-direction:column;gap:8px;padding:12px 0 13px;border-bottom:1px solid var(--line)}
-.frow{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.search{position:relative;flex:1;min-width:220px;max-width:420px}
-.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;fill:none;stroke:var(--ink3);stroke-width:1.8}
-.search input{width:100%;font:inherit;font-size:13px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:9px;padding:8px 32px 8px 33px;transition:.15s}
-.search input:focus{background:#fff;border-color:#b9c0c8;outline:none}
-.search .kbd{position:absolute;right:9px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:10px;color:var(--ink3);border:1px solid var(--line);border-radius:4px;padding:1px 5px;background:#fff}
-.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.chips[hidden]{display:none}
-.chip{appearance:none;font:inherit;font-size:11.5px;color:var(--ink2);background:transparent;border:1px solid transparent;border-radius:999px;padding:4px 9px;cursor:pointer;transition:.12s}
-.chip:hover{background:var(--line2)}
-.chip[aria-pressed="true"]{background:var(--blue-soft);color:var(--blue);border-color:#d5e2fb;font-weight:600}
-.chip.zero{opacity:.45}
-.divider{width:1px;height:16px;background:var(--line)}
-
-/* ---------- 列表 ---------- */
-.board-head{display:flex;align-items:baseline;gap:10px;padding:18px 0 10px;flex-wrap:wrap}
-.board-head h2{margin:0;font-size:13px;letter-spacing:.6px;font-weight:700;text-transform:uppercase;color:var(--ink)}
-.board-head .d{font-size:11.5px;color:var(--ink3)}
-.board-head .live{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--ink3)}
-.list{border-top:1px solid var(--line)}
-.seg-h{display:flex;align-items:center;gap:8px;padding:12px 2px 9px;background:var(--bg2)}
-.seg-h i{width:5px;height:5px;background:var(--accent);border-radius:1px;transform:rotate(45deg);display:block}
-.seg-h b{font-size:12px;font-weight:750;letter-spacing:.3px;color:var(--ink)}
-.seg-h span{font-family:var(--mono);font-size:10.5px;color:var(--ink3)}
-.item{display:grid;grid-template-columns:118px 1fr;gap:18px;padding:16px 2px 17px;border-bottom:1px solid var(--line)}
-.lcol{display:flex;flex-direction:column;gap:5px;padding-top:1px}
-.time{font-family:var(--mono);font-size:11.5px;color:var(--ink2);letter-spacing:-.2px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.time .today{color:var(--accent);font-weight:600}
-.src{font-size:11.5px;color:var(--ink3);line-height:1.45;word-break:break-word}
-.body{min-width:0}
-.title{margin:0;font-size:15.5px;line-height:1.45;font-weight:650;letter-spacing:-.15px}
-.title a{border-bottom:1px solid transparent;transition:.12s}
-.title a:hover{color:var(--blue);border-bottom-color:#c9d8f5}
-.title mark{background:#fff2a8;color:inherit;padding:0 1px;border-radius:2px}
-.orig{margin:5px 0 0;font-size:11.5px;color:var(--ink3);line-height:1.45;font-weight:400}
-.sum{margin:6px 0 0;font-size:13px;color:var(--ink2);line-height:1.62;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.sum mark{background:#fff2a8;color:inherit;border-radius:2px}
-.sum.empty{color:#a3a8ae}
-.rel{margin:6px 0 0;font-size:11px;color:var(--ink3);line-height:1.6}
-.rel a{color:var(--ink2);border-bottom:1px dotted #d4d8de}
-.rel a:hover{color:var(--blue);border-bottom-color:#c9d8f5}
-.foot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:9px}
-.vgroup{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:100%}
-.vsrc{display:inline-flex;align-items:center;gap:2px;flex-wrap:wrap;font-size:11px;color:var(--ink3)}
-.vsrc a{color:var(--ink2);text-decoration:none;border-bottom:1px dotted #d4d8de}
-.vsrc a:hover{color:var(--blue);border-bottom-color:#c9d8f5}
-.vsep{color:#c3c8ce;font-size:10.5px;padding:0 2px}
-.tag{font-size:10.5px;color:var(--blue);background:var(--blue-soft);border-radius:4px;padding:1.5px 6px;font-weight:600;letter-spacing:.2px}
-.tag.warm{color:var(--amber);background:var(--amber-soft)}
-.via{font-size:10.5px;color:#a8adb4}
-.goto{margin-left:auto;font-size:11px;color:var(--ink3);font-family:var(--mono);display:inline-flex;align-items:center;gap:4px}
-.goto:hover{color:var(--blue)}
-
-/* 段子 */
-.item.joke{grid-template-columns:118px 1fr}
-.joke .title{font-weight:600}
-.joke .sum{padding:10px 12px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;margin-top:8px;-webkit-line-clamp:unset;display:block;font-size:13.5px}
-.joke-note{margin:14px 0 0;padding:14px 16px;border:1px dashed #e3d6bd;background:#fffdf7;border-radius:10px;font-size:12.5px;color:#7a5a1c;line-height:1.68}
-.joke-note code{font-family:var(--mono);background:#fff;border:1px solid #eee3cc;border-radius:4px;padding:1px 5px;font-size:11.5px}
-
-/* ---------- 汽车琰究文章栏（近期段子板块内） ---------- */
-.wa-wrap{margin:0 0 18px;border:1px solid #dbe6f2;border-radius:12px;background:linear-gradient(180deg,#f7fbff,#fff);overflow:hidden}
-.wa-head{display:flex;align-items:center;gap:8px;padding:12px 15px;border-bottom:1px solid #e4edf7;flex-wrap:wrap}
-.wa-badge{font-size:10.5px;font-weight:800;color:#1b4f8a;background:#e8f1fb;border:1px solid #cfe0f3;border-radius:999px;padding:2px 8px}
-.wa-name{font-size:14.5px;font-weight:800;letter-spacing:-.2px}
-.wa-meta{margin-left:auto;font-size:10.5px;color:#8c929a;text-align:right;line-height:1.5}
-.wa-item{display:block;padding:12px 15px;border-top:1px solid #eef3f9;text-decoration:none;color:inherit}
-.wa-item:hover{background:#f5f9ff}
-.wa-t{font-size:13.5px;font-weight:650;line-height:1.6}
-.wa-s{margin:5px 0 0;font-size:12px;line-height:1.66;color:#5b626b}
-.wa-m{margin-top:6px;font-size:10.5px;color:#98a0a8;display:flex;gap:12px;flex-wrap:wrap}
-.wa-empty{padding:14px 15px;font-size:12px;color:#8a9098;line-height:1.65}
-
-/* 状态 */
-.state{padding:48px 0 54px;text-align:center;color:var(--ink3)}
-.state h3{margin:0 0 7px;font-size:15px;color:var(--ink2);font-weight:650}
-.state p{margin:0 auto;max-width:460px;font-size:12.5px;line-height:1.7}
-.state .ic{font-family:var(--mono);font-size:24px;color:#c9ced4;margin-bottom:10px;letter-spacing:2px}
-.state.error{color:#8a5a52}
-.skel{border-top:1px solid var(--line)}
-.skel .row{display:grid;grid-template-columns:118px 1fr;gap:18px;padding:18px 2px;border-bottom:1px solid var(--line)}
-.skel .b{background:linear-gradient(90deg,#f3f4f6 25%,#eceef1 37%,#f3f4f6 63%);background-size:400% 100%;animation:sh 1.3s infinite;border-radius:5px;height:11px}
-.skel .b.t{height:16px;width:64%;margin-bottom:9px}
-.skel .b.s{width:92%;height:10px}
-@keyframes sh{0%{background-position:100% 0}100%{background-position:0 0}}
-
-/* 页脚 */
-footer{margin-top:36px;border-top:2px solid var(--ink);padding-top:16px;color:var(--ink3);font-size:11.5px;line-height:1.75}
-.disclaimer{padding:13px 15px;background:var(--bg2);border:1px solid var(--line);border-radius:9px;color:var(--ink2);font-size:12px;line-height:1.75;margin-bottom:15px}
-.disclaimer b{color:var(--ink)}
-.disclaimer .note{display:block;margin-top:5px;color:var(--ink3);font-size:11px}
-footer h4{margin:16px 0 8px;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink2)}
-.legend{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:14px}
-.legend b{color:var(--ink2);font-weight:600}
-details{border-top:1px solid var(--line2);padding:10px 0}
-details summary{cursor:pointer;font-size:11.5px;color:var(--ink2);list-style:none;display:flex;align-items:center;gap:7px}
-details summary::-webkit-details-marker{display:none}
-details summary:before{content:"+";font-family:var(--mono);color:var(--ink3)}
-details[open] summary:before{content:"−"}
-.srctable{width:100%;border-collapse:collapse;margin-top:9px;font-size:11px}
-.srctable td{padding:4px 8px 4px 0;border-bottom:1px solid var(--line2);vertical-align:top}
-.srctable td.n{font-family:var(--mono);text-align:right;color:var(--ink3)}
-.srctable .ok{color:var(--green)}
-.srctable .bad{color:var(--accent)}
-.mono{font-family:var(--mono)}
-
-@media (max-width:760px){
-  .wrap{padding:16px 15px 52px}
-  .rpt-head h1{font-size:24px;gap:8px}
-  .rpt-head h1 .issue{font-size:11px;transform:none}
-  .head-row{font-size:12px;gap:9px}
-  .head-tools{margin-left:0;width:100%}
-  .arch{margin-left:auto}
-  .mainline p{font-size:16.5px}
-  .mainline .facts{gap:14px}
-  .mainline .facts b{font-size:13px}
-  .kc{grid-template-columns:52px 1fr;gap:8px}
-  .ks{grid-column:2;font-size:10px}
-  .j-item{grid-template-columns:1fr;gap:6px}
-  .jseg{padding-top:0}
-  .co-list{grid-template-columns:1fr}
-  .tcard{grid-template-columns:30px 1fr;gap:9px;padding:15px 0}
-  .tcard.lead{padding:15px;border-radius:12px}
-  .trank{font-size:15px;padding-top:3px}
-  .tevent,.tcard.lead .tevent{font-size:16.5px}
-  .tdetail{font-size:12px}
-  .timpact{font-size:12.5px;padding:8px 10px}
-  .tmeta .goto{margin-left:0;width:100%}
-  .sig{grid-template-columns:1fr;gap:5px;padding:10px 0}
-  .sdate{margin-left:0}
-  .toolbar{position:static;backdrop-filter:none}
-  .tabs{overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;scrollbar-width:none}
-  .tabs::-webkit-scrollbar{display:none}
-  .tab{white-space:nowrap}
-  .filters{gap:10px}
-  .search{max-width:none}
-  .search .kbd{display:none}
-  .item{grid-template-columns:1fr;gap:6px;padding:14px 0 15px}
-  .lcol{flex-direction:row;align-items:center;gap:9px}
-  .lcol .src:before{content:"·";margin-right:7px;color:#c3c8ce}
-  .title{font-size:15px}
-  .sum{-webkit-line-clamp:3}
-  .goto{margin-left:0;width:100%}
-  .divider{display:none}
-  details summary{font-size:11px}
+/* Top Institutional Command Header */
+.topbar{
+  background:linear-gradient(135deg,#060D1C 0%,#0D1C38 60%,#0A162C 100%);
+  color:#fff;
+  border-bottom:2px solid var(--cyan);
+  position:sticky;top:0;z-index:40;
+  box-shadow:0 6px 24px rgba(5,12,28,.22);
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.topbar-in{
+  max-width:1240px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+}
+.brand{display:flex;flex-direction:column;gap:2px}
+.brand-k{font-size:11px;color:#38BDF8;letter-spacing:1.2px;font-weight:700}
+.brand-t{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:.2px}
+.issue-tag{font-size:11.5px;color:#5EEAD4;background:rgba(94,234,212,.12);border:1px solid rgba(94,234,212,.38);border-radius:999px;padding:1px 9px;font-weight:700}
+.top-meta{display:flex;align-items:center;gap:10px;font-size:12px;color:#94A3B8;margin-left:8px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#10B981;box-shadow:0 0 8px #10B981;display:inline-block}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tbtn{
+  appearance:none;display:inline-flex;align-items:center;gap:6px;
+  font-size:12.5px;font-weight:700;border-radius:9px;padding:7px 13px;
+  border:1px solid rgba(148,163,184,.3);background:rgba(255,255,255,.07);color:#F1F5F9;
+  cursor:pointer;transition:.16s;white-space:nowrap;
+}
+.tbtn:hover{border-color:var(--cyan);color:#38BDF8;background:rgba(0,184,230,.12)}
+.tbtn.cta{
+  background:linear-gradient(135deg,#0284C7,#06B6D4);
+  border-color:transparent;color:#fff;
+  box-shadow:0 3px 14px rgba(6,182,212,.35);
+}
+.tbtn.cta:hover{filter:brightness(1.08);color:#fff}
+.tbtn.poster{
+  background:rgba(94,234,212,.12);border-color:rgba(94,234,212,.4);color:#5EEAD4;
+}
+.tbtn.poster:hover{background:rgba(94,234,212,.22);color:#fff}
+.arch-sel{
+  font-size:12px;color:#E2E8F0;background:rgba(15,29,56,.9);
+  border:1px solid rgba(148,163,184,.3);border-radius:8px;padding:6px 10px;outline:none;
+}
+
+.wrap{max-width:1240px;margin:0 auto;padding:18px 20px 44px}
+
+/* KPI Strip */
+.kpi-row{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px;
+}
+.kpi{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:12px 16px;display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 1px 3px rgba(15,23,42,.04);
+}
+.kpi-l{font-size:12px;color:var(--ink2);font-weight:700}
+.kpi-sub{font-size:11px;color:var(--ink3);margin-top:2px}
+.kpi-v{font-size:24px;font-weight:700;color:var(--navy);line-height:1}
+.kpi-v.up{color:var(--green)}
+.kpi-v.cyan{color:#0284C7}
+
+/* Executive 1-Screen Grid (Institutional Summary + Chain Radar) */
+.exec-grid{
+  display:grid;grid-template-columns:1.45fr 1fr;gap:14px;margin-bottom:16px;
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;box-shadow:0 2px 8px rgba(15,23,42,.04);
+}
+.card-h{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--line2);
+}
+.card-title{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;color:var(--navy)}
+.card-title i{width:4px;height:15px;border-radius:2px;background:var(--cyan);display:block}
+.card-sub{font-size:11.5px;color:var(--ink3)}
+
+.thesis{
+  margin:0 0 12px;padding:10px 13px;border-radius:10px;
+  background:linear-gradient(90deg,#F0F9FF,#F8FAFC);
+  border-left:3px solid #0284C7;
+  font-size:14px;font-weight:700;color:var(--navy);line-height:1.6;
+}
+.top3{display:flex;flex-direction:column;gap:8px}
+.top3-item{
+  display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:start;
+  padding:9px 11px;border-radius:10px;background:#F8FAFC;border:1px solid var(--line2);
+  transition:.14s;
+}
+.top3-item:hover{border-color:#BAE6FD;background:#F0F9FF}
+.top3-idx{
+  width:24px;height:24px;border-radius:7px;background:var(--navy);color:#38BDF8;
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.top3-t{font-size:13.5px;font-weight:700;color:var(--ink);line-height:1.45}
+.top3-t a:hover{color:var(--blue)}
+.top3-imp{font-size:12px;color:var(--ink2);margin-top:3px;line-height:1.45}
+.top3-src{font-size:11px;color:var(--ink3);white-space:nowrap;padding-top:2px}
+
+/* Chain Impact & Listed Stocks */
+.j-rows{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
+.j-row{
+  display:flex;align-items:flex-start;gap:8px;padding:8px 10px;
+  border-radius:9px;background:#F8FAFC;border:1px solid var(--line2);font-size:12.5px;
+}
+.dir{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;white-space:nowrap}
+.dir.bull{color:var(--green);background:var(--green-bg);border:1px solid #A7F3D0}
+.dir.bear{color:var(--red);background:var(--red-bg);border:1px solid #FECDD3}
+.dir.flat{color:var(--ink2);background:#E2E8F0}
+.j-seg{font-weight:700;color:var(--navy);white-space:nowrap}
+.j-txt{color:var(--ink2);line-height:1.48;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+.stocks-wrap{display:flex;flex-wrap:wrap;gap:7px}
+.stock-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 10px;border-radius:8px;background:#F8FAFC;border:1px solid var(--line);
+  font-size:12px;cursor:pointer;transition:.14s;
+}
+.stock-chip:hover{border-color:#0284C7;background:#F0F9FF}
+.stock-chip b{color:var(--navy)}
+.stock-chip span{font-size:11px;color:var(--ink3)}
+
+/* Visual Chain Segment Filter Strip */
+.seg-strip{
+  display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;
+}
+.seg-pill{
+  appearance:none;display:inline-flex;align-items:center;gap:6px;
+  padding:7px 13px;border-radius:10px;
+  background:var(--surface);border:1px solid var(--line);
+  font-size:12.5px;font-weight:700;color:var(--ink2);cursor:pointer;transition:.15s;
+}
+.seg-pill:hover{border-color:#0284C7;color:#0284C7}
+.seg-pill.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.seg-pill b{font-size:11px;padding:1px 6px;border-radius:999px;background:rgba(148,163,184,.18);color:inherit}
+.seg-pill.on b{background:rgba(0,212,255,.22);color:#5EEAD4}
+
+/* Compact Institutional News Table Card */
+.news-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;box-shadow:0 2px 10px rgba(15,23,42,.04);
+}
+.news-bar{
+  padding:12px 16px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#FAFBFD;
+}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{
+  appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink2);
+  font-size:12.5px;font-weight:700;padding:6px 13px;border-radius:8px;cursor:pointer;transition:.14s;
+}
+.tab:hover{border-color:#94A3B8;color:var(--ink)}
+.tab.on{background:#0284C7;border-color:#0284C7;color:#fff}
+.search-box{margin-left:auto;position:relative;min-width:210px}
+.search-box input{
+  width:100%;font-size:12.5px;padding:7px 12px;border:1px solid var(--line);
+  border-radius:8px;background:#fff;color:var(--ink);outline:none;
+}
+.search-box input:focus{border-color:#0284C7}
+
+/* Compact Table Rows */
+.nlist{display:flex;flex-direction:column}
+.nrow{
+  display:grid;grid-template-columns:72px 104px 1fr 145px;gap:12px;align-items:center;
+  padding:11px 16px;border-bottom:1px solid var(--line2);transition:.12s;
+}
+.nrow:hover{background:#F8FBFF}
+.nrow:last-child{border-bottom:0}
+.ndate{font-size:12px;font-weight:700;color:var(--ink3);white-space:nowrap}
+.ndate.today{color:#0284C7}
+.nseg{
+  font-size:11.5px;font-weight:700;color:#1E40AF;background:var(--blue-soft);
+  border-radius:6px;padding:3px 8px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.nmain{min-width:0}
+.ntitle{font-size:13.8px;font-weight:700;color:var(--ink);line-height:1.42}
+.ntitle a:hover{color:var(--blue)}
+.nsum{
+  font-size:12px;color:var(--ink2);margin-top:2px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.ntags{display:inline-flex;gap:5px;margin-left:6px;vertical-align:middle}
+.ctag{font-size:10.5px;font-weight:700;color:#0F766E;background:#F0FDFA;border:1px solid #CCFBF1;border-radius:4px;padding:0 5px}
+.nsrc{text-align:right;font-size:11.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vdot{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:999px;margin-bottom:2px}
+.vdot.cross{color:var(--green);background:var(--green-bg);border:1px solid #A7F3D0}
+.vdot.wx{color:#047857;background:#ECFDF5;border:1px solid #6EE7B7}
+
+.more-bar{
+  padding:12px 16px;text-align:center;background:#FAFBFD;border-top:1px solid var(--line2);
+  display:flex;align-items:center;justify-content:center;gap:12px;
+}
+.more-btn{
+  appearance:none;border:1px solid var(--line);background:#fff;color:var(--navy);
+  font-size:12.5px;font-weight:700;padding:7px 20px;border-radius:9px;cursor:pointer;
+}
+.more-btn:hover{border-color:#0284C7;color:#0284C7}
+
+/* Modal for Manual Update */
+.modal-bg{
+  position:fixed;inset:0;z-index:80;background:rgba(7,17,36,.62);backdrop-filter:blur(4px);
+  display:none;align-items:center;justify-content:center;padding:16px;
+}
+.modal-bg.on{display:flex}
+.modal{
+  width:100%;max-width:480px;background:#fff;border-radius:16px;
+  border:1px solid var(--line);box-shadow:0 24px 60px rgba(7,17,36,.35);
+  overflow:hidden;
+}
+.modal-h{
+  background:var(--navy);color:#fff;padding:14px 18px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.modal-h b{font-size:15px}
+.modal-x{appearance:none;border:0;background:transparent;color:#94A3B8;font-size:20px;cursor:pointer;line-height:1}
+.modal-x:hover{color:#fff}
+.modal-b{padding:16px 18px;display:flex;flex-direction:column;gap:12px;font-size:13px;color:var(--ink2)}
+.m-box{padding:12px 13px;border:1px solid var(--line);border-radius:11px;background:#F8FAFC}
+.m-box h4{margin:0 0 6px;font-size:13.5px;color:var(--navy)}
+.m-row{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.m-in{flex:1;min-width:180px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font-size:12.5px}
+.m-btn{
+  appearance:none;border:0;border-radius:8px;padding:8px 14px;font-size:12.5px;font-weight:700;cursor:pointer;
+  background:#0284C7;color:#fff;
+}
+.m-btn:hover{background:#0369A1}
+.m-btn.sec{background:#E2E8F0;color:var(--navy)}
+.m-btn.sec:hover{background:#CBD5E1}
+.m-status{font-size:12px;padding:8px 10px;border-radius:8px;background:#F0F9FF;color:#0369A1;display:none}
+.m-status.on{display:block}
+.m-status.err{background:var(--red-bg);color:var(--red)}
+.m-status.ok{background:var(--green-bg);color:var(--green)}
+
+.toast{
+  position:fixed;bottom:22px;right:22px;z-index:90;
+  background:var(--navy);color:#fff;border:1px solid var(--cyan);
+  padding:10px 16px;border-radius:10px;font-size:13px;font-weight:700;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);display:none;
+}
+.toast.on{display:block}
+
+footer{
+  margin-top:20px;font-size:11.5px;color:var(--ink3);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+}
+
+@media (max-width:960px){
+  .kpi-row{grid-template-columns:repeat(2,1fr)}
+  .exec-grid{grid-template-columns:1fr}
+  .nrow{grid-template-columns:64px 1fr;gap:6px 10px}
+  .nseg,.nsrc{grid-column:2;text-align:left;justify-self:start}
+}
+@media (max-width:600px){
+  .topbar-in{padding:10px 14px}
+  .wrap{padding:14px 12px 36px}
+  .top-meta{display:none}
+}
+
+/* Catalyst tags & Custom Source Panel */
+.cat-tag{display:inline-flex;align-items:center;padding:1px 7px;border-radius:4px;font-size:11px;font-weight:700;margin-right:6px;vertical-align:1px}
+.cat-mass{background:#ecfdf5;color:#047857;border:1px solid #a7f3d0}
+.cat-order{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+.cat-ai{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}
+.cat-fund{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+.cat-glms{background:#c8161d;color:#fff;border:1px solid #a31016}
+.cat-custom{background:#ecfeff;color:#0e7490;border:1px solid #a5f3fc}
+.addsrc-card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-red);border-radius:var(--r);padding:12px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.addsrc-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;cursor:pointer}
+.addsrc-head-l{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--navy);flex-wrap:wrap}
+.addsrc-head-sub{font-size:12px;color:var(--ink3);font-weight:400}
+.addsrc-body{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);display:none}
+.addsrc-body.open{display:block}
+.addsrc-grid{display:grid;grid-template-columns:2.4fr 1.1fr .9fr auto;gap:8px;align-items:center}
+@media(max-width:900px){.addsrc-grid{grid-template-columns:1fr}}
+.addsrc-in{height:36px;padding:0 11px;border:1px solid #cbd5e1;border-radius:8px;font-family:var(--font);font-size:13px;background:#f8fafc;color:var(--ink);width:100%}
+.addsrc-in:focus{outline:none;border-color:var(--cyan);background:#fff}
+.addsrc-btn{height:36px;padding:0 14px;border:none;border-radius:8px;background:var(--brand-red);color:#fff;font-family:var(--font);font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.addsrc-btn:hover{background:#a91218}
+.addsrc-btn.sec{background:#0f244a}
+.addsrc-btn.sec:hover{background:#18376e}
+.addsrc-btn.ghost{background:#f1f5f9;color:var(--ink);border:1px solid #cbd5e1}
+.addsrc-msg{margin-top:9px;padding:8px 11px;border-radius:8px;font-size:12.5px;line-height:1.5;display:none}
+.addsrc-msg.ok{display:block;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46}
+.addsrc-msg.err{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+.addsrc-msg.info{display:block;background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af}
+.addsrc-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.addsrc-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:#f8fafc;border:1px solid #cbd5e1;font-size:12px;color:var(--ink2)}
+.addsrc-pill b{color:var(--navy)}
+.addsrc-pill .stype{font-size:10.5px;padding:1px 5px;border-radius:4px;background:#e0f2fe;color:#0369a1;font-weight:700}
+.addsrc-pill button{border:none;background:none;color:#94a3b8;cursor:pointer;font-size:14px;line-height:1;padding:0 2px}
+.addsrc-pill button:hover{color:#dc2626}
+.addsrc-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+
 </style>
 </head>
 <body>
-<div class="wrap">
+<div style="height:4px;width:100%;background:linear-gradient(90deg,#c8161d 0%,#c8161d 64%,#22d3ee 100%);position:sticky;top:0;z-index:80"></div>
 
-  <header class="rpt-head">
-    <div class="kicker">国联民生研究所 · 汽车组 · 机器人产业研究</div>
-    <h1>机器人产业日报 <span class="issue" id="issue">第 — 期</span></h1>
-    <div class="head-row">
-      <span class="team" id="team">国联民生研究所汽车组</span>
-      <span class="dot"></span>
-      <span id="dateLabel">—</span>
-      <span class="dot"></span>
-      <span id="updateLabel">数据更新 —</span>
-      <div class="head-tools">
-        <a class="poster-entry" href="posters.html">海报画报</a>
-        <label class="arch">往期
-          <select id="archSelect" aria-label="选择往期日报"></select>
-        </label>
-        <span class="pill" id="statusPill"><i></i><span id="statusText">数据加载中</span></span>
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="brand-k">国联民生证券研究所 · 汽车组 · 机器人产业研究</div>
+      <div class="brand-t">
+        <span>机器人产业机构周报</span>
+        <span class="issue-tag" id="issueTag">最新一期</span>
       </div>
     </div>
-    <div class="past-bar" id="pastBar">
-      <span id="pastText">正在查看往期日报</span>
-      <button id="backLatest" type="button">回到最新一期</button>
+    <div class="top-meta">
+      <span class="live-dot"></span>
+      <span id="updateTime">更新于 加载中…</span>
     </div>
-  </header>
+    <div class="top-actions">
+      <select class="arch-sel" id="archSelect" aria-label="历史期数">
+        <option value="">最新一期</option>
+      </select>
+      <a class="tbtn poster" href="posters.html">🎨 科技画报</a>
+      <button class="tbtn" id="openAddSrcBtn" type="button">➕ 添加信源</button>
+      <button class="tbtn" id="copyBriefBtn" type="button">📋 复制机构简报</button>
+      <button class="tbtn cta" id="manualUpdateBtn" type="button">⚡ 手动立即更新</button>
+    </div>
+  </div>
+</header>
 
-  <section class="mainline" aria-label="今日主线">
-    <div class="sec-label">今日主线<span class="sub" id="modeLabel">规则口径</span></div>
-    <p id="mainline">数据加载中…</p>
-    <div class="facts" id="facts"></div>
+<main class="wrap">
+  <!-- KPI 4-Card Row -->
+  <section class="kpi-row">
+    <div class="kpi">
+      <div><div class="kpi-l">本周收录新闻</div><div class="kpi-sub" id="kpiWindow">近 72 小时至本周</div></div>
+      <div class="kpi-v cyan" id="kpiTotal">—</div>
+    </div>
+    <div class="kpi">
+      <div><div class="kpi-l">多源交叉印证</div><div class="kpi-sub">高置信度核心事件</div></div>
+      <div class="kpi-v up" id="kpiCross">—</div>
+    </div>
+    <div class="kpi">
+      <div><div class="kpi-l">大厂与整机动态</div><div class="kpi-sub">特斯拉/宇树/智元/英伟达</div></div>
+      <div class="kpi-v" id="kpiBigtech">—</div>
+    </div>
+    <div class="kpi">
+      <div><div class="kpi-l">有效信源通道</div><div class="kpi-sub">每 30 分钟自动抓取</div></div>
+      <div class="kpi-v" id="kpiSources">—</div>
+    </div>
   </section>
 
-  <section class="keychanges" aria-label="关键变化">
-    <div class="sec-label">关键变化<span class="sub" id="windowLabel">近 3 天 · 当日置顶</span></div>
-    <div id="keyChanges"></div>
+  <!-- 1-Screen Executive Institutional Briefing -->
+  <section class="exec-grid">
+    <div class="card">
+      <div class="card-h">
+        <div class="card-title"><i></i>本周核心主线与重点催化</div>
+        <div class="card-sub" id="dateLabel">—</div>
+      </div>
+      <p class="thesis" id="thesisText">加载中…</p>
+      <div class="top3" id="top3List"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-h">
+        <div class="card-title"><i></i>产业链方向与关联标的</div>
+        <div class="card-sub">点击标的筛选相关新闻</div>
+      </div>
+      <div class="j-rows" id="judgeList"></div>
+      <div class="stocks-wrap" id="stockList"></div>
+    </div>
   </section>
 
-  <section class="judgement" aria-label="利好利空判断">
-    <div class="sec-label">利好利空判断<span class="sub">按产业链环节 · 含传导逻辑</span></div>
-    <div id="judgement"></div>
-  </section>
+  <!-- Visual Chain Segment Filter -->
+  <section class="seg-strip" id="segStrip" aria-label="产业链环节筛选"></section>
 
-  <section class="listed" aria-label="受影响的中国上市公司">
-    <div class="sec-label">受影响的中国上市公司<span class="sub">A 股 · 代码已核验</span></div>
-    <div id="listedCompanies"></div>
-    <p class="co-note">公司来自已核验的 A 股产业链白名单，按新闻涉及的产业链环节匹配；代码与名称逐一核对，未覆盖的环节宁可不列。方向与影响程度为基于公开新闻的研判，不构成投资建议。</p>
-  </section>
-
-  <section class="top-news" aria-label="重点新闻">
-    <div class="sec-label">重点新闻<span class="sub" id="topCount">TOP 3-5</span></div>
-    <div id="topNews"></div>
-  </section>
-
-  <section class="signals" aria-label="值得跟踪的信号">
-    <div class="sec-label">值得跟踪的信号<span class="sub">量产 · 订单 · 融资 · 政策</span></div>
-    <div id="signals"></div>
-  </section>
-
-  <section class="dash" aria-label="分类详表">
-    <div class="sec-label">分类详表<span class="sub">可搜索 / 筛选 / 核对</span></div>
-    <div class="toolbar">
-      <div class="tabs" id="tabs" role="tablist" aria-label="资讯板块"></div>
-      <div class="filters">
-        <div class="frow">
-          <div class="search">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-            <input id="q" type="search" placeholder="搜索标题、摘要、来源…" autocomplete="off" aria-label="关键词搜索">
-            <span class="kbd">/</span>
-          </div>
-          <div class="chips" id="rangeChips"></div>
-        </div>
-        <div class="chips" id="companyChips" hidden></div>
-        <div class="chips" id="segmentChips" hidden></div>
+  <!-- Custom News Source / URL Validator Bar -->
+  <section class="addsrc-card" id="addSrcSection">
+    <div class="addsrc-head" id="addSrcToggle">
+      <div class="addsrc-head-l">
+        <span>➕ 添加新闻源 / 网址（自动合规校验）</span>
+        <span class="addsrc-head-sub">填入新闻直链、公众号文章、RSS 订阅源或官网域名，符合规范即刻收录</span>
+      </div>
+      <span style="font-size:12px;color:var(--brand-red);font-weight:700" id="addSrcArrow">展开添加 ▾</span>
+    </div>
+    <div class="addsrc-body" id="addSrcBody">
+      <div class="addsrc-grid">
+        <input class="addsrc-in" id="csUrl" type="url" placeholder="粘贴网址（如 https://mp.weixin.qq.com/s/... 或新闻链接 / RSS 源 / 官网域名）">
+        <input class="addsrc-in" id="csName" type="text" placeholder="名称或标题（选填，留空自动识别）">
+        <select class="addsrc-in" id="csBoard" aria-label="归属板块">
+          <option value="domestic">国内动态</option>
+          <option value="bigtech">大厂重点</option>
+          <option value="overseas">海外前沿</option>
+        </select>
+        <button class="addsrc-btn" id="csSubmitBtn" type="button">🔍 校验并添加</button>
+      </div>
+      <div class="addsrc-msg" id="csMsg"></div>
+      <div class="addsrc-list" id="csList"></div>
+      <div class="addsrc-actions" id="csActions" style="display:none">
+        <button class="addsrc-btn sec" id="csSyncBtn" type="button">☁️ 同步至云端并立即抓取</button>
+        <button class="addsrc-btn ghost" id="csExportBtn" type="button">⬇ 导出 custom_sources.json</button>
+        <span style="font-size:11.5px;color:var(--ink3)">合规规则：自动放行权威产业媒体、官网、学术与国联民生体系，拦截其他竞争券商信源。</span>
       </div>
     </div>
-    <main id="main">
-      <div class="skel" id="skeleton">
-        <div class="row"><div><div class="b" style="width:64px"></div></div><div><div class="b t"></div><div class="b s"></div></div></div>
-        <div class="row"><div><div class="b" style="width:52px"></div></div><div><div class="b t" style="width:74%"></div><div class="b s"></div></div></div>
+  </section>
+
+  <!-- Compact Institutional News Table -->
+  <section class="news-card">
+    <div class="news-bar">
+      <div class="tabs" id="boardTabs">
+        <button class="tab on" data-board="featured" type="button">本周精选</button>
+        <button class="tab" data-board="domestic" type="button">国内动态</button>
+        <button class="tab" data-board="overseas" type="button">海外前沿</button>
+        <button class="tab" data-board="bigtech" type="button">大厂重点</button>
+        <button class="tab" data-board="wechat" type="button">权威公众号</button>
+        <button class="tab" data-board="yanjiu" type="button">国联民生专栏</button>
       </div>
-    </main>
+      <div class="search-box">
+        <input id="qInput" type="search" placeholder="搜公司、环节、关键词（如 宇树 / 丝杠）">
+      </div>
+    </div>
+    <div class="nlist" id="newsList"></div>
+    <div class="more-bar" id="moreBar" style="display:none">
+      <button class="more-btn" id="moreBtn" type="button">展开更多新闻</button>
+    </div>
   </section>
 
   <footer>
-    <div class="disclaimer">
-      <b>免责声明：</b>本资料仅供交流参考，不构成投资建议。
-      <span class="note">以上为通用占位表述，可由机构替换为正式合规模板（修改 index.html 页脚文字即可）。</span>
-    </div>
-    <div class="legend">
-      <span><b>日报结构</b>：今日主线 → 关键变化（近 3 天，当日置顶）→ 利好利空判断（按产业链环节）→ 受影响的中国上市公司 → 重点新闻 → 行业信号 → 四板块详情。结构固定，不随日期漂移。</span>
-    </div>
-    <div class="legend">
-      <span><b>数据口径</b>：公开 RSS（含境外可访问的中文转载/聚合站）、按站点限定的定向检索、官方博客与已认证公众号；每条保留来源与原文链接，摘要为原文摘录，英文条目附中文译文。国内站直连被拦时，用锁定该站域名的定向检索取稿，页面仍按原站署名，并在条目与「抓取状态」中注明取数通道；转载稿会标「转载」。抓取失败或无更新的通道在下方「抓取状态」中逐条标出，不用虚构内容填充。</span>
-    </div>
-    <div class="legend">
-      <span><b>信息核对</b>：同一事件在 ≥2 家独立站点出现时标 <span class="vbadge cross">✓ 已核</span>。点来源名可核对原文与发布时间。</span>
-    </div>
-    <div class="legend">
-      <span><b>日报生成</b>：规则先按事件聚类筛候选池（多家印证 / 硬信息 / 头部公司），再由 DeepSeek 在候选池内排序并撰写影响判断；无 key 或调用失败时自动使用规则口径，页面不会空白。</span>
-    </div>
-    <details id="srcdetails">
-      <summary>抓取状态与来源清单</summary>
-      <div id="srcbody"></div>
-    </details>
-    <details>
-      <summary>口径与限制</summary>
-      <div style="padding:8px 0 2px 0">
-        摘要为原文摘录（英文条目机翻成中文，保留英文原标题可核对），不做二次改写；标题与链接均指向原始页面。
-        重点新闻、关键变化与信号的链接一律取自本轮真实条目，不由模型生成。
-        公众号白名单只收已认证账号，券商类只收录国联民生证券汽车组「汽车琰究」；通过搜狗微信检索抓取，若触发反爬或无更新，会在「抓取状态」中标记，不用其他来源顶替、不伪造内容。
-        抓取失败或某板块为空的来源会在上表标红，页面不会用虚构内容填充。
-      </div>
-    </details>
+    <div>数据来源：全球权威科技/财经媒体直连 RSS、Google News 实时高频频道、大厂官方博客与已认证微信公众号白名单。每 30 分钟自动抓取更新。</div>
+    <div>国联民生证券研究所 · 汽车组 · 本资料仅供交流参考，不构成投资建议。</div>
   </footer>
+</main>
+
+<!-- Manual Update Modal -->
+<div class="modal-bg" id="updateModal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-h">
+      <b>⚡ 手动立即更新（定时之外即时抓取）</b>
+      <button class="modal-x" id="closeModal" type="button" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-b">
+      <div class="m-box">
+        <h4>方式一：立即刷新线上最新数据（免配置）</h4>
+        <div>跳过浏览器缓存，立刻拉取最新发布的 <code>data.json</code> 并刷新本页。</div>
+        <div class="m-row">
+          <button class="m-btn" id="btnRefreshNow" type="button">🔄 立即刷新页面数据</button>
+          <a class="m-btn sec" id="btnOpenActions" href="https://github.com" target="_blank" rel="noopener">↗ 打开 GitHub Actions 点 Run workflow</a>
+        </div>
+      </div>
+
+      <div class="m-box">
+        <h4>方式二：网页一键触发云端立即抓取（需填一次 GitHub Token）</h4>
+        <div>填写仅含 <b>Actions: Read and write</b> 权限的 GitHub Token（只保存在你本机浏览器，不上传仓库），点击即可直接远程启动一次完整抓取并自动刷新页面。</div>
+        <div class="m-row">
+          <input class="m-in" id="ghRepoIn" type="text" placeholder="仓库如 Finn-TF/robot-news-board">
+        </div>
+        <div class="m-row">
+          <input class="m-in" id="ghTokenIn" type="password" placeholder="粘贴 GitHub Fine-Grained Token (github_pat_...)">
+          <button class="m-btn" id="btnDispatchNow" type="button">🚀 立即触发抓取</button>
+        </div>
+      </div>
+
+      <div class="m-status" id="mStatus"></div>
+    </div>
+  </div>
 </div>
 
-<script src="data.js"></script>
+<div class="toast" id="toast"></div>
+
+<script src="data.js">
+  // Custom News Source Bar Events
+  function toggleAddSrc(forceOpen){
+    var body = $("addSrcBody"), arrow = $("addSrcArrow");
+    if(!body) return;
+    var open = (typeof forceOpen === "boolean") ? forceOpen : !body.classList.contains("open");
+    body.classList.toggle("open", open);
+    if(arrow) arrow.textContent = open ? "收起 ▴" : "展开添加 ▾";
+  }
+  if($("addSrcToggle")) $("addSrcToggle").addEventListener("click", function(){ toggleAddSrc(); });
+  if($("openAddSrcBtn")) $("openAddSrcBtn").addEventListener("click", function(){
+    toggleAddSrc(true);
+    $("addSrcSection").scrollIntoView({behavior:"smooth", block:"center"});
+    if($("csUrl")) $("csUrl").focus();
+  });
+  if($("csSubmitBtn")) $("csSubmitBtn").addEventListener("click", function(){
+    var res = validateCustomUrl($("csUrl").value, $("csName").value);
+    if(!res.ok){ showCsMsg("err", "❌ " + res.msg); return; }
+    var list = loadCustomSourcesLocal();
+    list.unshift({
+      name: res.name, url: res.url, type: res.type, typeLabel: res.typeLabel,
+      host: res.host, board: $("csBoard").value || "domestic",
+      added_at: new Date().toISOString()
+    });
+    saveCustomSourcesLocal(list);
+    $("csUrl").value = ""; $("csName").value = "";
+    renderCustomSourceList();
+    renderList();
+    var extra = (res.type==="article" || res.type==="wechat")
+      ? "，并已即时置顶展示在下方新闻列表！点击「☁️ 同步至云端」即可永久保存。"
+      : "！点击「☁️ 同步至云端并立即抓取」即可纳入每 30 分钟后台自动抓取。";
+    showCsMsg("ok", "✅ 合规校验通过（识别为：" + res.typeLabel + "）：「" + res.name + "」已加入清单" + extra);
+  });
+  if($("csExportBtn")) $("csExportBtn").addEventListener("click", function(){
+    var blob = new Blob([buildCustomSourcesJsonPayload()], {type:"application/json;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "custom_sources.json";
+    a.click();
+    showCsMsg("info", "已下载 custom_sources.json：将其上传覆盖至 GitHub 仓库根目录，后续每 30 分钟抓取都会自动生效。");
+  });
+  if($("csSyncBtn")) $("csSyncBtn").addEventListener("click", function(){
+    var repo = (localStorage.getItem("rnb_repo") || detectRepo() || "Finn-TF/robot-news-board").trim();
+    var tok = (localStorage.getItem("rnb_token") || "").trim();
+    if(!tok){
+      showCsMsg("info", "尚未配置 GitHub Token：请先点击右上角「⚡ 手动立即更新」填入一次 Fine-Grained Token（勾选 Contents 与 Actions 读写权限），或直接点右侧「⬇ 导出 custom_sources.json」手动上传。");
+      return;
+    }
+    showCsMsg("info", "正在将自定义信源同步至 GitHub 仓库 " + repo + "/custom_sources.json ...");
+    var apiUrl = "https://api.github.com/repos/" + repo + "/contents/custom_sources.json";
+    var hdrs = {"Authorization":"Bearer " + tok, "Accept":"application/vnd.github+json", "Content-Type":"application/json"};
+    fetch(apiUrl, {headers: hdrs}).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+    .then(function(existing){
+      var contentB64 = btoa(unescape(encodeURIComponent(buildCustomSourcesJsonPayload())));
+      var body = {message: "chore: update custom_sources.json from web UI", content: contentB64, branch: "main"};
+      if(existing && existing.sha) body.sha = existing.sha;
+      return fetch(apiUrl, {method:"PUT", headers:hdrs, body:JSON.stringify(body)});
+    }).then(function(res){
+      if(!res.ok) throw new Error("GitHub API 返回 HTTP " + res.status + "（请确认 Token 包含 Contents: Read and write 权限）");
+      return fetch("https://api.github.com/repos/" + repo + "/actions/workflows/fetch.yml/dispatches", {
+        method:"POST", headers:hdrs, body:JSON.stringify({ref:"main"})
+      });
+    }).then(function(r2){
+      if(r2 && r2.ok){
+        showCsMsg("ok", "✅ 已成功同步至云端 custom_sources.json 并触发后台立即抓取！约 1–2 分钟后刷新即可看到新信源内容。");
+      } else {
+        showCsMsg("ok", "✅ 已成功同步至云端 custom_sources.json，将在下一次 30 分钟定时抓取时自动生效。");
+      }
+    }).catch(function(err){
+      showCsMsg("err", "云端同步失败：" + err.message + "。你也可以点右侧「⬇ 导出 custom_sources.json」手动上传。");
+    });
+  });
+  renderCustomSourceList();
+
+</script>
 <script>
 (function(){
   "use strict";
-  var TABS = [
-    {key:"domestic", name:"国内新闻", short:"国内"},
-    {key:"overseas", name:"海外新闻", short:"海外"},
-    {key:"bigtech",  name:"机器人大厂", short:"大厂"},
-    {key:"jokes",    name:"近期段子", short:"段子"}
-  ];
-  var state = {tab:"domestic", q:"", range:"all", company:null, segment:null};
-  // 「机器人大厂」标准集合：抓取脚本 ROBOT_COMPANIES 与此保持一致
-  var COMPANIES = ["OpenAI","特斯拉","英伟达","谷歌 DeepMind","Meta",
-                   "宇树 Unitree","优必选 UBTECH","智元 AgiBot","Figure",
-                   "Boston Dynamics","Agility","1X","Physical Intelligence"];
-  var DATA = null, LATEST = null, ARCH = [];
-
+  var DATA = window.ROBOT_NEWS_DATA || {};
+  var state = { board:"featured", seg:"全部", q:"", expanded:false, limit:12 };
   var $ = function(id){ return document.getElementById(id); };
+  var esc = function(s){
+    return String(s==null?"":s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  };
+  function toast(msg){
+    var t=$("toast"); t.textContent=msg; t.classList.add("on");
+    clearTimeout(toast._tm);
+    toast._tm=setTimeout(function(){ t.classList.remove("on"); }, 2600);
+  }
+  function fmtDate(iso){
+    if(!iso) return "—";
+    var s=String(iso);
+    return s.length>=10 ? s.slice(5,10) : s;
+  }
+  function isToday(iso){
+    var d=(DATA.report&&DATA.report.date)||"";
+    return d && String(iso||"").indexOf(d)===0;
+  }
+  function allBoardItems(){
+    var b=DATA.boards||{};
+    var arr=[].concat(
+      (b.domestic&&b.domestic.items)||[],
+      (b.bigtech&&b.bigtech.items)||[],
+      (b.overseas&&b.overseas.items)||[]
+    );
+    var seen={}, out=[];
+    arr.forEach(function(it){
+      var k=it.id||it.url||it.title;
+      if(!seen[k]){ seen[k]=1; out.push(it); }
+    });
+    out.sort(function(a,b){
+      var vc=((b.verify&&b.verify.count)||1)-((a.verify&&a.verify.count)||1);
+      if(state.board==="featured" && vc!==0) return vc;
+      return String(b.published||"").localeCompare(String(a.published||""));
+    });
+    return out;
+  }
 
-  function esc(s){
-    return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;")
-      .replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  function detectRepo(){
+    var saved=localStorage.getItem("rnb_gh_repo");
+    if(saved) return saved;
+    var h=location.hostname||"", p=(location.pathname||"").replace(/^\/+|\/+$/g,"").split("/")[0]||"";
+    if(h.endsWith(".github.io") && p){
+      return h.replace(".github.io","") + "/" + p;
+    }
+    return "Finn-TF/robot-news-board";
   }
-  function hl(text, q){
-    var safe = esc(text);
-    if(!q) return safe;
-    var re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")", "gi");
-    return safe.replace(re, "<mark>$1</mark>");
-  }
-  function pad(n){ return n<10?"0"+n:String(n); }
 
-  function cnNow(){
-    return new Date(Date.now() + (new Date().getTimezoneOffset() + 480) * 60000);
+
+  /* ---------- Catalyst Tagging for Fund/Institutional Readability ---------- */
+  function getCatalystTag(item){
+    var text = ((item.title||"") + " " + (item.summary||"") + " " + (item.source||""));
+    if(item._custom) return '<span class="cat-tag cat-custom">自定义收录</span>';
+    if(/国联民生|汽车琰究/.test(text)) return '<span class="cat-tag cat-glms">国联民生视角</span>';
+    if(/订单|定点|中标|签约|采购|大单|供货/.test(text)) return '<span class="cat-tag cat-order">订单/定点</span>';
+    if(/量产|交付|进厂|产线|实训|万台|商用|出货/.test(text)) return '<span class="cat-tag cat-mass">量产/交付</span>';
+    if(/融资|估值|IPO|上市|并购|基金|领投|轮/.test(text)) return '<span class="cat-tag cat-fund">资本/融资</span>';
+    if(/大模型|VLA|世界模型|具身智能|GR00T|灵巧手|丝杠|减速器|传感器|芯片/.test(text)) return '<span class="cat-tag cat-ai">技术/核心部件</span>';
+    return "";
   }
-  function dayParts(iso){
-    if(!iso) return {date:"", hhmm:"", today:false};
-    var m = iso.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
-    if(!m) return {date:"", hhmm:"", today:false};
-    var now = cnNow();
-    var today = (m[1]==now.getFullYear() && +m[2]==now.getMonth()+1 && +m[3]==now.getDate());
-    var yest = new Date(now.getTime() - 86400000);
-    var isYest = (m[1]==yest.getFullYear() && +m[2]==yest.getMonth()+1 && +m[3]==yest.getDate());
+
+  /* ---------- Custom News Source Validator & Cloud Sync ---------- */
+  var CS_KEY = "glms_custom_sources_v1";
+  var COMPETING_BROKERS = ["中信证券","中金公司","中金点睛","华泰证券","国泰君安","海通证券","广发证券","招商证券","申万宏源","银河证券","兴业证券","天风证券","长江证券","东吴证券","浙商证券","开源证券","方正证券","安信证券","国信证券","光大证券","平安证券","东方证券","中信建投","国盛证券"];
+  var ALLOWED_GLMS = ["国联民生","国联证券","民生证券","汽车琰究"];
+
+  function loadCustomSourcesLocal(){
+    try{ return JSON.parse(localStorage.getItem(CS_KEY)||"[]") || []; }catch(e){ return []; }
+  }
+  function saveCustomSourcesLocal(arr){
+    try{ localStorage.setItem(CS_KEY, JSON.stringify(arr)); }catch(e){}
+  }
+  function getCustomDirectItems(){
+    return loadCustomSourcesLocal().filter(function(x){ return x.type==="article" || x.type==="wechat"; }).map(function(x){
+      return {
+        title: x.name,
+        summary: "已通过合规校验并即时收录（" + (x.typeLabel||"自定义直链") + "），点击标题直达原文；同步至云端后将自动纳入定时抓取。",
+        url: x.url,
+        published: x.added_at || new Date().toISOString(),
+        source: "自定义 · " + (x.host||"用户提交"),
+        segment: "自定义信源",
+        board: x.board || "domestic",
+        _custom: true
+      };
+    });
+  }
+  function detectSourceType(urlStr){
+    try{
+      var u = new URL(urlStr);
+      var low = urlStr.toLowerCase();
+      if(u.hostname.indexOf("mp.weixin.qq.com")>=0) return {type:"wechat", label:"公众号文章/合集"};
+      if(/rss|feed|\.xml|atom/.test(low)) return {type:"rss", label:"RSS 订阅源"};
+      if(!u.pathname || u.pathname==="/") return {type:"site", label:"站点全站追踪"};
+      return {type:"article", label:"新闻直链"};
+    }catch(e){ return null; }
+  }
+  function validateCustomUrl(urlStr, nameStr){
+    var uStr = String(urlStr||"").trim();
+    if(!/^https?:\/\/[^\s]+$/i.test(uStr)){
+      return {ok:false, msg:"网址格式无效：请填写以 http:// 或 https:// 开头的完整网址。"};
+    }
+    var u;
+    try{ u = new URL(uStr); }catch(e){ return {ok:false, msg:"无法解析该网址，请检查拼写。"}; }
+    if(!u.hostname || u.hostname.indexOf(".")<0){
+      return {ok:false, msg:"域名无效，请填写合法的公开网站地址。"};
+    }
+    var blob = (nameStr||"") + " " + uStr;
+    var isCompeting = COMPETING_BROKERS.some(function(w){ return blob.indexOf(w)>=0; });
+    var isGlms = ALLOWED_GLMS.some(function(w){ return blob.indexOf(w)>=0; });
+    if(isCompeting && !isGlms){
+      return {ok:false, msg:"合规审查未通过：按研究所收录规则，券商类信源仅收录国联民生证券研究所体系，暂不接入其他券商来源。"};
+    }
+    var existing = loadCustomSourcesLocal();
+    if(existing.some(function(x){ return x.url===uStr; })){
+      return {ok:false, msg:"该网址已在自定义信源列表中，无需重复添加。"};
+    }
+    var det = detectSourceType(uStr);
     return {
-      date: m[2]+"-"+m[3], hhmm: m[4]+":"+m[5], today: today,
-      label: today ? "今天" : (isYest ? "昨天" : m[2]+"-"+m[3])
+      ok:true,
+      type: det.type,
+      typeLabel: det.label,
+      host: u.hostname.replace(/^www\./,""),
+      url: uStr,
+      name: String(nameStr||"").trim() || u.hostname.replace(/^www\./,"")
     };
   }
-  function mmdd(iso){
-    var p = dayParts(iso);
-    return p.date ? p.date + " " + p.hhmm : "—";
+  function showCsMsg(cls, text){
+    var el = $("csMsg");
+    if(!el) return;
+    el.className = "addsrc-msg " + cls;
+    el.textContent = text;
   }
-  function ageHours(iso){
-    var t = Date.parse(iso);
-    return isNaN(t) ? 1e9 : (Date.now() - t) / 3600000;
-  }
-
-  function items(){ return DATA && DATA.boards && DATA.boards[state.tab] ? DATA.boards[state.tab].items || [] : []; }
-  function board(){ return DATA.boards[state.tab]; }
-
-  var SEGMENTS = ["大模型与算法","感知与传感器","执行器与关节","减速器与传动","伺服与电机",
-                  "材料与结构件","量产与供应链","融资与政策","落地应用与场景","本体与整机","其他"];
-
-  function segOf(it){ return it.segment || "其他"; }
-
-  function baseItems(){
-    var q = state.q.trim().toLowerCase();
-    return items().filter(function(it){
-      if(state.range === "today" && ageHours(it.published) > 24) return false;
-      if(state.range === "week" && ageHours(it.published) > 24*7) return false;
-      if(state.company && (it.companies||[]).indexOf(state.company) < 0) return false;
-      if(!q) return true;
-      var hay = (it.title+" "+(it.title_original||"")+" "+(it.summary||"")+" "+(it.source||"")+" "+(it.companies||[]).join(" ")).toLowerCase();
-      return hay.indexOf(q) >= 0;
-    });
-  }
-
-  function filterItems(){
-    return baseItems().filter(function(it){
-      return !state.segment || segOf(it) === state.segment;
-    }).sort(function(a,b){ return (b.published||"").localeCompare(a.published||""); });
-  }
-
-  // ---------- 往期归档 ----------
-  function isLatest(){ return DATA && LATEST && DATA.report && LATEST.report && DATA.report.date === LATEST.report.date; }
-
-  function renderArch(){
-    var sel = $("archSelect");
-    if(!ARCH || !ARCH.length){
-      sel.innerHTML = '<option>暂无归档</option>'; sel.disabled = true; return;
+  function renderCustomSourceList(){
+    var arr = loadCustomSourcesLocal();
+    var box = $("csList"), act = $("csActions");
+    if(!box) return;
+    if(!arr.length){
+      box.innerHTML = "";
+      if(act) act.style.display = "none";
+      return;
     }
-    sel.disabled = false;
-    var cur = (DATA && DATA.report) ? DATA.report.date : "";
-    var list = ARCH.slice().sort(function(a,b){ return (b.date||"").localeCompare(a.date||""); });
-    sel.innerHTML = list.map(function(e){
-      var lab = "第 " + (e.issue_no || "—") + " 期 · " + (e.date || "").slice(5)
-        + (e.date === (list[0] && list[0].date) ? "（最新）" : "");
-      return '<option value="'+esc(e.date)+'"'+(e.date===cur?' selected':'')+'>'+esc(lab)+'</option>';
+    if(act) act.style.display = "flex";
+    box.innerHTML = arr.map(function(it, idx){
+      return '<span class="addsrc-pill"><span class="stype">'+esc(it.typeLabel||it.type)+'</span><b>'+esc(it.name)+'</b><button type="button" data-del-cs="'+idx+'" title="移除">×</button></span>';
     }).join("");
-  }
-
-  function setPastBar(){
-    var on = !isLatest();
-    $("pastBar").className = "past-bar" + (on ? " on" : "");
-    if(on && DATA.report){
-      $("pastText").textContent = "正在查看往期：第 " + (DATA.report.issue_no||"—") + " 期 · " + (DATA.report.date_label||DATA.report.date);
-    }
-  }
-
-  function switchDay(date){
-    if(!date || !LATEST) return;
-    var latestDate = LATEST.report ? LATEST.report.date : "";
-    if(date === latestDate){
-      DATA = LATEST; state.tab = "domestic"; state.company = null; state.segment = null; renderAll();
-      history.replaceState(null,"",location.pathname); window.scrollTo({top:0,behavior:"smooth"});
-      return;
-    }
-    fetch("archive/" + date + ".json", {cache:"no-store"})
-      .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-      .then(function(j){
-        DATA = j; state.tab = "domestic"; state.q = ""; state.company = null; state.segment = null;
-        if($("q")) $("q").value = "";
-        renderAll(); window.scrollTo({top:0,behavior:"smooth"});
-        try{ history.replaceState(null,"",location.pathname + "?date=" + date); }catch(e){}
-      })
-      .catch(function(){
-        alert("读取往期归档失败。\n本地双击打开时无法读取 archive 目录，请用本地服务（python -m http.server 8765）或访问线上页面。");
-        $("archSelect").value = (DATA.report ? DATA.report.date : latestDate);
-      });
-  }
-
-  // ---------- 关键变化 / 利好利空 / 上市公司 ----------
-  function firstLink(links){
-    var list = (links||[]).filter(function(l){ return l && l.url; });
-    return list.length ? list[0] : null;
-  }
-  function dirClass(d){ return d === "利好" ? "bull" : (d === "利空" ? "bear" : "flat"); }
-
-  function renderKeyChanges(rep){
-    var list = (rep && rep.key_changes) || [];
-    if(!list.length){
-      $("keyChanges").innerHTML = '<p class="sig-empty">近三日暂无明确变化信号。</p>';
-      return;
-    }
-    var today = (rep && rep.date) || "";
-    $("keyChanges").innerHTML = '<ul class="kc-list">' + list.map(function(k){
-      var first = firstLink(k.links);
-      var txt = esc(k.text);
-      if(first) txt = '<a href="'+esc(first.url)+'" target="_blank" rel="noopener noreferrer">'+txt+'</a>';
-      var d = (k.date || "").slice(5);
-      var isToday = k.date && k.date === today;
-      var src = first ? (first.source || first.host || "原文") : "";
-      return '<li class="kc">'
-        + '<span class="kd'+(isToday?" today":"")+'">'+(isToday?"今天":esc(d||"—"))+'</span>'
-        + '<span class="kt">'+txt+'</span>'
-        + '<span class="ks">'+esc(src)+'</span></li>';
-    }).join("") + '</ul>';
-  }
-
-  function renderJudgement(rep){
-    var j = (rep && rep.judgement) || {};
-    var items = j.items || [];
-    var summary = j.summary || "近三日未出现明确的方向性信号，整体判断中性。";
-    var html = '<p class="j-sum">'+esc(summary)+'</p>';
-    if(items.length){
-      html += '<ul class="j-list">' + items.map(function(it){
-        var cls = dirClass(it.direction);
-        return '<li class="j-item">'
-          + '<span class="jdir '+cls+'">'+esc(it.direction||"中性")+'</span>'
-          + '<span class="jseg">'+esc(it.segment||"产业链")+'</span>'
-          + '<span class="jlogic">'+esc(it.logic||"暂无明确信号")+'</span></li>';
-      }).join("") + '</ul>';
-    }else{
-      html += '<p class="sig-empty">暂无按环节拆分的方向判断。</p>';
-    }
-    $("judgement").innerHTML = html;
-  }
-
-  function renderListed(rep){
-    var list = (rep && rep.listed_companies) || [];
-    if(!list.length){
-      $("listedCompanies").innerHTML = '<p class="sig-empty">本期新闻尚不足以归因到具体 A 股标的，暂不列示。</p>';
-      return;
-    }
-    $("listedCompanies").innerHTML = '<div class="co-list">' + list.map(function(co){
-      var cls = dirClass(co.direction);
-      return '<div class="co-card">'
-        + '<div class="co-top"><span class="co-name">'+esc(co.name)+'</span>'
-        + '<span class="co-code">'+esc(co.code)+'</span>'
-        + '<span class="co-seg">'+esc(co.segment||"产业链")+'</span>'
-        + '<span class="co-dir jdir '+cls+'">'+esc(co.direction||"中性")+'</span></div>'
-        + '<p class="co-reason">'+esc(co.reason||"")+'</p>'
-        + '<div class="co-meta"><span>影响程度：'+esc(co.impact||"—")+'</span>'
-        + '<span>确定性：'+esc(co.confidence||"—")+'</span></div>'
-        + '</div>';
-    }).join("") + '</div>';
-  }
-
-  // ---------- 日报主体 ----------
-  function renderReport(){
-    var rep = DATA.report;
-    $("team").textContent = (rep && rep.team) || "国联民生研究所汽车组";
-    $("issue").textContent = "第 " + ((rep && rep.issue_no) || "—") + " 期";
-    $("dateLabel").textContent = (rep && rep.date_label) || DATA.generated_label || "—";
-    $("updateLabel").textContent = "数据更新 " + (DATA.generated_label || "—");
-    $("mainline").textContent = (rep && rep.mainline) || "本期暂无主线判断，请查看下方分类详表。";
-    var mode = "规则口径";
-    if(rep && rep.mode === "deepseek"){
-      mode = "DeepSeek 辅助生成" + (rep.llm && rep.llm.model ? " · " + rep.llm.model : "");
-    }
-    $("modeLabel").textContent = mode;
-
-    var st = (rep && rep.stats) || {};
-    var srcN = (DATA.source_report||[]).length;
-    var okN = (DATA.source_report||[]).filter(function(s){ return s.status === "ok"; }).length;
-    var media = {};
-    ["domestic","overseas","bigtech"].forEach(function(k){
-      ((DATA.boards[k]||{}).items||[]).forEach(function(it){ media[it.source]=1; });
-    });
-    $("facts").innerHTML =
-      '<span>近 '+((rep && rep.stats && rep.stats.window_days) || 3)+' 天 <b>'+((rep && rep.stats && rep.stats.items) || 0)+'</b>条</span>'+
-      '<span><b>'+((rep && rep.stats && rep.stats.today) || 0)+'</b>条当日</span>'+
-      '<span><b>'+(st.cross||0)+'</b>条多家印证</span>'+
-      '<span><b>'+Object.keys(media).length+'</b>家媒体</span>'+
-      '<span><b>'+okN+'/'+srcN+'</b>通道成功</span>';
-    if(rep && rep.window){
-      $("windowLabel").textContent = "近 " + (rep.window.days||3) + " 天 · " + (rep.window.from||"").slice(5,10)
-        + " 至 " + (rep.window.to||"").slice(5,10) + " · 当日置顶";
-    }
-    renderKeyChanges(rep);
-    renderJudgement(rep);
-    renderListed(rep);
-
-    var tops = (rep && rep.top_news) || [];
-    $("topCount").textContent = tops.length ? ("TOP " + tops.length) : "暂无";
-    $("topNews").innerHTML = tops.length ? tops.map(function(t,i){
-      var links = (t.links||[]).filter(function(l){ return l && l.url; });
-      var first = links[0];
-      var event = esc(t.event);
-      if(first) event = '<a href="'+esc(first.url)+'" target="_blank" rel="noopener noreferrer">'+event+'</a>';
-      var badge = t.level === "cross"
-        ? '<span class="vbadge cross">✓ 多家印证'+(t.count>2?" · "+t.count+" 家":"")+'</span>'
-        : '';
-      var names = links.slice(0,3).map(function(l){
-        return '<a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer" title="'+esc(l.title||"")+'">'
-          + esc(l.source || l.host || "原文") + '</a>';
-      }).join('<span class="vsep">/</span>');
-      var tags = (t.companies||[]).map(function(c){ return '<span class="tag">'+esc(c)+'</span>'; }).join("");
-      var goto = first ? '<a class="goto" href="'+esc(first.url)+'" target="_blank" rel="noopener noreferrer">原文 ↗</a>' : "";
-      return '<article class="tcard'+(i===0?" lead":"")+'">'
-        + '<div class="trank">'+pad(i+1)+'</div>'
-        + '<div><h2 class="tevent">'+event+'</h2>'
-        + (t.detail ? '<p class="tdetail">'+esc(t.detail)+'</p>' : '')
-        + '<div class="timpact"><b>影响判断</b>'+esc(t.impact||"暂无明确信号")+'</div>'
-        + '<div class="tmeta">'+badge+'<span class="vsrc">'+names+'</span>'
-        + '<span class="vsep">·</span><span>'+esc(mmdd(t.published))+'</span>'+tags+goto+'</div>'
-        + '</div></article>';
-    }).join("") : '<p class="sig-empty">本期暂无重点新闻（抓取条目不足或全部未通过核对）。</p>';
-
-    var sigs = (rep && rep.signals) || [];
-    $("signals").innerHTML = sigs.length
-      ? '<ul class="sig-list">'+sigs.map(function(s){
-          var txt = esc(s.text);
-          if(s.url) txt = '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+txt+'</a>';
-          return '<li class="sig"><span class="stag">'+esc(s.tag||"动态")+'</span>'
-            + '<span class="stext">'+txt+'</span>'
-            + '<span class="sdate">'+esc((s.published||"").slice(5,10))+' · '+esc(s.source||"")+'</span></li>';
-        }).join("")+'</ul>'
-      : '<p class="sig-empty">暂无明确信号。</p>';
-  }
-
-  function renderTabs(){
-    var host = $("tabs");
-    host.innerHTML = TABS.map(function(t){
-      var n = (DATA.boards[t.key] && DATA.boards[t.key].items) ? DATA.boards[t.key].items.length : 0;
-      return '<button class="tab" role="tab" data-key="'+t.key+'" aria-selected="'+(state.tab===t.key)+'">'
-        + '<span>'+t.name+'</span><b>'+(n||"–")+'</b></button>';
-    }).join("");
-    Array.prototype.forEach.call(host.querySelectorAll(".tab"), function(btn){
+    box.querySelectorAll("[data-del-cs]").forEach(function(btn){
       btn.addEventListener("click", function(){
-        state.tab = btn.dataset.key; state.company = null; state.q = ""; state.segment = null; $("q").value = "";
-        syncUrl(); renderAll(); window.scrollTo({top:0, behavior:"smooth"});
+        var list = loadCustomSourcesLocal();
+        list.splice(Number(btn.getAttribute("data-del-cs")), 1);
+        saveCustomSourcesLocal(list);
+        renderCustomSourceList();
+        renderList();
+        toast("已移除自定义信源");
       });
     });
   }
-
-  function renderChips(){
-    var ranges = [["all","不限时间"],["today","近 24 小时"],["week","近 7 天"]];
-    $("rangeChips").innerHTML = ranges.map(function(r){
-      return '<button class="chip" data-range="'+r[0]+'" aria-pressed="'+(state.range===r[0])+'">'+r[1]+'</button>';
-    }).join("");
-    Array.prototype.forEach.call($("rangeChips").querySelectorAll(".chip"), function(c){
-      c.addEventListener("click", function(){ state.range = c.dataset.range; renderAll(); });
-    });
-
-    var box = $("companyChips");
-    if(state.tab === "bigtech"){
-      var counts = {};
-      items().forEach(function(it){ (it.companies||[]).forEach(function(c){ counts[c]=(counts[c]||0)+1; }); });
-      var extra = Object.keys(counts).filter(function(c){ return COMPANIES.indexOf(c) < 0; });
-      var list = COMPANIES.concat(extra.sort(function(a,b){ return counts[b]-counts[a]; }));
-      box.hidden = false;
-      var html = '<button class="chip" data-co="" aria-pressed="'+(state.company===null)+'">全部大厂</button>';
-      html += list.map(function(c){
-        var n = counts[c] || 0;
-        return '<button class="chip'+(n?"":" zero")+'" data-co="'+esc(c)+'" aria-pressed="'+(state.company===c)+'" title="'+(n?"":"本期无收录")+'">'+esc(c)+' <span class="mono" style="opacity:.55">'+n+'</span></button>';
-      }).join("");
-      box.innerHTML = html;
-      Array.prototype.forEach.call(box.querySelectorAll(".chip"), function(c){
-        c.addEventListener("click", function(){ state.company = c.dataset.co || null; renderAll(); });
-      });
-    }else{
-      box.hidden = true; box.innerHTML = "";
-    }
-
-    // 产业链环节：条数按当前搜索/时间/大厂筛选后的口径统计，点选后与其余筛选叠加
-    var sbox = $("segmentChips");
-    if(state.tab === "jokes" || !items().some(function(it){ return it.segment; })){
-      sbox.hidden = true; sbox.innerHTML = ""; return;
-    }
-    var base = baseItems(), sc = {};
-    base.forEach(function(it){ var s = segOf(it); sc[s] = (sc[s]||0)+1; });
-    var keys = SEGMENTS.filter(function(s){ return sc[s]; });
-    Object.keys(sc).forEach(function(s){ if(SEGMENTS.indexOf(s) < 0) keys.push(s); });
-    sbox.hidden = false;
-    var shtml = '<button class="chip" data-seg="" aria-pressed="'+(state.segment===null)+'">全部环节'
-      + ' <span class="mono" style="opacity:.55">'+base.length+'</span></button>';
-    shtml += keys.map(function(s){
-      return '<button class="chip" data-seg="'+esc(s)+'" aria-pressed="'+(state.segment===s)+'">'
-        + esc(s)+' <span class="mono" style="opacity:.55">'+sc[s]+'</span></button>';
-    }).join("");
-    sbox.innerHTML = shtml;
-    Array.prototype.forEach.call(sbox.querySelectorAll(".chip"), function(c){
-      c.addEventListener("click", function(){ state.segment = c.dataset.seg || null; renderAll(); });
-    });
-  }
-
-  function emptyState(){
-    var b = board();
-    if(!b) return "";
-    if(state.q){
-      return '<div class="state"><div class="ic">∅</div><h3>没有匹配「'+esc(state.q)+'」的资讯</h3><p>试试更短的关键词，或把时间范围切回「全部」。</p></div>';
-    }
-    if(state.company){
-      return '<div class="state"><div class="ic">—</div><h3>「'+esc(state.company)+'」本期无收录</h3><p>该大厂通道本期没有通过机器人相关性判定的条目。'
-        + '抓不到就留空，页面不会用旧内容或虚构内容填充。</p></div>';
-    }
-    if(state.segment){
-      return '<div class="state"><div class="ic">—</div><h3>「'+esc(state.segment)+'」环节本期无条目</h3><p>可切回「全部环节」，或调整搜索与时间范围。</p></div>';
-    }
-    return '<div class="state"><div class="ic">—</div><h3>暂无数据</h3><p>本板块当前没有可用条目（数据生成于 '+esc(DATA.generated_label||"")+'）。'
-      + (b.failed_sources ? '<br>有 '+b.failed_sources+' 个来源抓取失败，可查看页脚「抓取状态」。' : '')
-      + '<br>页面不会用虚构内容填充。</p></div>';
-  }
-
-  function verifyHtml(it){
-    var v = it.verify || {};
-    var list = (v.sources && v.sources.length) ? v.sources : [{name: it.source, url: it.url, published: it.published}];
-    var src = list.map(function(s){
-      var nm = esc(s.name || s.host || "—");
-      var time = (s.published || "").slice(0, 16).replace("T", " ");
-      var tip = esc((s.name || "") + (time ? " · " + time : ""));
-      return s.url
-        ? '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer" title="'+tip+'">'+nm+'</a>'
-        : nm;
-    }).join('<span class="vsep">/</span>');
-    var badge = "";
-    if(v.level === "cross"){
-      badge = '<span class="vbadge cross" title="同一事件在 '+v.count+' 家独立站点出现">✓ 已核</span>';
-    }
-    return '<span class="vgroup"><span class="vsrc">'+src+'</span>'+badge+'</span>';
-  }
-
-  function renderItem(it){
-    var t = dayParts(it.published);
-    var isJoke = state.tab === "jokes";
-    var titleHtml = it.url
-      ? '<a href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">'+hl(it.title, state.q)+'</a>'
-      : hl(it.title, state.q);
-    var sum = it.summary
-      ? '<p class="sum">'+hl(it.summary, state.q)+'</p>'
-      : '<p class="sum empty">该来源未提供摘要，点击标题查看原文</p>';
-    var tags = (it.companies||[]).map(function(c){ return '<span class="tag">'+esc(c)+'</span>'; }).join("");
-    var orig = it.title_original ? '<p class="orig">'+esc(it.title_original)+'</p>' : '';
-    var rel = "";
-    if(!isJoke && it.related > 1 && it.links && it.links.length > 1){
-      rel = '<p class="rel">同事件原文：'+it.links.map(function(l){
-        var nm = esc(l.source || l.host || "原文");
-        return '<a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer" title="'
-          + esc(l.title || "") + '">'+nm+'</a>';
-      }).join('<span class="vsep">/</span>')+'</p>';
-    }
-    return '<article class="item'+(isJoke?" joke":"")+'">'
-      + '<div class="lcol"><span class="time">'
-      + (t.today ? '<span class="today">今天</span> '+t.hhmm : (t.date ? t.date+' '+t.hhmm : "—"))
-      + '</span><span class="src">'+esc(it.source||"—")+'</span></div>'
-      + '<div class="body"><h3 class="title">'+titleHtml+'</h3>'+orig+sum+rel
-      + '<div class="foot">'
-      + (isJoke ? '' : verifyHtml(it))
-      + (tags ? '<span class="divider"></span>'+tags : '')
-      + (it.via && it.via !== it.source ? '<span class="via">经 '+esc(it.via)+'</span>' : '')
-      + (it.reprint ? '<span class="via">转载</span>' : '')
-      + (it.url ? '<a class="goto" href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">原文 ↗</a>' : '')
-      + '</div></div></article>';
-  }
-
-  function renderWechatArticles(){
-    var wa = DATA.wechat_articles || {};
-    var account = wa.account || "汽车琰究";
-    var items = wa.items || [];
-    var auto = wa.auto_discover || {};
-    var stamp = wa.last_success
-      ? "最近成功抓取 " + String(wa.last_success).slice(0,16).replace("T"," ")
-      : "尚未成功抓取";
-    var autoTxt = auto.status === "ok"
-      ? "合集自动发现 " + (auto.count||0) + " 篇"
-        + (auto.albums ? " · " + auto.albums.length + " 个合集" : "")
-      : (auto.status === "fail" ? "合集自动发现失败" : "合集自动发现未启用");
-    var winTxt = "最新 " + (wa.max_items || 7) + " 篇 · 共发现 "
-      + (wa.total_found || items.length) + " 篇";
-    var dates = items.map(function(a){ return (a.published||"").slice(0,10); })
-      .filter(Boolean).sort();
-    var spanTxt = dates.length > 1
-      ? "日期跨度 " + dates[0] + " ~ " + dates[dates.length-1] : "";
-    var head = '<div class="wa-head"><span class="wa-badge">固定信源</span>'
-      + '<span class="wa-name">' + esc(account) + '</span>'
-      + '<span class="wa-badge">国联民生证券汽车组</span>'
-      + '<span class="wa-meta">' + esc(winTxt) + '<br>'
-      + (spanTxt ? esc(spanTxt) + '<br>' : '')
-      + esc(stamp) + '<br>' + esc(autoTxt) + '</span></div>';
-    var body;
-    if(items.length){
-      body = items.map(function(a){
-        return '<a class="wa-item" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">'
-          + '<div class="wa-t">' + esc(a.title||"") + '</div>'
-          + '<p class="wa-s">' + esc(a.summary||"") + '</p>'
-          + '<div class="wa-m"><span>' + esc((a.published||"").slice(0,10)) + '</span>'
-          + (a.author ? '<span>作者：' + esc(a.author) + '</span>' : '')
-          + '<span>公众号·' + esc(account) + '</span>'
-          + '<span>点击查看原文 →</span></div></a>';
-      }).join("");
-    }else{
-      body = '<div class="wa-empty">暂未抓到该号的可解析文章。该栏目与「' + esc(account)
-        + '」信源固定保留，不会因无更新而删除。'
-        + (wa.error ? '<br>原因：' + esc(wa.error) : '') + '</div>';
-    }
-    var rejected = wa.rejected || [];
-    if(rejected.length){
-      body += '<div class="wa-empty" style="border-top:1px solid #eef3f9">未入库链接：'
-        + rejected.map(function(r){
-            return '<br>' + esc(r.account || "未知公众号") + ' — ' + esc(r.reason || "未入库");
-          }).join("")
-        + '</div>';
-    }
-    if(items.length && wa.error){
-      body += '<div class="wa-empty">部分文章抓取异常：' + esc(wa.error) + '</div>';
-    }
-    return '<section class="wa-wrap" aria-label="汽车琰究最新文章">' + head + body + '</section>';
-  }
-
-  function renderGrouped(list){
-    // 「全部环节」时按产业链环节分组展示，顺序与筛选按钮一致
-    var order = {};
-    SEGMENTS.forEach(function(s, i){ order[s] = i; });
-    var seen = {}, groups = [];
-    list.forEach(function(it){
-      var s = segOf(it);
-      if(!seen[s]){ seen[s] = {seg:s, items:[]}; groups.push(seen[s]); }
-      seen[s].items.push(it);
-    });
-    groups.sort(function(a,b){
-      var ia = order.hasOwnProperty(a.seg) ? order[a.seg] : 900;
-      var ib = order.hasOwnProperty(b.seg) ? order[b.seg] : 900;
-      return ia - ib;
-    });
-    return '<div class="list">' + groups.map(function(g){
-      return '<div class="seg-h"><i></i><b>'+esc(g.seg)+'</b><span>'+g.items.length+' 条</span></div>'
-        + g.items.map(renderItem).join("");
-    }).join("") + '</div>';
-  }
-
-  function renderList(){
-    var list = filterItems(), b = board();
-    var flat = !!(state.segment || state.tab === "jokes");
-    var total = (b.items||[]).length;
-    var live = (state.q||state.segment) ? list.length+" / "+total+" 条"
-      : (flat ? total+" 条 · 按发布时间倒序" : total+" 条 · 按环节分组，组内按发布时间倒序");
-    var head = '<div class="board-head"><h2>'+esc(b.name)+'</h2><span class="d">'+esc(b.desc||"")+'</span>'
-      + '<span class="live">'+live+'</span></div>';
-    var body = list.length
-      ? (flat ? '<div class="list">'+list.map(renderItem).join("")+'</div>' : renderGrouped(list))
-      : emptyState();
-    if(state.tab === "jokes" && !(b.items||[]).length && !state.q && !state.company){
-      body = '<p class="joke-note">暂无段子，可随时补充。新增方式：把段子写入 '
-        + '<code>data.json</code> 的 <code>boards.jokes.items</code>，'
-        + '再运行 <code>python fetch_news.py --sync-only</code> 同步到 <code>data.js</code>。</p>';
-    }
-    var waHtml = state.tab === "jokes" ? renderWechatArticles() : "";
-    $("main").innerHTML = head + waHtml + body;
-  }
-
-  function renderStatus(){
-    var rep = DATA.source_report || [];
-    var ok = rep.filter(function(s){ return s.status==="ok"; });
-    var bad = rep.filter(function(s){ return s.status==="fail"; });
-    var other = rep.filter(function(s){ return s.status!=="ok" && s.status!=="fail"; });
-    var rows = rep.map(function(s){
-      var mark = s.status==="ok" ? '<span class="ok">OK</span>'
-        : (s.status==="fail" ? '<span class="bad">FAIL</span>'
-        : '<span style="color:#a86400">'+esc(s.status==="empty"?"无更新":"未启用")+'</span>');
-      var note = s.status==="ok" ? ("保留 "+s.count+" 条") : esc(s.error||"抓取失败");
-      return '<tr><td>'+mark+'</td><td>'+esc(s.name)+'</td><td class="n">'+(s.raw||0)+'</td><td>'+note+'</td></tr>';
-    }).join("");
-
-    var wx = DATA.wechat;
-    var wxHtml = "";
-    if(wx){
-      var accounts = wx.accounts || (Array.isArray(wx) ? wx : []);
-      var wnote = wx.note || "";
-      if(accounts.length){
-        var wrows = accounts.map(function(a){
-          var sm = a.status==="ok" ? '<span class="ok">OK</span>'
-            : (a.status==="fail" ? '<span class="bad">FAIL</span>'
-            : esc(a.status==="empty"?"无更新":(a.status==="timeout"?"超时":"未启用")));
-          return '<tr><td>'+sm+'</td><td>'+esc(a.name)+'</td><td>'+esc(a.type||"")+'</td><td>'
-            + esc(a.certified||"")+'</td><td class="n">'+(a.count||0)+'</td><td>'
-            + esc(a.error||a.reason||"")+'</td></tr>';
-        }).join("");
-        wxHtml = '<div style="margin-top:14px;font-size:11.5px;color:#464c55"><b>公众号白名单</b>'
-          + (wnote ? '<span style="display:block;margin-top:4px;color:#8c929a">'+esc(wnote)+'</span>' : '')
-          + '</div><table class="srctable"><tbody>'+wrows+'</tbody></table>';
-      }
-    }
-
-    $("srcbody").innerHTML =
-      '<div style="margin-top:8px;font-size:11.5px;color:#464c55">本次运行：'+ok.length+' 个通道成功，'+bad.length+' 个失败'
-      + (other.length ? '，'+other.length+' 个无更新/未启用' : '')+ '。表内 <span class="mono">原始</span> 为源条目数，最后一列为入库条数或原因。</div>'
-      + '<table class="srctable"><tbody>'+rows+'</tbody></table>'
-      + wxHtml
-      + '<div style="margin-top:8px;font-size:11px;color:#8c929a">数据文件：data.json（最新一期）· archive/&lt;日期&gt;.json（往期快照）· data.js（本地双击时的内嵌副本）</div>';
-
-    if(bad.length){
-      $("statusPill").className = "pill";
-      $("statusText").textContent = ok.length + "/" + rep.length + " 通道正常";
-    }else{
-      $("statusPill").className = "pill";
-      $("statusText").textContent = "数据已更新";
-    }
+  function buildCustomSourcesJsonPayload(){
+    return JSON.stringify({
+      note: "用户通过网页端「添加新闻源/网址」功能校验通过后同步的自定义信源。fetch_news.py 每次抓取都会自动读取并执行合规审查。",
+      updated_at: new Date().toISOString(),
+      sources: loadCustomSourcesLocal().map(function(x){
+        return {name:x.name, url:x.url, type:x.type, board:x.board||"domestic", enabled:true, added_at:x.added_at};
+      })
+    }, null, 2);
   }
 
   function renderAll(){
-    if(!DATA) return;
-    renderReport(); renderArch(); setPastBar(); renderTabs(); renderChips();
-    renderList(); renderStatus();
-  }
+    var r=DATA.report||{}, b=DATA.boards||{}, sr=DATA.source_report||[];
+    var totalAll=allBoardItems().length;
+    var crossCnt=(DATA.meta&&DATA.meta.verify&&DATA.meta.verify.cross)||0;
+    var btCnt=((b.bigtech&&b.bigtech.items)||[]).length;
+    var okSrc=sr.filter(function(s){ return s.status==="ok"; }).length;
 
-  function syncUrl(){
-    try{
-      var p = new URLSearchParams();
-      if(state.tab !== "domestic") p.set("tab", state.tab);
-      if(state.q) p.set("q", state.q);
-      if(state.segment) p.set("seg", state.segment);
-      var cur = DATA && DATA.report ? DATA.report.date : "";
-      if(cur && LATEST && LATEST.report && cur !== LATEST.report.date) p.set("date", cur);
-      var qs = p.toString();
-      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
-    }catch(e){}
-  }
-  function readUrl(){
-    try{
-      var p = new URLSearchParams(location.search);
-      var t = p.get("tab");
-      if(t && TABS.some(function(x){ return x.key === t; })) state.tab = t;
-      var q = p.get("q");
-      if(q) state.q = q;
-      var seg = p.get("seg");
-      if(seg && SEGMENTS.indexOf(seg) >= 0) state.segment = seg;
-      return p.get("date") || "";
-    }catch(e){ return ""; }
-  }
-
-  function applyIndex(list){
-    ARCH = (list && list.length) ? list : [];
-    renderArch();
-  }
-
-  function start(data, mode){
-    LATEST = data; DATA = data;
-    var wantDate = readUrl();
-    if(state.q) $("q").value = state.q;
-    renderAll();
-    if(location.protocol === "file:"){
-      // 本地双击：浏览器禁止读取目录，只能用 data.js 内嵌的归档索引
-      applyIndex(window.ROBOT_NEWS_ARCHIVE || []);
-    }else{
-      // 线上 / 本地服务：始终以 archive/index.json 为准，避免 data.js 滞后
-      fetch("archive/index.json", {cache:"no-store"})
-        .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-        .then(applyIndex)
-        .catch(function(){ applyIndex(window.ROBOT_NEWS_ARCHIVE || []); });
+    $("issueTag").textContent = r.issue_no ? ("第 " + r.issue_no + " 期") : "最新一期";
+    $("updateTime").textContent = "更新于 " + (DATA.generated_label || r.generated_label || "—");
+    $("dateLabel").textContent = r.date_label || r.date || "";
+    $("kpiTotal").textContent = totalAll;
+    $("kpiCross").textContent = crossCnt;
+    $("kpiBigtech").textContent = btCnt;
+    $("kpiSources").textContent = okSrc + "/" + sr.length;
+    if(r.window && r.window.days){
+      $("kpiWindow").textContent = "近 " + r.window.days + " 天重点 · 今日 " + (r.window.today||0) + " 条";
     }
-    var latestDate = (data.report && data.report.date) || "";
-    if(wantDate && wantDate !== latestDate){
-      setTimeout(function(){ switchDay(wantDate); }, 30);
+
+    // Executive thesis + Top 3
+    $("thesisText").textContent = r.mainline || "聚焦本周全球与国内机器人产业最新量产、模型与供应链催化。";
+    var tops=(r.top_news||[]).slice(0,3);
+    $("top3List").innerHTML = tops.map(function(t,idx){
+      var lk=(t.links&&t.links[0])||{};
+      var url=lk.url||"#", src=lk.source||"";
+      var imp=String(t.impact||"").replace(/建议结合原文核对细节。?/g,"");
+      return '<div class="top3-item">'
+        + '<div class="top3-idx">0'+(idx+1)+'</div>'
+        + '<div><div class="top3-t"><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(t.event||"")+'</a></div>'
+        + (imp ? '<div class="top3-imp">'+esc(imp)+'</div>' : '')
+        + '</div><div class="top3-src">'+esc(src)+'</div></div>';
+    }).join("") || '<div style="color:var(--ink3);font-size:13px">暂无重点催化</div>';
+
+    // Judgement + Listed Companies
+    var jItems=((r.judgement&&r.judgement.items)||[]).slice(0,3);
+    $("judgeList").innerHTML = jItems.map(function(j){
+      var cls=j.direction==="利好"?"bull":(j.direction==="利空"?"bear":"flat");
+      return '<div class="j-row">'
+        + '<span class="dir '+cls+'">'+esc(j.direction||"中性")+'</span>'
+        + '<span class="j-seg">'+esc(j.segment||"")+'</span>'
+        + '<span class="j-txt">'+esc(j.logic||"")+'</span></div>';
+    }).join("");
+
+    var cos=(r.listed_companies||[]).slice(0,8);
+    $("stockList").innerHTML = cos.map(function(co){
+      return '<button class="stock-chip" type="button" data-q="'+esc(co.name||"")+'">'
+        + '<b>'+esc(co.name||"")+'</b><span>'+esc(co.code||"")+' · '+esc(co.segment||"")+'</span></button>';
+    }).join("");
+    $("stockList").querySelectorAll(".stock-chip").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var kw=this.getAttribute("data-q");
+        $("qInput").value=kw; state.q=kw; state.board="featured"; state.expanded=false;
+        syncTabs(); renderList();
+      });
+    });
+
+    renderSegments();
+    renderList();
+  }
+
+  function renderSegments(){
+    var items=allBoardItems(), counts={"全部":items.length};
+    items.forEach(function(it){
+      var s=it.segment||"其他";
+      counts[s]=(counts[s]||0)+1;
+    });
+    var order=["全部","本体与整机","大模型与算法","量产与供应链","执行器与关节","感知与传感器","融资与政策","落地应用与场景","材料与结构件"];
+    var html="";
+    order.forEach(function(s){
+      if(s!=="全部" && !counts[s]) return;
+      html+='<button class="seg-pill'+(state.seg===s?' on':'')+'" data-seg="'+esc(s)+'" type="button">'
+        + esc(s) + '<b>' + (counts[s]||0) + '</b></button>';
+    });
+    $("segStrip").innerHTML=html;
+    $("segStrip").querySelectorAll(".seg-pill").forEach(function(p){
+      p.addEventListener("click", function(){
+        state.seg=this.getAttribute("data-seg"); state.expanded=false;
+        renderSegments(); renderList();
+      });
+    });
+  }
+
+  function syncTabs(){
+    $("boardTabs").querySelectorAll(".tab").forEach(function(t){
+      t.classList.toggle("on", t.getAttribute("data-board")===state.board);
+    });
+  }
+
+  function renderList(){
+    var b=DATA.boards||{}, items=[];
+    var cDirect = getCustomDirectItems();
+    if(state.board==="featured") items=cDirect.concat(allBoardItems());
+    else if(state.board==="domestic") items=cDirect.filter(function(x){return x.board==="domestic";}).concat((b.domestic&&b.domestic.items)||[]);
+    else if(state.board==="overseas") items=cDirect.filter(function(x){return x.board==="overseas";}).concat((b.overseas&&b.overseas.items)||[]);
+    else if(state.board==="bigtech") items=cDirect.filter(function(x){return x.board==="bigtech";}).concat((b.bigtech&&b.bigtech.items)||[]);
+    else if(state.board==="wechat"){
+      items=cDirect.filter(function(x){return x.url.indexOf("mp.weixin.qq.com")>=0;}).concat(
+        allBoardItems().filter(function(it){ return String(it.source||"").indexOf("公众号")===0; })
+      );
+    } else if(state.board==="yanjiu"){
+      var wxYj = ((DATA.wechat_articles&&DATA.wechat_articles.items)||[]).map(function(x){
+        return {title:x.title,summary:x.summary,url:x.url,published:x.published,source:x.source||"公众号·汽车琰究",segment:"国联民生证券研究所"};
+      });
+      var glmsMatched = allBoardItems().filter(function(it){
+        return /国联民生|汽车琰究/.test((it.title||"")+" "+(it.source||"")+" "+(it.summary||""));
+      });
+      items = wxYj.concat(glmsMatched);
+    }
+
+    if(state.seg!=="全部" && state.board!=="yanjiu"){
+      items=items.filter(function(it){ return (it.segment||"其他")===state.seg; });
+    }
+    var q=(state.q||"").trim().toLowerCase();
+    if(q){
+      items=items.filter(function(it){
+        var hay=[it.title,it.summary,it.source,it.segment,(it.companies||[]).join(" ")].join(" ").toLowerCase();
+        return hay.indexOf(q)>=0;
+      });
+    }
+
+    var shown = state.expanded ? items : items.slice(0, state.limit);
+    if(!shown.length){
+      $("newsList").innerHTML='<div style="padding:28px;text-align:center;color:var(--ink3);font-size:13px">当前筛选条件下暂无新闻，可切换板块或清空搜索词查看全部。</div>';
+      $("moreBar").style.display="none";
+      return;
+    }
+
+    $("newsList").innerHTML = shown.map(function(it){
+      var vcnt=(it.verify&&it.verify.count)||1;
+      var isWx=String(it.source||"").indexOf("公众号")===0;
+      var badge=vcnt>=2 ? '<div class="vdot cross">多源印证 '+vcnt+'家</div>'
+               : (isWx ? '<div class="vdot wx">官方认证号</div>' : '');
+      var comps=(it.companies||[]).slice(0,2).map(function(c){
+        return '<span class="ctag">'+esc(c)+'</span>';
+      }).join("");
+      return '<div class="nrow">'
+        + '<div class="ndate'+(isToday(it.published)?' today':'')+'">'+esc(fmtDate(it.published))+'</div>'
+        + '<div class="nseg">'+esc(it.segment||"产业动态")+'</div>'
+        + '<div class="nmain"><div class="ntitle">'+getCatalystTag(it)+'<a href="'+esc(it.url||"#")+'" target="_blank" rel="noopener">'+esc(it.title||"")+'</a>'
+        + (comps ? '<span class="ntags">'+comps+'</span>' : '')
+        + '</div>'
+        + (it.summary ? '<div class="nsum">'+esc(it.summary)+'</div>' : '')
+        + '</div>'
+        + '<div class="nsrc">'+badge+'<div>'+esc(it.source||"")+'</div></div>'
+        + '</div>';
+    }).join("");
+
+    if(items.length > state.limit){
+      $("moreBar").style.display="flex";
+      $("moreBtn").textContent = state.expanded
+        ? "收起列表（保持页面简洁）"
+        : ("展开全部 " + items.length + " 条新闻（当前精选前 " + state.limit + " 条）");
+    } else {
+      $("moreBar").style.display="none";
     }
   }
 
-  function boot(){
-    var fallback = function(){
-      if(window.ROBOT_NEWS_DATA){
-        start(window.ROBOT_NEWS_DATA, "embedded"); return;
-      }
-      $("statusPill").className = "pill warn";
-      $("statusText").textContent = "数据未加载";
-      $("main").innerHTML = '<div class="state error"><div class="ic">!</div><h3>找不到数据文件</h3>'
-        + '<p>请确认 <span class="mono">data.json</span> / <span class="mono">data.js</span> 与本页面在同一目录。<br>'
-        + '首次使用可在本目录运行：<span class="mono">python fetch_news.py</span>，完成后刷新页面。</p></div>';
-    };
-    try{
-      fetch("data.json", {cache:"no-store"})
-        .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-        .then(function(j){ start(j, "json"); })
-        .catch(fallback);
-    }catch(e){ fallback(); }
-  }
-
-  document.addEventListener("DOMContentLoaded", function(){
-    $("q").addEventListener("input", function(e){
-      state.q = e.target.value;
-      if(state.q && state.range !== "all"){ state.range = "all"; }
-      syncUrl(); renderChips(); renderList();
+  // Events
+  $("boardTabs").querySelectorAll(".tab").forEach(function(t){
+    t.addEventListener("click", function(){
+      state.board=this.getAttribute("data-board"); state.expanded=false;
+      syncTabs(); renderList();
     });
-    $("archSelect").addEventListener("change", function(e){ switchDay(e.target.value); });
-    $("backLatest").addEventListener("click", function(){
-      DATA = LATEST; state.tab = "domestic"; state.company = null; state.segment = null; renderAll();
-      try{ history.replaceState(null,"",location.pathname); }catch(e){}
-      window.scrollTo({top:0,behavior:"smooth"});
-    });
-    document.addEventListener("keydown", function(e){
-      if(e.key === "/" && document.activeElement !== $("q")){ e.preventDefault(); $("q").focus(); }
-      if(e.key === "Escape" && document.activeElement === $("q")){ $("q").value=""; state.q=""; renderList(); }
-    });
-    boot();
   });
+  $("qInput").addEventListener("input", function(){
+    state.q=this.value; state.expanded=false; renderList();
+  });
+  $("moreBtn").addEventListener("click", function(){
+    state.expanded=!state.expanded; renderList();
+  });
+
+  // Copy institutional brief
+  $("copyBriefBtn").addEventListener("click", function(){
+    var r=DATA.report||{};
+    var lines=["【国联民生证券研究所 · 汽车组 · 机器人产业周报】" + (r.date_label||r.date||"")];
+    if(r.mainline) lines.push("■ 核心主线：" + r.mainline);
+    (r.top_news||[]).slice(0,5).forEach(function(t,i){
+      var imp=String(t.impact||"").replace(/建议结合原文核对细节。?/g,"");
+      lines.push((i+1)+". "+t.event+(imp?"\n   ▶ "+imp:""));
+    });
+    var cos=(r.listed_companies||[]).slice(0,6).map(function(c){ return c.name+"("+c.code+")"; }).join("、");
+    if(cos) lines.push("■ 关注标的：" + cos);
+    navigator.clipboard.writeText(lines.join("\n")).then(function(){
+      toast("已复制机构周报简报，可直接粘贴发给客户");
+    }, function(){
+      toast("复制失败，请手动选中复制");
+    });
+  });
+
+  // Archive loader
+  fetch("archive/index.json?t="+Date.now(), {cache:"no-store"}).then(function(res){
+    return res.ok ? res.json() : null;
+  }).then(function(idx){
+    if(!idx || !idx.dates) return;
+    var sel=$("archSelect");
+    idx.dates.slice(0,20).forEach(function(d){
+      var o=document.createElement("option");
+      o.value=d; o.textContent=d+" 归档";
+      sel.appendChild(o);
+    });
+  }).catch(function(){});
+
+  $("archSelect").addEventListener("change", function(){
+    var v=this.value;
+    var url = v ? ("archive/"+v+".json") : ("data.json?t="+Date.now());
+    fetch(url, {cache:"no-store"}).then(function(res){ return res.json(); }).then(function(d){
+      DATA=d; state.expanded=false; renderAll();
+      toast(v ? ("已切换至 "+v+" 历史归档") : "已回到最新一期");
+    }).catch(function(){ toast("读取该期数据失败"); });
+  });
+
+  // Manual Update Modal & GitHub Actions workflow_dispatch
+  function setMStatus(msg, cls){
+    var el=$("mStatus"); el.textContent=msg;
+    el.className="m-status on" + (cls ? (" "+cls) : "");
+  }
+  function openUpdateModal(){
+    var repo=detectRepo();
+    $("ghRepoIn").value=repo;
+    $("ghTokenIn").value=localStorage.getItem("rnb_gh_token")||"";
+    $("btnOpenActions").href="https://github.com/"+repo+"/actions/workflows/fetch.yml";
+    $("mStatus").className="m-status";
+    $("updateModal").classList.add("on");
+  }
+  $("manualUpdateBtn").addEventListener("click", openUpdateModal);
+  $("closeModal").addEventListener("click", function(){ $("updateModal").classList.remove("on"); });
+  $("updateModal").addEventListener("click", function(e){
+    if(e.target===$("updateModal")) $("updateModal").classList.remove("on");
+  });
+
+  $("btnRefreshNow").addEventListener("click", function(){
+    setMStatus("正在拉取最新 data.json…");
+    fetch("data.json?t="+Date.now(), {cache:"no-store"}).then(function(res){
+      if(!res.ok) throw new Error("HTTP "+res.status);
+      return res.json();
+    }).then(function(d){
+      DATA=d; renderAll();
+      setMStatus("刷新成功！当前数据时间：" + (d.generated_label||"最新"), "ok");
+      toast("数据已即时刷新");
+    }).catch(function(e){
+      setMStatus("拉取失败：" + e.message, "err");
+    });
+  });
+
+  $("btnDispatchNow").addEventListener("click", function(){
+    var repo=($("ghRepoIn").value||"").trim().replace(/^https?:\/\/github\.com\//,"").replace(/\/+$/,"");
+    var tok=($("ghTokenIn").value||"").trim();
+    if(!repo || repo.indexOf("/")<0){ setMStatus("请填写正确的仓库名，如 Finn-TF/robot-news-board", "err"); return; }
+    if(!tok){ setMStatus("请先粘贴 GitHub Fine-Grained Token（需要 Actions: Read & Write 权限）", "err"); return; }
+    localStorage.setItem("rnb_gh_repo", repo);
+    localStorage.setItem("rnb_gh_token", tok);
+    setMStatus("正在向 GitHub Actions 发送立即抓取指令…");
+    fetch("https://api.github.com/repos/"+repo+"/actions/workflows/fetch.yml/dispatches", {
+      method:"POST",
+      headers:{
+        "Accept":"application/vnd.github+json",
+        "Authorization":"Bearer "+tok,
+        "Content-Type":"application/json"
+      },
+      body:JSON.stringify({ref:"main"})
+    }).then(function(res){
+      if(res.status===204){
+        setMStatus("已成功触发云端立即抓取！约 1–2 分钟完成抓取与发布，系统将自动刷新最新数据…", "ok");
+        toast("已触发云端立即抓取");
+        var tries=0;
+        var poll=setInterval(function(){
+          tries++;
+          fetch("data.json?t="+Date.now(), {cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
+            if(d && d.generated_at && d.generated_at !== DATA.generated_at){
+              clearInterval(poll);
+              DATA=d; renderAll();
+              setMStatus("云端抓取与发布已完成！已自动更新至 " + (d.generated_label||"最新"), "ok");
+              toast("最新新闻已同步上线");
+            }
+          }).catch(function(){});
+          if(tries>=18) clearInterval(poll);
+        }, 10000);
+      } else {
+        return res.text().then(function(t){ throw new Error("HTTP "+res.status+" "+t.slice(0,120)); });
+      }
+    }).catch(function(e){
+      setMStatus("触发失败：" + e.message + "（请确认 Token 有 Actions 写权限且 fetch.yml 位于 main 分支）", "err");
+    });
+  });
+
+  if(location.hash==="#manual-update"){ openUpdateModal(); }
+  renderAll();
 })();
 </script>
 </body>

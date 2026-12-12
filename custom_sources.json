@@ -1,0 +1,8 @@
+{
+  "note": "用户通过网页端「添加新闻源/网址」功能校验通过后同步的自定义信源。fetch_news.py 每次抓取都会自动读取并执行合规审查。",
+  "rules": {
+    "allowed_types": ["rss", "site", "article", "wechat"],
+    "brokerage_whitelist": ["国联民生", "国联民生证券", "国联证券", "民生证券", "汽车琰究"]
+  },
+  "sources": []
+}
