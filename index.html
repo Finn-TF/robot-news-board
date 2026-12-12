@@ -79,6 +79,8 @@ main{padding:26px 0 40px}
 .news .m .seg{color:var(--blue);background:var(--soft);border-radius:4px;padding:2px 6px}
 .news .m .ok{color:#1c7c54}
 .news .m .single{color:#9a6a1c}
+.prio{font-size:10.5px;border-radius:4px;padding:2px 6px;color:#fff;background:#8796a8;white-space:nowrap}
+.prio.p1{background:var(--blue)}.prio.p2{background:#1c7c54}.prio.p3{background:var(--gold)}.prio.p4{background:#8796a8}
 .news .arrow{margin-left:auto;color:var(--ink3);font-size:12px;white-space:nowrap;padding-top:4px}
 .news-detail{display:none;margin:10px 0 2px 0;padding:12px 14px;background:#f8fbff;border-left:3px solid var(--blue);border-radius:0 8px 8px 0;font-size:13px;line-height:1.75;color:var(--ink2)}
 .news.open .news-detail{display:block}
@@ -298,7 +300,13 @@ function currentList(){
     if(state.seg!=="全部" && (it.segment||"")!==state.seg) return false;
     if(!q) return true;
     return ((it.title||"")+" "+(it.summary||"")+" "+(it.source||"")).toLowerCase().indexOf(q)>=0;
-  }).sort(function(a,b){ return String(b.published||"").localeCompare(String(a.published||"")); });
+  }).sort(function(a,b){
+    var pa=(a.priority&&a.priority.rank)||4, pb=(b.priority&&b.priority.rank)||4;
+    if(pa!==pb) return pa-pb;
+    var ta=(a.priority&&a.priority.tier)||2, tb=(b.priority&&b.priority.tier)||2;
+    if(ta!==tb) return ta-tb;
+    return String(b.published||"").localeCompare(String(a.published||""));
+  });
 }
 function fmt(iso){
   if(!iso) return "";
@@ -353,8 +361,9 @@ function renderCatalysts(){
     var detail=(it.detail||it.impact||"").replace(/建议结合原文核对细节[。.]?/g,"");
     var link=(it.links&&it.links[0]&&(it.links[0].url||it.links[0]))||it.url||"#";
     var src=(it.links&&it.links[0]&&it.links[0].name)||"";
+    var pr=it.priority||{};
     return '<a class="card cat" href="'+esc(link)+'" target="_blank" rel="noopener">'+
-      '<span class="tag">关键催化 0'+(i+1)+'</span><h3>'+esc(title)+'</h3><p>'+esc(detail)+'</p>'+
+      '<span class="tag">关键催化 0'+(i+1)+(pr.short?' · '+esc(pr.short):'')+'</span><h3>'+esc(title)+'</h3><p>'+esc(detail)+'</p>'+
       '<span class="src">'+esc(src||"点击查看原文")+'</span></a>';
   }).join("") || '<div class="card cat"><h3>本期暂无足够数据形成三条催化，请稍后刷新。</h3></div>';
 }
@@ -383,6 +392,7 @@ function renderNews(){
       '<div class="news-row" data-toggle="'+esc(key)+'">'+
         '<div style="flex:1"><h3 class="t">'+esc(it.title||"")+'</h3>'+
         '<div class="m"><span>'+esc(it.source||"")+'</span><span>'+esc(fmt(it.published))+'</span>'+
+        (it.priority?'<span class="prio p'+(it.priority.rank||4)+'">'+esc(it.priority.short||"")+'</span>':'')+
         (it.segment?'<span class="seg">'+esc(it.segment)+'</span>':'')+
         '<span class="'+lvl+'">'+lvlText+'</span></div></div>'+
         '<span class="arrow">'+(open?"收起 −":"详情 +")+'</span>'+

@@ -1375,6 +1375,120 @@ def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
     return True, {"score": score, "why": why[:6], "flags": flags, "segment": segment}
 
 
+# ------------------------------------------------------------ 新闻优先级 ----
+# ① 科技大厂的人形机器人/具身智能进展
+# ② 机器人本体与大厂进展
+# ③ 政策与标准
+# ④ 融资、产业链、零部件、其他
+PRIORITY_BIGTECH_KEYWORDS = [
+    "华为", "huawei", "小米", "xiaomi", "阿里", "alibaba", "腾讯", "tencent",
+    "字节", "bytedance", "百度", "baidu", "英伟达", "nvidia", "特斯拉", "tesla",
+    "苹果", "apple", "三星", "samsung", "微软", "microsoft", "谷歌", "google",
+    "deepmind", "meta", "亚马逊", "amazon", "openai",
+]
+PRIORITY_OEM_KEYWORDS = [
+    "宇树", "unitree", "优必选", "ubtech", "智元", "agibot", "傅利叶", "fourier",
+    "figure ai", "figure robotics", "agility robotics", "agility", "波士顿动力", "boston dynamics",
+    "发那科", "fanuc", "abb", "库卡", "kuka", "安川", "yaskawa",
+    "银河通用", "galbot", "众擎", "engineai", "星动纪元", "robotera",
+    "逐际动力", "limx", "松延动力", "noetix", "乐聚", "leju",
+    "云深处", "deep robotics", "擎朗", "keenon", "开普勒", "kepler",
+]
+PRIORITY_POLICY_KEYWORDS = [
+    "政策", "规划", "指导意见", "行动方案", "实施方案", "标准体系", "行业标准",
+    "国家标准", "团体标准", "标准制定", "标准发布", "监管", "白名单", "试点",
+    "补贴", "工信部", "发改委", "科技部", "国务院", "政府工作报告", "立法",
+    "条例", "备案", "认证", "policy", "regulation", "regulatory", "guideline",
+    "national standard", "industry standard", "roadmap", "task force",
+]
+# 大厂新闻必须是“人形/具身/机器人平台”本身，而不是泛机器人或顺带提一句
+PRIORITY_HUMANOID_FOCUS = [
+    "人形", "具身", "灵巧手", "运动控制", "机器人",
+    "humanoid", "humanoids", "robotics", "embodied", "physical ai", "optimus",
+    "vla", "dexterous", "manipulation", "robot foundation model", "world model",
+]
+AUTHORITATIVE_MEDIA = [
+    "新华社", "人民日报", "央视", "中国新闻网", "证券时报", "上海证券报",
+    "中国证券报", "证券日报", "第一财经", "财联社", "每日经济新闻", "界面新闻",
+    "澎湃新闻", "21世纪经济报道", "经济观察报", "经济日报", "光明日报",
+    "中国经营报", "新浪财经", "网易科技", "腾讯新闻", "凤凰网", "观察者网",
+    "环球时报", "36氪", "虎嗅", "钛媒体", "爱范儿", "IT之家", "雷峰网",
+    "量子位", "机器之心", "新智元", "晚点LatePost", "硬氪", "中国机器人网",
+    "高工机器人", "机器人大讲堂",
+    "reuters", "bloomberg", "financial times", "wall street journal",
+    "techcrunch", "ieee spectrum", "the robot report", "robotics 24/7",
+    "techxplore", "wired", "mit news", "nature", "science", "venturebeat",
+    "the verge", "cnbc", "forbes", "associated press",
+]
+OFFICIAL_WECHAT_NAMES = {
+    "宇树科技", "优必选科技", "智元机器人", "特斯拉", "NVIDIA英伟达",
+    "银河通用机器人", "傅利叶Fourier", "众擎机器人", "星动纪元", "加速进化",
+    "松延动力", "乐聚机器人", "逐际动力LimX Dynamics", "珞石机器人",
+    "云深处科技", "中国政府网", "工信微报",
+}
+
+
+def source_tier(rec):
+    """来源层级：0 官方/公司发布，1 权威媒体，2 自媒体/聚合。"""
+    name = (rec.get("source") or "").strip()
+    kind = (rec.get("source_kind") or "").strip().lower()
+    low = name.lower()
+    if name in OFFICIAL_WECHAT_NAMES:
+        return 0
+    if kind == "official" or any(k in name for k in
+                                 ("官网", "官方", "新闻发布", "政府", "工信部", "发改委", "科技部", "国务院")):
+        return 0
+    if any(k in low for k in ("amazon science", "microsoft research", "meta ai",
+                              "apple newsroom", "samsung newsroom", "tesla.com")):
+        return 0
+    if low.endswith("blog") or "newsroom" in low or "press release" in low:
+        return 0
+    if name in AUTHORITATIVE_MEDIA or _rel_terms(name, AUTHORITATIVE_MEDIA):
+        return 1
+    if kind in ("media", "bing_site"):
+        return 1
+    return 2
+
+
+def priority_info(rec):
+    """给条目定优先级；以标题主体为准，避免摘要顺带提到大厂就被抬到头条。"""
+    title = rec.get("title") or ""
+    summary = rec.get("summary") or ""
+    tier = source_tier(rec)
+    title_big = _rel_terms(title, PRIORITY_BIGTECH_KEYWORDS)
+    # “前大厂/大厂前员工/投资人”不是大厂自身进展，降为普通产业链
+    if re.search(r"\b(former|ex)\b|insider|turned[- ]vc", title, re.I):
+        title_big = []
+    title_oem = _rel_terms(title, PRIORITY_OEM_KEYWORDS)
+    title_policy = _rel_terms(title, PRIORITY_POLICY_KEYWORDS)
+    if title_big:
+        focus = _rel_terms(title + " " + summary, PRIORITY_HUMANOID_FOCUS)
+        if focus:
+            return {"rank": 1, "label": "科技大厂", "short": "大厂", "tier": tier}
+        # 大厂但只是泛机器人/顺带提及，不占头条，落到产业链
+        return {"rank": 4, "label": "产业链/其他", "short": "产业链", "tier": tier}
+    if title_oem:
+        return {"rank": 2, "label": "机器人本体", "short": "本体", "tier": tier}
+    if title_policy:
+        return {"rank": 3, "label": "政策标准", "short": "政策", "tier": tier}
+    src_low = (rec.get("source") or "").lower()
+    if any(k in src_low for k in ("nvidia", "google deepmind", "openai", "microsoft",
+                                  "apple newsroom", "samsung", "tesla", "amazon science",
+                                  "meta ai", "华为", "小米", "阿里", "腾讯", "百度", "字节")):
+        focus = _rel_terms(title + " " + summary, PRIORITY_HUMANOID_FOCUS)
+        if focus:
+            return {"rank": 1, "label": "科技大厂", "short": "大厂", "tier": tier}
+    if _rel_terms(summary, PRIORITY_POLICY_KEYWORDS):
+        return {"rank": 3, "label": "政策标准", "short": "政策", "tier": tier}
+    return {"rank": 4, "label": "产业链/其他", "short": "产业链", "tier": tier}
+
+
+def priority_sort_key(rec):
+    """先按 ①大厂 ②本体 ③政策 ④其他，再按官方 > 权威媒体 > 自媒体。"""
+    p = rec.get("priority") or priority_info(rec)
+    return (p.get("rank") or 4, p.get("tier", 2))
+
+
 def fresh_hours(published, now):
     """条目距本轮抓取时间的时长（小时）；时间解析失败按最旧处理。"""
     try:
@@ -1457,12 +1571,16 @@ def build_candidates(selected, now, limit=CANDIDATE_MAX):
         items = g["items"]
         if not items:
             continue
-        score, _latest, level, count = score_cluster(items, now)
-        scored.append((score, items, pick_rep(items), level, count))
-    scored.sort(key=lambda x: (x[0], x[2].get("published") or ""), reverse=True)
+        score, latest, level, count = score_cluster(items, now)
+        info = priority_info(latest)
+        scored.append((info["rank"], info["tier"], score, items,
+                       pick_rep(items), level, count))
+    # 先按发布时间倒序，再按 ①大厂 ②本体 ③政策 ④其他 + 官方>媒体>自媒体 稳定排序
+    scored.sort(key=lambda x: x[4].get("published") or "", reverse=True)
+    scored.sort(key=lambda x: (x[0], x[1], -x[2]))
 
     candidates, seen_reps, seen_co_topics = [], [], {}
-    for score, items, rep, level, count in scored:
+    for rank, tier, score, items, rep, level, count in scored:
         if len(candidates) >= limit:
             break
         text = (rep.get("title") or "").strip()
@@ -1487,6 +1605,7 @@ def build_candidates(selected, now, limit=CANDIDATE_MAX):
             "level": level,
             "count": count,
             "score": round(score, 2),
+            "priority": priority_info(rep),
             "tags": [t for t, _ in SIGNAL_ORDER if t in tags],
             "links": build_links(items),
         })
@@ -1526,6 +1645,7 @@ def rule_top_news(candidates, limit=TOP_MAX):
             "level": c["level"],
             "count": c["count"],
             "companies": rep.get("companies") or [],
+            "priority": c.get("priority") or {},
             "board": rep.get("board") or "",
             "published": rep.get("published") or "",
             "detail": candidate_detail(c),
@@ -1603,15 +1723,21 @@ def rule_mainline(candidates, judgement, now=None):
 
 
 def build_key_changes(candidates, now, limit=5):
-    """关键变化：当日新闻置顶，其余按发布时间倒序。"""
-    pool = candidates[:max(limit, 6)]
+    """关键变化：优先取 ①大厂 ②本体 ③政策，再按当日/发布时间排序。"""
+    pool = [c for c in candidates if (c.get("priority") or {}).get("rank", 4) <= 3]
+    if len(pool) < limit:
+        pool += [c for c in candidates if c not in pool]
+    pool = pool[:max(limit, 6)]
     today = now.strftime("%Y-%m-%d")
 
     def is_today(c):
         return (c["rep"].get("published") or "")[:10] == today
 
-    pool = sorted(pool, key=lambda c: (is_today(c),
-                                       c["rep"].get("published") or ""), reverse=True)
+    pool = sorted(pool, key=lambda c: (
+        (c.get("priority") or {}).get("rank", 4),
+        (c.get("priority") or {}).get("tier", 2),
+        0 if is_today(c) else 1,
+    ))
     out = []
     for c in pool[:limit]:
         rep = c["rep"]
@@ -1621,6 +1747,7 @@ def build_key_changes(candidates, now, limit=5):
             "level": c["level"],
             "count": c["count"],
             "companies": rep.get("companies") or [],
+            "priority": c.get("priority") or {},
             "links": c["links"],
         })
     return out
@@ -1728,15 +1855,15 @@ DEEPSEEK_SYSTEM_PROMPT = """你是国联民生证券研究所汽车行业研究�
    "direction":"利好|利空","impact":"高|中|低","confidence":"高|中","reason":"受影响原因（不超过 90 字）"}],
  "top_news":[{"candidate_id":2,"event":"一句话说清发生了什么（不超过 60 字）","impact":"1-2 句影响判断（不超过 90 字）"}],
  "signals":[{"candidate_id":3,"text":"一句前瞻或跟踪信号（不超过 50 字）"}]}
-5. 时间窗口：候选新闻为近 3 天内容，每条已标注日期。key_changes 输出 3-5 条，当日条目排在前面，其余按日期倒序；candidate_id 必须来自候选列表。
+5. 时间窗口：候选新闻为近 3 天内容，每条已标注日期。key_changes 输出 3-5 条：优先 ①科技大厂人形/具身进展 ②机器人本体与大厂进展 ③政策与标准，其后才是融资/产业链/零部件；同类里官方发布 > 权威媒体 > 自媒体，再按当日/日期排序；candidate_id 必须来自候选列表。
 6. judgement：先给一句总判断（整体偏利好 / 整体偏利空 / 多空交织中性 / 暂无方向性信号），再按产业链环节给出方向与传导逻辑。环节只能取：本体、减速器、伺服/电机、丝杠、轴承、灵巧手、执行器、传感器、电子皮肤、控制器、机器视觉、软件/具身智能、结构件、连接器、材料、热管理、应用场景。每条 logic 必须写清「事件 → 影响哪个环节 → 如何传导到订单/成本/估值」，不能只贴标签；没有把握时 direction 用「中性」。
 7. listed_companies：只能从用户提供的白名单中选择（A 股为主，含代码经核验的港股），code 与 name 必须与白名单完全一致，禁止自创公司或凭印象写代码；输出 4-10 家，尽量覆盖上游零部件/材料、本体与整机、软件与算法、下游应用与场景，同时纳入直接竞争对手与间接受益方；reason 说明受影响原因，impact 取 高/中/低，confidence 取 高/中。白名单里没有合适标的时输出空数组 []。
-8. top_news 输出 3-5 条，按重要性从高到低排序；candidate_id 必须来自候选列表，且不能重复。
+8. top_news 输出 3-5 条，按 ①科技大厂 ②机器人本体 ③政策标准 ④其他的优先级从高到低排序，同类里官方发布优先；candidate_id 必须来自候选列表，且不能重复。
 9. signals 输出 0-4 条，聚焦量产节点、订单、融资、政策等前瞻信息；候选新闻里没有可用信号时输出空数组 []。
 10. 若某条新闻无法判断影响，impact 写「暂无明确信号」。
 11. mainline 不得罗列条目标题，要概括近三日主线。
 12. 日报正文（mainline、key_changes 的 text、judgement 的 summary/logic、top_news 的 event/impact、signals 的 text、listed_companies 的 reason）只写事实、结论与判断：禁止出现条数、多少条、覆盖多少信息、通道数、来源数、交叉印证数量、多家印证、覆盖率、窗口条数、抓取统计等任何过程性或统计性表述，也不要复述候选列表里「印证：多家印证（N 家独立站点）」这类标注。用户消息中的统计数字只用于你判断，不得写进正文。
-13. mainline 必须是一句完整的结论判断（说清主线在哪个事件/方向、整体偏多还是偏空、后续看什么），不要写「本轮覆盖…」「共…条」这类统计句。"""
+13. mainline 必须是一句完整的结论判断（说清主线在哪个事件/方向、整体偏多还是偏空、后续看什么），优先概括科技大厂、机器人大厂或政策标准的主线，不要写「本轮覆盖…」「共…条」这类统计句。"""
 
 
 def build_candidate_prompt(candidates, date_label, window=None):
@@ -1843,11 +1970,14 @@ def validate_llm_report(obj, candidates, verbose=True):
             "level": c["level"],
             "count": c["count"],
             "companies": rep.get("companies") or [],
+            "priority": c.get("priority") or {},
             "links": c["links"],
         })
         seen_kc.add(cid)
         if len(key_changes) >= 5:
             break
+    key_changes.sort(key=lambda x: ((x.get("priority") or {}).get("rank", 4),
+                                    (x.get("priority") or {}).get("tier", 2)))
 
     judgement = None
     j = obj.get("judgement")
@@ -1933,6 +2063,7 @@ def validate_llm_report(obj, candidates, verbose=True):
             "level": c["level"],
             "count": c["count"],
             "companies": rep.get("companies") or [],
+            "priority": c.get("priority") or {},
             "board": rep.get("board") or "",
             "published": rep.get("published") or "",
             "detail": candidate_detail(c),
@@ -1960,6 +2091,7 @@ def validate_llm_report(obj, candidates, verbose=True):
                 "level": c["level"],
                 "count": c["count"],
                 "companies": rep.get("companies") or [],
+                "priority": c.get("priority") or {},
                 "board": rep.get("board") or "",
                 "published": rep.get("published") or "",
                 "detail": candidate_detail(c),
@@ -1968,6 +2100,8 @@ def validate_llm_report(obj, candidates, verbose=True):
             seen.add(c["id"])
         if verbose:
             print(f"      重点新闻不足，已用候选池规则补齐至 {len(tops)} 条", flush=True)
+    tops.sort(key=lambda x: ((x.get("priority") or {}).get("rank", 4),
+                             (x.get("priority") or {}).get("tier", 2)))
     if len(tops) < TOP_MIN:
         raise RuntimeError(f"有效重点新闻仅 {len(tops)} 条（模型返回 {len(raw_tops)} 条），"
                            f"低于 {TOP_MIN} 条")
@@ -2213,12 +2347,12 @@ def build_report(selected, now, cfg, counts=None, issue_no=1, verbose=True):
         if verbose:
             print(f"      日报：DeepSeek 失败，降级为规则式（{report['llm']['error']}）",
                   flush=True)
-    # 固定排序：当日条目置顶，其余严格按日期倒序（模型顺序也统一纠正）
-    report["key_changes"] = sorted(
-        report.get("key_changes") or [],
-        key=lambda k: ((k.get("date") or "") == today, k.get("date") or ""),
-        reverse=True,
-    )
+    # 固定排序：先按 ①大厂 ②本体 ③政策 ④其他，再按日期倒序（模型顺序也统一纠正）
+    kcs = report.get("key_changes") or []
+    kcs.sort(key=lambda k: k.get("date") or "", reverse=True)
+    kcs.sort(key=lambda k: ((k.get("priority") or {}).get("rank", 4),
+                            (k.get("priority") or {}).get("tier", 2)))
+    report["key_changes"] = kcs
     return report
 
 
@@ -3614,8 +3748,10 @@ def merge_board_events(items):
         # 合并后按最早发布时间展示，避免旧事件被误标成今天
         merged["published"] = min((r.get("published") or "" for r in group),
                                   default=rep.get("published") or "")
+        merged["priority"] = priority_info(merged)
         out.append(merged)
     out.sort(key=lambda r: r.get("published") or "", reverse=True)
+    out.sort(key=priority_sort_key)
     return out
 
 
@@ -3638,6 +3774,7 @@ def run_round(args, cfg, daily=False):
 
     for rec in records:
         rec["companies"] = assign_companies(rec)
+        rec["priority"] = priority_info(rec)
         rec["id"] = hashlib.md5((rec["url"] + rec["title"]).encode("utf-8")).hexdigest()[:12]
 
     records.sort(key=lambda r: r["published"], reverse=True)

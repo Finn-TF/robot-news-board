@@ -9,78 +9,48 @@
    "items": [
     {
      "board": "domestic",
-     "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
+     "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
      "title_original": "",
-     "summary": "中新社沈阳12月10日电 (记者 李晛)第二届沈汽创新日暨沈汽宝马未来出行创新挑战赛决赛10日在沈阳启幕，多款汽车领域前沿硬核科技集中亮相。",
+     "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
      "summary_original": "",
-     "source": "中国新闻网财经",
+     "source": "爱范儿",
      "via_kind": "direct",
      "via": "",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
-     "published": "2026-12-10T21:37:58+08:00",
+     "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+     "published": "2026-12-09T18:00:03+08:00",
      "lang": "zh",
      "companies": [],
      "segment": "本体与整机",
      "is_placeholder": false,
-     "id": "6ac8be8b301d",
+     "id": "3f86b487fd44",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "中国新闻网财经",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
-        "published": "2026-12-10T21:37:58+08:00",
-        "host": "chinanews.com.cn"
+        "name": "爱范儿",
+        "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+        "published": "2026-12-09T18:00:03+08:00",
+        "host": "ifanr.com"
        }
       ]
      },
      "relevance": {
-      "score": 6,
+      "score": 7,
       "why": [
        "标题命中：机器人",
        "环节：本体与整机"
       ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
-     "title_original": "",
-     "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。",
-     "summary_original": "",
-     "source": "钛媒体",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.tmtpost.com/8235984.html",
-     "published": "2026-12-10T17:35:02+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "大模型与算法",
-     "is_placeholder": false,
-     "id": "14f07df68072",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "钛媒体",
-        "url": "https://www.tmtpost.com/8235984.html",
-        "published": "2026-12-10T17:35:02+08:00",
-        "host": "tmtpost.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：具身智能",
-       "环节：大模型与算法"
+      "flags": [
+       "大厂背景"
       ],
-      "flags": [],
-      "segment": "大模型与算法"
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 1
      }
     },
     {
@@ -123,6 +93,100 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
+     "title_original": "",
+     "summary": "中新社沈阳12月10日电 (记者 李晛)第二届沈汽创新日暨沈汽宝马未来出行创新挑战赛决赛10日在沈阳启幕，多款汽车领域前沿硬核科技集中亮相。",
+     "summary_original": "",
+     "source": "中国新闻网财经",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
+     "published": "2026-12-10T21:37:58+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "6ac8be8b301d",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "中国新闻网财经",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
+        "published": "2026-12-10T21:37:58+08:00",
+        "host": "chinanews.com.cn"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+     "title_original": "",
+     "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。",
+     "summary_original": "",
+     "source": "钛媒体",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.tmtpost.com/8235984.html",
+     "published": "2026-12-10T17:35:02+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "is_placeholder": false,
+     "id": "14f07df68072",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "钛媒体",
+        "url": "https://www.tmtpost.com/8235984.html",
+        "published": "2026-12-10T17:35:02+08:00",
+        "host": "tmtpost.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -163,6 +227,12 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -201,46 +271,12 @@
       ],
       "flags": [],
       "segment": "执行器与关节"
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-     "title_original": "",
-     "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-     "summary_original": "",
-     "source": "爱范儿",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
-     "published": "2026-12-09T18:00:03+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "3f86b487fd44",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "爱范儿",
-        "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
-        "published": "2026-12-09T18:00:03+08:00",
-        "host": "ifanr.com"
-       }
-      ]
      },
-     "relevance": {
-      "score": 7,
-      "why": [
-       "标题命中：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "大厂背景"
-      ],
-      "segment": "本体与整机"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -282,6 +318,12 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     }
    ],
@@ -293,6 +335,50 @@
    "name": "海外新闻",
    "desc": "海外机器人公司、产业动态与人形机器人进展",
    "items": [
+    {
+     "board": "overseas",
+     "title": "Lazy gas, hot gas, and a thousand robots",
+     "title_original": "",
+     "summary": "Viewing multirobot motion planning as an optimal-transport problem and using a Schrödinger bridge to approximate solutions enables near-optimal routing at fulfillment-center scale.",
+     "summary_original": "",
+     "source": "Amazon Science",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
+     "published": "2026-11-25T01:49:48+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "c9eaed741c5c",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "Amazon Science",
+        "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
+        "published": "2026-11-25T01:49:48+08:00",
+        "host": "amazon.science"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 0
+     }
+    },
     {
      "board": "overseas",
      "title": "No GPS? No problem: Rover pinpoints its location within about 2 meters without GPS",
@@ -329,6 +415,12 @@
       ],
       "flags": [],
       "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -367,6 +459,12 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -405,6 +503,12 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -443,6 +547,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -481,6 +591,1083 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
+     "title_original": "",
+     "summary": "With propeller-like legs and record-setting speed, whirligig beetles look like something out of a Dr. Seuss illustration. They not only are the fastest-swimming insects on Earth—able to swim up to 100 body lengths per second—but they can also dive beneath the water to evade predators in under one-tenth of a second.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
+     "published": "2026-12-09T01:20:07+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "e6b5d255fd20",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
+        "published": "2026-12-09T01:20:07+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "AI helps cyborg cockroaches navigate without camera tracking",
+     "title_original": "",
+     "summary": "When a building collapses, narrow gaps and unstable debris can make searching for survivors dangerous for people and conventional robots. Researchers at The University of Osaka and Diponegoro University in Indonesia have developed an AI-guided system that helps cyborg cockroaches, living insects fitted with small electronics, navigate obstacles without relying on external cameras.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html",
+     "published": "2026-12-08T23:20:02+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "融资与政策",
+     "is_placeholder": false,
+     "id": "5b5ada8a1d72",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html",
+        "published": "2026-12-08T23:20:02+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 4,
+      "why": [
+       "标题含泛科技词：ai",
+       "摘要命中：robots",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "How to train your robot",
+     "title_original": "",
+     "summary": "As industries and businesses deploy robots to automate processes, Sandia National Laboratories is developing technology to take robotic work to the next level. Deploying robots for repetitive tasks, such as assembly-line work or walking up and down steps, is much less complicated than having them navigate spaces such as nuclear facilities and perform tasks that require greater autonomy.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-robot.html",
+     "published": "2026-12-08T22:40:04+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "落地应用与场景",
+     "is_placeholder": false,
+     "id": "e234770d4a1d",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-robot.html",
+        "published": "2026-12-08T22:40:04+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
+     "title_original": "",
+     "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks .",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+     "published": "2026-12-08T21:00:01+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "其他",
+     "is_placeholder": false,
+     "id": "163e3ed63b68",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+        "published": "2026-12-08T21:00:01+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：drone",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "The Ups and Downs of Robot Sounds",
+     "title_original": "",
+     "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness).",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/robot-sounds",
+     "published": "2026-12-05T22:00:01+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "78dfa3678e48",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/robot-sounds",
+        "published": "2026-12-05T22:00:01+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Digital twin could help robots blast rock more safely and precisely",
+     "title_original": "",
+     "summary": "Researchers have developed a digital-twin framework that could make robotic tunnel blasting safer, more precise and less reliant on human expertise, advancing the automation of underground construction.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html",
+     "published": "2026-12-05T09:20:01+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "e1c201603553",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html",
+        "published": "2026-12-05T09:20:01+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Lab-grown muscles snap into robots to move grippers and arms",
+     "title_original": "",
+     "summary": "Biology's innate ability to generate, regenerate and adapt has long inspired the field of engineering, driving decades of interdisciplinary advances from biomimetic robots to biocompatible medical devices. As the field evolves, some researchers have pivoted from design that synthetically replicates biology to design that directly leverages its efficiency by integrating real tissues with existing engineering systems.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
+     "published": "2026-12-05T02:40:03+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "执行器与关节",
+     "is_placeholder": false,
+     "id": "306cb8d792ad",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
+        "published": "2026-12-05T02:40:03+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：执行器与关节"
+      ],
+      "flags": [],
+      "segment": "执行器与关节"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes",
+     "title_original": "",
+     "summary": "Microrobots have great potential in biomedicine. They could be used for targeted drug delivery and minimally invasive interventional treatment, but only if they can navigate precisely through intricate vascular networks. Manual operation is not intuitive, and the microrobots are easily lost during navigation, so stable and reliable autonomous navigation in clinical settings is crucial.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
+     "published": "2026-12-05T02:00:08+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "感知与传感器",
+     "is_placeholder": false,
+     "id": "1d5e88e2bc77",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
+        "published": "2026-12-05T02:00:08+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：microrobots",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Video Friday: The Robot You’ll Want to Hug",
+     "title_original": "",
+     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense…",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+     "published": "2026-12-05T01:00:01+08:00",
+     "lang": "en",
+     "companies": [
+      "宇树 Unitree",
+      "优必选 UBTECH"
+     ],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "d7051f3bf0fe",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "published": "2026-12-05T01:00:01+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
+     "title_original": "",
+     "summary": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
+     "published": "2026-12-04T22:40:06+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "感知与传感器",
+     "is_placeholder": false,
+     "id": "2a536cb6034a",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
+        "published": "2026-12-04T22:40:06+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotic",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+     "title_original": "",
+     "summary": "A humanoid, AI-powered robot turned heads and raised eyebrows when it strode down New York's packed Fifth Avenue on Thursday.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
+     "published": "2026-12-04T19:20:01+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "989f8f5b92b9",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
+        "published": "2026-12-04T19:20:01+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：humanoid、robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Remotely operated water-driven robotic hand combines strength and flexibility",
+     "title_original": "",
+     "summary": "A research team has developed a human-sized robotic hand operated remotely through long, narrow water-filled tubes. The hand combines firm grasping with an adjustable response to external movement, without sensors or active electronics on the hand itself. The study has been accepted for presentation at the 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint server.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html",
+     "published": "2026-12-04T13:00:04+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "eb9e7551a8cc",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html",
+        "published": "2026-12-04T13:00:04+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotic",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Doc2DT: AI that turns robot drawings into digital twins",
+     "title_original": "",
+     "summary": "A research team led by professor Sang Won Lee of the School of Mechanical Engineering at Sungkyunkwan University, with doctoral candidate Yongho Lee as the study's first author, has published \"Doc2DT,\" an artificial intelligence framework that autonomously builds precise digital twins, or virtual models, of industrial robots using only engineering drawings and manuals in document form, in the journal Advanced Engineering Informatics.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-doc2dt-ai-robot-digital-twins.html",
+     "published": "2026-12-03T23:41:07+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "8787bd00a886",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-doc2dt-ai-robot-digital-twins.html",
+        "published": "2026-12-03T23:41:07+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "AI teaches robots to hand over construction tools the safe way",
+     "title_original": "",
+     "summary": "On a busy construction site, a missing tool costs more than time. Workers on ladders or scaffolds climb down to fetch a screwdriver or wrench, and a tool dropped from height is a serious hazard. Others bend over toolboxes again and again, which strains the body over time. A robot assistant that brings tools to workers could help, but only if it hands them over safely.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html",
+     "published": "2026-12-03T23:20:02+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "d951e65d135f",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html",
+        "published": "2026-12-03T23:20:02+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Why people in an experiment followed flawed robots into mortal danger",
+     "title_original": "",
+     "summary": "Nearly three out of five participants in a virtual reality study followed an AI robot into mortal danger even after watching the machine lose its way and admit mistakes.",
+     "summary_original": "",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
+     "published": "2026-12-03T06:40:06+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "efd5efa6e4ac",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
+        "published": "2026-12-03T06:40:06+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "There’s a lot of open-source robotics data all of a sudden",
+     "title_original": "",
+     "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+     "summary_original": "",
+     "source": "TechCrunch Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+     "published": "2026-12-02T04:50:04+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "c9cafaaec6cd",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechCrunch Robotics",
+        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "published": "2026-12-02T04:50:04+08:00",
+        "host": "techcrunch.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+     "title_original": "",
+     "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA Triage Challenge , which the U.S.",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+     "published": "2026-11-25T23:00:03+08:00",
+     "lang": "en",
+     "companies": [
+      "Boston Dynamics"
+     ],
+     "segment": "感知与传感器",
+     "is_placeholder": false,
+     "id": "6421e3c38a9a",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+        "published": "2026-11-25T23:00:03+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+     "title_original": "",
+     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Drones navigating cluttered spaces often encounter openings narrower than their bodies.",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+     "published": "2026-11-21T01:30:03+08:00",
+     "lang": "en",
+     "companies": [
+      "Boston Dynamics"
+     ],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "9c2676b2d04d",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+        "published": "2026-11-21T01:30:03+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：drone",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+     "title_original": "",
+     "summary": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.",
+     "summary_original": "",
+     "source": "TechCrunch Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+     "published": "2026-11-18T19:30:00+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "融资与政策",
+     "is_placeholder": false,
+     "id": "3913ae32566c",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechCrunch Robotics",
+        "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+        "published": "2026-11-18T19:30:00+08:00",
+        "host": "techcrunch.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Genesis AI raises $500M to deploy glove-wearing robots",
+     "title_original": "",
+     "summary": "Genesis AI's novel approach to training dexterous robots earned it $500 million in Series A funding.",
+     "summary_original": "",
+     "source": "TechCrunch Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+     "published": "2026-11-17T22:00:00+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "融资与政策",
+     "is_placeholder": false,
+     "id": "aa36e87ad24a",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechCrunch Robotics",
+        "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+        "published": "2026-11-17T22:00:00+08:00",
+        "host": "techcrunch.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+     "title_original": "",
+     "summary": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracking my progress on the live X-ray feed.",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/telesurgery-stroke",
+     "published": "2026-11-16T22:00:02+08:00",
+     "lang": "en",
+     "companies": [
+      "Figure"
+     ],
+     "segment": "落地应用与场景",
+     "is_placeholder": false,
+     "id": "612315f472f2",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/telesurgery-stroke",
+        "published": "2026-11-16T22:00:02+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+     "title_original": "",
+     "summary": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are classified as zero-day vulnerabilities.",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+     "published": "2026-11-16T18:00:01+08:00",
+     "lang": "en",
+     "companies": [
+      "英伟达",
+      "谷歌 DeepMind"
+     ],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "be5001f33bfa",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+        "published": "2026-11-16T18:00:01+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Why Skydio Built a Lopsided Drone",
+     "title_original": "",
+     "summary": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers , instead focusing on drone platforms for public safety, inspection, and other things that, on a good day, don’t affect me personally.",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+     "published": "2026-11-15T22:00:02+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "其他",
+     "is_placeholder": false,
+     "id": "71fcbe1d7668",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+        "published": "2026-11-15T22:00:02+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：drone",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Video Friday: NASA PROMISEs a New Moon Rover",
+     "title_original": "",
+     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! NASA will send a nuclear-powered rover called PROMISE (Polar Rover for Observation, Mapping, and In-Situ Exploration, depicted in the renderi…",
+     "summary_original": "",
+     "source": "IEEE Spectrum Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+     "published": "2026-11-14T01:30:03+08:00",
+     "lang": "en",
+     "companies": [
+      "Boston Dynamics"
+     ],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "04bf6fd2e01b",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IEEE Spectrum Robotics",
+        "url": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+        "published": "2026-11-14T01:30:03+08:00",
+        "host": "spectrum.ieee.org"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：rover",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -542,6 +1729,12 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -580,159 +1773,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
-     "title_original": "",
-     "summary": "With propeller-like legs and record-setting speed, whirligig beetles look like something out of a Dr. Seuss illustration. They not only are the fastest-swimming insects on Earth—able to swim up to 100 body lengths per second—but they can also dive beneath the water to evade predators in under one-tenth of a second.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
-     "published": "2026-12-09T01:20:07+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "e6b5d255fd20",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
-        "published": "2026-12-09T01:20:07+08:00",
-        "host": "techxplore.com"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI helps cyborg cockroaches navigate without camera tracking",
-     "title_original": "",
-     "summary": "When a building collapses, narrow gaps and unstable debris can make searching for survivors dangerous for people and conventional robots. Researchers at The University of Osaka and Diponegoro University in Indonesia have developed an AI-guided system that helps cyborg cockroaches, living insects fitted with small electronics, navigate obstacles without relying on external cameras.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html",
-     "published": "2026-12-08T23:20:02+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "融资与政策",
-     "is_placeholder": false,
-     "id": "5b5ada8a1d72",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html",
-        "published": "2026-12-08T23:20:02+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 4,
-      "why": [
-       "标题含泛科技词：ai",
-       "摘要命中：robots",
-       "环节：融资与政策"
-      ],
-      "flags": [],
-      "segment": "融资与政策"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "How to train your robot",
-     "title_original": "",
-     "summary": "As industries and businesses deploy robots to automate processes, Sandia National Laboratories is developing technology to take robotic work to the next level. Deploying robots for repetitive tasks, such as assembly-line work or walking up and down steps, is much less complicated than having them navigate spaces such as nuclear facilities and perform tasks that require greater autonomy.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-robot.html",
-     "published": "2026-12-08T22:40:04+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "is_placeholder": false,
-     "id": "e234770d4a1d",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-robot.html",
-        "published": "2026-12-08T22:40:04+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robot",
-       "环节：落地应用与场景"
-      ],
-      "flags": [],
-      "segment": "落地应用与场景"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
-     "title_original": "",
-     "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks .",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-     "published": "2026-12-08T21:00:01+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "163e3ed63b68",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-        "published": "2026-12-08T21:00:01+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：drone",
-       "环节：其他"
-      ],
-      "flags": [],
-      "segment": "其他"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -771,237 +1817,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "The Ups and Downs of Robot Sounds",
-     "title_original": "",
-     "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness).",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/robot-sounds",
-     "published": "2026-12-05T22:00:01+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "78dfa3678e48",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/robot-sounds",
-        "published": "2026-12-05T22:00:01+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robot",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Digital twin could help robots blast rock more safely and precisely",
-     "title_original": "",
-     "summary": "Researchers have developed a digital-twin framework that could make robotic tunnel blasting safer, more precise and less reliant on human expertise, advancing the automation of underground construction.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html",
-     "published": "2026-12-05T09:20:01+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "e1c201603553",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html",
-        "published": "2026-12-05T09:20:01+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Lab-grown muscles snap into robots to move grippers and arms",
-     "title_original": "",
-     "summary": "Biology's innate ability to generate, regenerate and adapt has long inspired the field of engineering, driving decades of interdisciplinary advances from biomimetic robots to biocompatible medical devices. As the field evolves, some researchers have pivoted from design that synthetically replicates biology to design that directly leverages its efficiency by integrating real tissues with existing engineering systems.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
-     "published": "2026-12-05T02:40:03+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "执行器与关节",
-     "is_placeholder": false,
-     "id": "306cb8d792ad",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
-        "published": "2026-12-05T02:40:03+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：执行器与关节"
-      ],
-      "flags": [],
-      "segment": "执行器与关节"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes",
-     "title_original": "",
-     "summary": "Microrobots have great potential in biomedicine. They could be used for targeted drug delivery and minimally invasive interventional treatment, but only if they can navigate precisely through intricate vascular networks. Manual operation is not intuitive, and the microrobots are easily lost during navigation, so stable and reliable autonomous navigation in clinical settings is crucial.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
-     "published": "2026-12-05T02:00:08+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "感知与传感器",
-     "is_placeholder": false,
-     "id": "1d5e88e2bc77",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
-        "published": "2026-12-05T02:00:08+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：microrobots",
-       "环节：感知与传感器"
-      ],
-      "flags": [],
-      "segment": "感知与传感器"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Video Friday: The Robot You’ll Want to Hug",
-     "title_original": "",
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense…",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-     "published": "2026-12-05T01:00:01+08:00",
-     "lang": "en",
-     "companies": [
-      "宇树 Unitree",
-      "优必选 UBTECH"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "d7051f3bf0fe",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-        "published": "2026-12-05T01:00:01+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robot",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
-     "title_original": "",
-     "summary": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
-     "published": "2026-12-04T22:40:06+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "感知与传感器",
-     "is_placeholder": false,
-     "id": "2a536cb6034a",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
-        "published": "2026-12-04T22:40:06+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotic",
-       "环节：感知与传感器"
-      ],
-      "flags": [],
-      "segment": "感知与传感器"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1040,234 +1861,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
-     "title_original": "",
-     "summary": "A humanoid, AI-powered robot turned heads and raised eyebrows when it strode down New York's packed Fifth Avenue on Thursday.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
-     "published": "2026-12-04T19:20:01+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "989f8f5b92b9",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
-        "published": "2026-12-04T19:20:01+08:00",
-        "host": "techxplore.com"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：humanoid、robot",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Remotely operated water-driven robotic hand combines strength and flexibility",
-     "title_original": "",
-     "summary": "A research team has developed a human-sized robotic hand operated remotely through long, narrow water-filled tubes. The hand combines firm grasping with an adjustable response to external movement, without sensors or active electronics on the hand itself. The study has been accepted for presentation at the 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint server.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html",
-     "published": "2026-12-04T13:00:04+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "eb9e7551a8cc",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html",
-        "published": "2026-12-04T13:00:04+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotic",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Doc2DT: AI that turns robot drawings into digital twins",
-     "title_original": "",
-     "summary": "A research team led by professor Sang Won Lee of the School of Mechanical Engineering at Sungkyunkwan University, with doctoral candidate Yongho Lee as the study's first author, has published \"Doc2DT,\" an artificial intelligence framework that autonomously builds precise digital twins, or virtual models, of industrial robots using only engineering drawings and manuals in document form, in the journal Advanced Engineering Informatics.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-doc2dt-ai-robot-digital-twins.html",
-     "published": "2026-12-03T23:41:07+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "8787bd00a886",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-doc2dt-ai-robot-digital-twins.html",
-        "published": "2026-12-03T23:41:07+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robot",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI teaches robots to hand over construction tools the safe way",
-     "title_original": "",
-     "summary": "On a busy construction site, a missing tool costs more than time. Workers on ladders or scaffolds climb down to fetch a screwdriver or wrench, and a tool dropped from height is a serious hazard. Others bend over toolboxes again and again, which strains the body over time. A robot assistant that brings tools to workers could help, but only if it hands them over safely.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html",
-     "published": "2026-12-03T23:20:02+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "d951e65d135f",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html",
-        "published": "2026-12-03T23:20:02+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Why people in an experiment followed flawed robots into mortal danger",
-     "title_original": "",
-     "summary": "Nearly three out of five participants in a virtual reality study followed an AI robot into mortal danger even after watching the machine lose its way and admit mistakes.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
-     "published": "2026-12-03T06:40:06+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "efd5efa6e4ac",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
-        "published": "2026-12-03T06:40:06+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "There’s a lot of open-source robotics data all of a sudden",
-     "title_original": "",
-     "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-     "summary_original": "",
-     "source": "TechCrunch Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-     "published": "2026-12-02T04:50:04+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "c9cafaaec6cd",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechCrunch Robotics",
-        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "published": "2026-12-02T04:50:04+08:00",
-        "host": "techcrunch.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotics",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1306,6 +1905,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1344,6 +1949,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1382,6 +1993,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1420,84 +2037,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
-     "title_original": "",
-     "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA Triage Challenge , which the U.S.",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
-     "published": "2026-11-25T23:00:03+08:00",
-     "lang": "en",
-     "companies": [
-      "Boston Dynamics"
-     ],
-     "segment": "感知与传感器",
-     "is_placeholder": false,
-     "id": "6421e3c38a9a",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
-        "published": "2026-11-25T23:00:03+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：感知与传感器"
-      ],
-      "flags": [],
-      "segment": "感知与传感器"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Lazy gas, hot gas, and a thousand robots",
-     "title_original": "",
-     "summary": "Viewing multirobot motion planning as an optimal-transport problem and using a Schrödinger bridge to approximate solutions enables near-optimal routing at fulfillment-center scale.",
-     "summary_original": "",
-     "source": "Amazon Science",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
-     "published": "2026-11-25T01:49:48+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "c9eaed741c5c",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "Amazon Science",
-        "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
-        "published": "2026-11-25T01:49:48+08:00",
-        "host": "amazon.science"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1536,6 +2081,12 @@
       ],
       "flags": [],
       "segment": "材料与结构件"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1574,46 +2125,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
-     "title_original": "",
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Drones navigating cluttered spaces often encounter openings narrower than their bodies.",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-     "published": "2026-11-21T01:30:03+08:00",
-     "lang": "en",
-     "companies": [
-      "Boston Dynamics"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "9c2676b2d04d",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-        "published": "2026-11-21T01:30:03+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：drone",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1652,6 +2169,12 @@
       ],
       "flags": [],
       "segment": "执行器与关节"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1690,82 +2213,12 @@
       ],
       "flags": [],
       "segment": "其他"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-     "title_original": "",
-     "summary": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.",
-     "summary_original": "",
-     "source": "TechCrunch Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-     "published": "2026-11-18T19:30:00+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "融资与政策",
-     "is_placeholder": false,
-     "id": "3913ae32566c",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechCrunch Robotics",
-        "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-        "published": "2026-11-18T19:30:00+08:00",
-        "host": "techcrunch.com"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotics",
-       "环节：融资与政策"
-      ],
-      "flags": [],
-      "segment": "融资与政策"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Genesis AI raises $500M to deploy glove-wearing robots",
-     "title_original": "",
-     "summary": "Genesis AI's novel approach to training dexterous robots earned it $500 million in Series A funding.",
-     "summary_original": "",
-     "source": "TechCrunch Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
-     "published": "2026-11-17T22:00:00+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "融资与政策",
-     "is_placeholder": false,
-     "id": "aa36e87ad24a",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechCrunch Robotics",
-        "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
-        "published": "2026-11-17T22:00:00+08:00",
-        "host": "techcrunch.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：融资与政策"
-      ],
-      "flags": [],
-      "segment": "融资与政策"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1804,46 +2257,12 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-     "title_original": "",
-     "summary": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracking my progress on the live X-ray feed.",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/telesurgery-stroke",
-     "published": "2026-11-16T22:00:02+08:00",
-     "lang": "en",
-     "companies": [
-      "Figure"
-     ],
-     "segment": "落地应用与场景",
-     "is_placeholder": false,
-     "id": "612315f472f2",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/telesurgery-stroke",
-        "published": "2026-11-16T22:00:02+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：落地应用与场景"
-      ],
-      "flags": [],
-      "segment": "落地应用与场景"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     },
     {
@@ -1882,125 +2301,12 @@
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-     "title_original": "",
-     "summary": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are classified as zero-day vulnerabilities.",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-     "published": "2026-11-16T18:00:01+08:00",
-     "lang": "en",
-     "companies": [
-      "英伟达",
-      "谷歌 DeepMind"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "be5001f33bfa",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-        "published": "2026-11-16T18:00:01+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotics",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Why Skydio Built a Lopsided Drone",
-     "title_original": "",
-     "summary": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers , instead focusing on drone platforms for public safety, inspection, and other things that, on a good day, don’t affect me personally.",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-     "published": "2026-11-15T22:00:02+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "71fcbe1d7668",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-        "published": "2026-11-15T22:00:02+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：drone",
-       "环节：其他"
-      ],
-      "flags": [],
-      "segment": "其他"
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Video Friday: NASA PROMISEs a New Moon Rover",
-     "title_original": "",
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! NASA will send a nuclear-powered rover called PROMISE (Polar Rover for Observation, Mapping, and In-Situ Exploration, depicted in the renderi…",
-     "summary_original": "",
-     "source": "IEEE Spectrum Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
-     "published": "2026-11-14T01:30:03+08:00",
-     "lang": "en",
-     "companies": [
-      "Boston Dynamics"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "04bf6fd2e01b",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IEEE Spectrum Robotics",
-        "url": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
-        "published": "2026-11-14T01:30:03+08:00",
-        "host": "spectrum.ieee.org"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：rover",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     }
    ],
@@ -2012,87 +2318,6 @@
    "name": "大厂重点",
    "desc": "机器人大厂动态：OpenAI、特斯拉、英伟达、DeepMind、Meta，以及宇树、优必选、智元、Figure、Boston Dynamics 等",
    "items": [
-    {
-     "board": "bigtech",
-     "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
-     "title_original": "",
-     "summary": "中新网杭州12月10日电(鲍梦妮)12月10日，在浙江杭州举办的国际人工智能开放创新会议上，宇树科技创始人兼首席执行官王兴兴在谈及人工智能(AI)公共应用时表示，一旦AI技术突破、机器人成本降低，未来机器人可能免费提供服务。",
-     "summary_original": "",
-     "source": "中国新闻网财经",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml",
-     "published": "2026-12-10T22:05:51+08:00",
-     "lang": "zh",
-     "companies": [
-      "宇树 Unitree"
-     ],
-     "segment": "落地应用与场景",
-     "is_placeholder": false,
-     "id": "be5f20375db5",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "中国新闻网财经",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml",
-        "published": "2026-12-10T22:05:51+08:00",
-        "host": "chinanews.com.cn"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 10,
-      "why": [
-       "标题命中：机器人",
-       "标题点名机器人公司：宇树",
-       "环节：落地应用与场景"
-      ],
-      "flags": [],
-      "segment": "落地应用与场景"
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "36 岁的宇树王兴兴当选浙江省科协副主席",
-     "title_original": "",
-     "summary": "IT之家 12 月 10 日消息，据澎湃新闻报道，2026 年 12 月 9 日，浙江省科学技术协会第十二次代表大会选举产生省科协第十二届委员会委员， 宇树科技董事长、CEO 王兴兴当选为副主席 。 浙江省科学技术协会是由省级学会、协会、研究会、促进会，设区市科协，省属企业科协，高校科协组成的人民团体。",
-     "summary_original": "",
-     "source": "IT之家",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.ithome.com/1/040/141.htm",
-     "published": "2026-12-10T21:10:15+08:00",
-     "lang": "zh",
-     "companies": [
-      "宇树 Unitree"
-     ],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "da60e37cf3e5",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IT之家",
-        "url": "https://www.ithome.com/1/040/141.htm",
-        "published": "2026-12-10T21:10:15+08:00",
-        "host": "ithome.com"
-       }
-      ]
-     },
-     "relevance": {
-      "score": 4,
-      "why": [
-       "标题点名机器人公司：宇树",
-       "环节：其他"
-      ],
-      "flags": [],
-      "segment": "其他"
-     }
-    },
     {
      "board": "bigtech",
      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
@@ -2133,6 +2358,12 @@
        "大厂背景"
       ],
       "segment": "落地应用与场景"
+     },
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 0
      }
     },
     {
@@ -2173,88 +2404,56 @@
       ],
       "flags": [],
       "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 0
      }
     },
     {
      "board": "bigtech",
-     "title": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
+     "title": "Gemini 4 Argon for Robotics",
      "title_original": "",
-     "summary": "Agility arrives on the Nasdaq today as the first publicly traded pure-play humanoid robotics company.",
+     "summary": "",
      "summary_original": "",
-     "source": "TechCrunch Robotics",
+     "source": "Google DeepMind Blog",
      "via_kind": "direct",
      "via": "",
-     "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
-     "published": "2026-11-05T20:00:00+08:00",
+     "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+     "published": "2026-10-14T00:01:58+08:00",
      "lang": "en",
-     "companies": [
-      "Agility"
-     ],
+     "companies": [],
      "segment": "本体与整机",
      "is_placeholder": false,
-     "id": "a38831fbef0f",
+     "id": "4bb6ea2a7571",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "TechCrunch Robotics",
-        "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
-        "published": "2026-11-05T20:00:00+08:00",
-        "host": "techcrunch.com"
+        "name": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+        "published": "2026-10-14T00:01:58+08:00",
+        "host": "deepmind.google"
        }
       ]
      },
      "relevance": {
       "score": 6,
       "why": [
-       "标题命中：humanoid、robot",
+       "标题命中：robotics",
        "环节：本体与整机"
       ],
       "flags": [],
       "segment": "本体与整机"
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
-     "title_original": "",
-     "summary": "Wearing cameras and sensor gloves, the startup’s human chemists will train robots to perform various lab tasks.",
-     "summary_original": "",
-     "source": "TechCrunch Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-     "published": "2026-10-23T02:38:47+08:00",
-     "lang": "en",
-     "companies": [
-      "OpenAI"
-     ],
-     "segment": "感知与传感器",
-     "is_placeholder": false,
-     "id": "c059aaabf5d3",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechCrunch Robotics",
-        "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-        "published": "2026-10-23T02:38:47+08:00",
-        "host": "techcrunch.com"
-       }
-      ]
      },
-     "relevance": {
-      "score": 7,
-      "why": [
-       "标题命中：robots",
-       "环节：感知与传感器"
-      ],
-      "flags": [
-       "大厂背景"
-      ],
-      "segment": "感知与传感器"
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 0
      }
     },
     {
@@ -2297,6 +2496,199 @@
        "大厂背景"
       ],
       "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 1
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
+     "title_original": "",
+     "summary": "中新网杭州12月10日电(鲍梦妮)12月10日，在浙江杭州举办的国际人工智能开放创新会议上，宇树科技创始人兼首席执行官王兴兴在谈及人工智能(AI)公共应用时表示，一旦AI技术突破、机器人成本降低，未来机器人可能免费提供服务。",
+     "summary_original": "",
+     "source": "中国新闻网财经",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml",
+     "published": "2026-12-10T22:05:51+08:00",
+     "lang": "zh",
+     "companies": [
+      "宇树 Unitree"
+     ],
+     "segment": "落地应用与场景",
+     "is_placeholder": false,
+     "id": "be5f20375db5",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "中国新闻网财经",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml",
+        "published": "2026-12-10T22:05:51+08:00",
+        "host": "chinanews.com.cn"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：机器人",
+       "标题点名机器人公司：宇树",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
+     },
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "36 岁的宇树王兴兴当选浙江省科协副主席",
+     "title_original": "",
+     "summary": "IT之家 12 月 10 日消息，据澎湃新闻报道，2026 年 12 月 9 日，浙江省科学技术协会第十二次代表大会选举产生省科协第十二届委员会委员， 宇树科技董事长、CEO 王兴兴当选为副主席 。 浙江省科学技术协会是由省级学会、协会、研究会、促进会，设区市科协，省属企业科协，高校科协组成的人民团体。",
+     "summary_original": "",
+     "source": "IT之家",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.ithome.com/1/040/141.htm",
+     "published": "2026-12-10T21:10:15+08:00",
+     "lang": "zh",
+     "companies": [
+      "宇树 Unitree"
+     ],
+     "segment": "其他",
+     "is_placeholder": false,
+     "id": "da60e37cf3e5",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "IT之家",
+        "url": "https://www.ithome.com/1/040/141.htm",
+        "published": "2026-12-10T21:10:15+08:00",
+        "host": "ithome.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 4,
+      "why": [
+       "标题点名机器人公司：宇树",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
+     },
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
+     "title_original": "",
+     "summary": "Agility arrives on the Nasdaq today as the first publicly traded pure-play humanoid robotics company.",
+     "summary_original": "",
+     "source": "TechCrunch Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
+     "published": "2026-11-05T20:00:00+08:00",
+     "lang": "en",
+     "companies": [
+      "Agility"
+     ],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "a38831fbef0f",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechCrunch Robotics",
+        "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
+        "published": "2026-11-05T20:00:00+08:00",
+        "host": "techcrunch.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：humanoid、robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
+     "title_original": "",
+     "summary": "Wearing cameras and sensor gloves, the startup’s human chemists will train robots to perform various lab tasks.",
+     "summary_original": "",
+     "source": "TechCrunch Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
+     "published": "2026-10-23T02:38:47+08:00",
+     "lang": "en",
+     "companies": [
+      "OpenAI"
+     ],
+     "segment": "感知与传感器",
+     "is_placeholder": false,
+     "id": "c059aaabf5d3",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechCrunch Robotics",
+        "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
+        "published": "2026-10-23T02:38:47+08:00",
+        "host": "techcrunch.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：robots",
+       "环节：感知与传感器"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -2339,6 +2731,12 @@
        "大厂背景"
       ],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     },
     {
@@ -2381,44 +2779,12 @@
        "大厂背景"
       ],
       "segment": "执行器与关节"
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "Gemini 4 Argon for Robotics",
-     "title_original": "",
-     "summary": "",
-     "summary_original": "",
-     "source": "Google DeepMind Blog",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-     "published": "2026-10-14T00:01:58+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "4bb6ea2a7571",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "Google DeepMind Blog",
-        "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-        "published": "2026-10-14T00:01:58+08:00",
-        "host": "deepmind.google"
-       }
-      ]
      },
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotics",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
      }
     }
    ],
@@ -4443,8 +4809,55 @@
    "count": 21,
    "today": 11
   },
-  "mainline": "近三日机器人板块主线在「Reflection Robotics launches with new mo…」，整体偏利好，软件/具身智能、减速器环节进展较集中，后续看量产与订单兑现。",
+  "mainline": "近三日机器人板块主线在「苹果的「台灯」机器人明年想进你家」，整体偏利好，软件/具身智能、减速器环节进展较集中，后续看量产与订单兑现。",
   "key_changes": [
+   {
+    "date": "2026-12-09",
+    "text": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+    "level": "single",
+    "count": 1,
+    "companies": [],
+    "priority": {
+     "rank": 1,
+     "label": "科技大厂",
+     "short": "大厂",
+     "tier": 1
+    },
+    "links": [
+     {
+      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+      "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "published": "2026-12-09T18:00:03+08:00",
+      "host": "ifanr.com"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+    "level": "single",
+    "count": 1,
+    "companies": [
+     "OpenAI",
+     "谷歌 DeepMind"
+    ],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 1
+    },
+    "links": [
+     {
+      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+      "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+      "source": "雷峰网",
+      "published": "2026-12-10T17:23:00+08:00",
+      "host": "leiphone.com"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "宇树科技王兴兴：机器人未来可能免费提供服务",
@@ -4453,6 +4866,12 @@
     "companies": [
      "宇树 Unitree"
     ],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 1
+    },
     "links": [
      {
       "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
@@ -4471,6 +4890,12 @@
     "companies": [
      "宇树 Unitree"
     ],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 1
+    },
     "links": [
      {
       "title": "36 岁的宇树王兴兴当选浙江省科协副主席",
@@ -4483,47 +4908,16 @@
    },
    {
     "date": "2026-12-10",
-    "text": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
-    "level": "single",
-    "count": 1,
-    "companies": [
-     "OpenAI",
-     "谷歌 DeepMind"
-    ],
-    "links": [
-     {
-      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
-      "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
-      "source": "雷峰网",
-      "published": "2026-12-10T17:23:00+08:00",
-      "host": "leiphone.com"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
-    "level": "single",
-    "count": 1,
-    "companies": [
-     "英伟达"
-    ],
-    "links": [
-     {
-      "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
-      "url": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
-      "source": "雷峰网",
-      "published": "2026-12-10T15:37:00+08:00",
-      "host": "leiphone.com"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
     "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
     "level": "single",
     "count": 1,
     "companies": [],
+    "priority": {
+     "rank": 4,
+     "label": "产业链/其他",
+     "short": "产业链",
+     "tier": 1
+    },
     "links": [
      {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
@@ -4541,8 +4935,8 @@
     {
      "direction": "利好",
      "segment": "软件/具身智能",
-     "logic": "软件/具身智能环节出现积极进展（Reflection Robotics launches w…；银河通用 2026 生态大会：发布全尺寸双足人形机器人）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
-     "count": 2
+     "logic": "软件/具身智能环节出现积极进展（银河通用 2026 生态大会：发布全尺寸双足人形机器人）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
+     "count": 1
     },
     {
      "direction": "利好",
@@ -4610,22 +5004,28 @@
   ],
   "top_news": [
    {
-    "event": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
-    "impact": "新品或新模型发布带来产品力对比窗口，关注性能参数与商业化落地进度。",
+    "event": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+    "impact": "产业动态更新，暂未形成明确业绩或订单信号。",
     "impact_mode": "rule",
-    "level": "cross",
-    "count": 2,
+    "level": "single",
+    "count": 1,
     "companies": [],
-    "board": "overseas",
-    "published": "2026-12-09T20:00:00+08:00",
-    "detail": "",
+    "priority": {
+     "rank": 1,
+     "label": "科技大厂",
+     "short": "大厂",
+     "tier": 1
+    },
+    "board": "domestic",
+    "published": "2026-12-09T18:00:03+08:00",
+    "detail": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
     "links": [
      {
-      "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
-      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
-      "source": "SiliconANGLE AI",
-      "published": "2026-12-09T20:00:00+08:00",
-      "host": "siliconangle.com"
+      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+      "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "published": "2026-12-09T18:00:03+08:00",
+      "host": "ifanr.com"
      }
     ]
    },
@@ -4639,6 +5039,12 @@
      "OpenAI",
      "谷歌 DeepMind"
     ],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 1
+    },
     "board": "domestic",
     "published": "2026-12-10T17:23:00+08:00",
     "detail": "王鹤：2028 年将实现具身智能的“ChatGPT 时刻”。 作者丨 邓哲敏 编辑丨 齐铖湧 12 月 9 日，北京，银河通用 2026 全球生态大会。 过去三年，银河通用一直是“大脑优先”，本体方面，G1、S1 都用轮式底盘，硬件直接采购宇树等成熟方案。",
@@ -4661,6 +5067,12 @@
     "companies": [
      "宇树 Unitree"
     ],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 1
+    },
     "board": "bigtech",
     "published": "2026-12-10T22:05:51+08:00",
     "detail": "中新网杭州12月10日电(鲍梦妮)12月10日，在浙江杭州举办的国际人工智能开放创新会议上，宇树科技创始人兼首席执行官王兴兴在谈及人工智能(AI)公共应用时表示，一旦AI技术突破、机器人成本降低，未来机器人可能免费提供服务。",
@@ -4683,6 +5095,12 @@
     "companies": [
      "宇树 Unitree"
     ],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 1
+    },
     "board": "bigtech",
     "published": "2026-12-10T21:10:15+08:00",
     "detail": "IT之家 12 月 10 日消息，据澎湃新闻报道，2026 年 12 月 9 日，浙江省科学技术协会第十二次代表大会选举产生省科协第十二届委员会委员， 宇树科技董事长、CEO 王兴兴当选为副主席 。 浙江省科学技术协会是由省级学会、协会、研究会、促进会，设区市科协，省属企业科协，高校科协组成的人民团体。",
@@ -4703,6 +5121,12 @@
     "level": "single",
     "count": 1,
     "companies": [],
+    "priority": {
+     "rank": 4,
+     "label": "产业链/其他",
+     "short": "产业链",
+     "tier": 1
+    },
     "board": "overseas",
     "published": "2026-12-10T05:17:22+08:00",
     "detail": "",
