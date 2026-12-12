@@ -2099,12 +2099,20 @@ def wechat_search_url(name):
 
 
 def wechat_allowed(account):
-    """收录规则：只收已认证号；券商类只允许国联民生证券汽车组「汽车琰究」。"""
+    """收录规则：只收已认证号；券商类只允许国联民生证券汽车组「汽车琰究」。
+    「文章级核验」用于页面未直接暴露认证标识、但样本文章可稳定解析的垂直号：
+    必须至少有一条固定链接/RSS/合集，才允许自动抓取，避免按名称泛抓。"""
     name = (account.get("name") or "").strip()
     if account.get("type") == "券商" and name != "汽车琰究":
         return False, "按收录规则，券商类公众号只收录国联民生证券汽车组「汽车琰究」"
-    if account.get("certified") != "已认证":
+    certified = (account.get("certified") or "").strip()
+    if certified not in ("已认证", "文章级核验"):
         return False, "认证状态未核验（certified≠已认证），暂不自动抓取"
+    if certified == "文章级核验":
+        has_anchor = bool(account.get("links") or account.get("rss_url")
+                          or account.get("feed_id") or account.get("albums"))
+        if not has_anchor:
+            return False, "文章级核验号必须配置固定链接/RSS/合集，暂不按名称泛抓"
     return True, ""
 
 

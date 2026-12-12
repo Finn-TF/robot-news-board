@@ -1,7 +1,23 @@
 {
  "updated": "2026-12-12",
- "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。支持三种抓取方式（按优先级）：1) 配置 rss_url 或全局环境变量 WEWE_RSS_BASE_URL + feed_id（WeWe-RSS/RSSHub 免验证码极速直连）；2) 搜狗微信检索自动抓取；3) links 固定文章直链补收。",
+ "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。新增「文章级核验」：页面未暴露认证标识、但样本文章可稳定解析的垂直号，必须配置固定链接/RSS/合集才会自动抓取，并每轮复核；纯名称不泛抓。抓取优先级：1) WeWe-RSS/RSSHub；2) 微信公开合集；3) 搜狗微信检索；4) 固定文章直链补收。失败如实记录，不用其他来源顶替。",
  "accounts": [
+  {
+   "id": "wechat-humanoid-insight",
+   "name": "人形机器人洞察研究",
+   "type": "行业",
+   "certified": "文章级核验",
+   "biz": "MzkwNjQzNzk1OQ==",
+   "user_name": "gh_3e52242ae32d",
+   "reason": "人形机器人垂直行业号；样本文章《硬核专家逐帧拆透特斯拉Optimus V3结构》可直连解析标题/时间/作者/摘要。页面未暴露微信认证标识，按文章级核验收录，以固定链接逐轮复核。",
+   "status": "active",
+   "error": "",
+   "rss_url": "",
+   "feed_id": "",
+   "links": [
+    "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ"
+   ]
+  },
   {
    "id": "wechat-qicheyanjiu",
    "name": "汽车琰究",
