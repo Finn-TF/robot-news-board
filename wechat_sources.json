@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。新增「文章级核验」：页面未暴露认证标识、但样本文章可稳定解析的垂直号，必须配置固定链接/RSS/合集才会自动抓取，并每轮复核；纯名称不泛抓。抓取优先级：1) WeWe-RSS/RSSHub；2) 微信公开合集；3) 搜狗微信检索；4) 固定文章直链补收。失败如实记录，不用其他来源顶替。",
  "accounts": [
   {
@@ -26,8 +26,9 @@
    "reason": "国联民生证券汽车组官方公众号，日报固定信源",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3578638051.rss",
+   "feed_id": "MP_WXS_3578638051",
+   "links": []
   },
   {
    "id": "wechat-unitree",
@@ -43,13 +44,14 @@
   {
    "id": "wechat-ubtech",
    "name": "优必选科技",
-   "type": "公司",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "优必选官方号，人形机器人上市公司",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3019346096.rss",
+   "feed_id": "MP_WXS_3019346096",
+   "links": []
   },
   {
    "id": "wechat-agibot",
@@ -120,13 +122,14 @@
   {
    "id": "wechat-robot-lecture",
    "name": "机器人大讲堂",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "机器人产业垂直媒体，行业活动与技术解读",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3293144535.rss",
+   "feed_id": "MP_WXS_3293144535",
+   "links": []
   },
   {
    "id": "wechat-gg-robot",
@@ -137,7 +140,8 @@
    "status": "active",
    "error": "",
    "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3704286265.rss",
-   "feed_id": "MP_WXS_3704286265"
+   "feed_id": "MP_WXS_3704286265",
+   "links": []
   },
   {
    "id": "wechat-leiphone",
@@ -153,7 +157,7 @@
   {
    "id": "wechat-qbitai",
    "name": "量子位",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "人工智能与具身智能垂直媒体",
    "status": "active",
@@ -161,8 +165,8 @@
    "links": [
     "https://mp.weixin.qq.com/s/pwTOua2ccmqJL2nv47pk_g"
    ],
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3236757533.rss",
+   "feed_id": "MP_WXS_3236757533"
   },
   {
    "id": "wechat-jiqizhixin",
@@ -173,29 +177,32 @@
    "status": "active",
    "error": "",
    "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3073282833.rss",
-   "feed_id": "MP_WXS_3073282833"
+   "feed_id": "MP_WXS_3073282833",
+   "links": []
   },
   {
    "id": "wechat-zhidx",
    "name": "智东西",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "智能产业媒体，机器人与具身智能报道",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3081486433.rss",
+   "feed_id": "MP_WXS_3081486433",
+   "links": []
   },
   {
    "id": "wechat-cnrobot",
    "name": "中国机器人网",
-   "type": "行业",
-   "certified": "待核验",
-   "reason": "机器人行业门户，需人工确认认证主体",
-   "status": "manual",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
    "error": "认证状态与公众号全称需人工核验，暂不自动抓取",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_2391939100.rss",
+   "feed_id": "MP_WXS_2391939100",
+   "links": []
   },
   {
    "id": "wechat-cls",
@@ -409,24 +416,26 @@
   {
    "id": "wechat-embodied-heart",
    "name": "具身智能之心",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "具身智能与 VLA/机器人算法前沿垂直媒体",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3694428561.rss",
+   "feed_id": "MP_WXS_3694428561",
+   "links": []
   },
   {
    "id": "wechat-xinzhiyuan",
    "name": "新智元",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "AI 与具身智能前沿科技媒体，更新速度快",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3271041950.rss",
+   "feed_id": "MP_WXS_3271041950",
+   "links": []
   },
   {
    "id": "wechat-latepost",
@@ -530,13 +539,14 @@
   {
    "id": "wechat-jiaziguangnian",
    "name": "甲子光年",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "硬科技与人工智能产业研究媒体",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3599245772.rss",
+   "feed_id": "MP_WXS_3599245772",
+   "links": []
   },
   {
    "id": "wechat-pedaily",
@@ -597,6 +607,132 @@
    "links": [
     "https://mp.weixin.qq.com/s/6GdW87bE7rImS3uHbKkjLQ"
    ]
+  },
+  {
+   "id": "wechat-robot-frontier",
+   "name": "机器人前瞻",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3944596300",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3944596300.rss",
+   "feed_id": "MP_WXS_3944596300",
+   "links": []
+  },
+  {
+   "id": "wechat-robot-online",
+   "name": "机器人在线",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_2399251731",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_2399251731.rss",
+   "feed_id": "MP_WXS_2399251731",
+   "links": []
+  },
+  {
+   "id": "wechat-industrial-insight",
+   "name": "工业机器人洞察",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3007487976",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3007487976.rss",
+   "feed_id": "MP_WXS_3007487976",
+   "links": []
+  },
+  {
+   "id": "wechat-estun",
+   "name": "埃斯顿",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3634794800",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3634794800.rss",
+   "feed_id": "MP_WXS_3634794800",
+   "links": []
+  },
+  {
+   "id": "wechat-unitree",
+   "name": "Unitree宇树",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3557220871",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3557220871.rss",
+   "feed_id": "MP_WXS_3557220871",
+   "links": []
+  },
+  {
+   "id": "wechat-vln",
+   "name": "视觉语言导航",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3901816998",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3901816998.rss",
+   "feed_id": "MP_WXS_3901816998",
+   "links": []
+  },
+  {
+   "id": "wechat-deepblue",
+   "name": "深蓝具身智能",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3900724531",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3900724531.rss",
+   "feed_id": "MP_WXS_3900724531",
+   "links": []
+  },
+  {
+   "id": "wechat-qinglang",
+   "name": "擎朗智能",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3531465583",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3531465583.rss",
+   "feed_id": "MP_WXS_3531465583",
+   "links": []
+  },
+  {
+   "id": "wechat-leike",
+   "name": "雷克智能",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3276684056",
+   "reason": "WeWe-RSS 单号 feed 直连，可稳定解析标题/时间/链接/摘要；按公众号白名单抓取。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3276684056.rss",
+   "feed_id": "MP_WXS_3276684056",
+   "links": []
   }
  ]
 }

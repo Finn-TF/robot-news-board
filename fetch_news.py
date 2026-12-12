@@ -59,11 +59,12 @@ ROBOT_ZH = ["机器人", "人形", "具身智能", "具身", "机械臂", "灵�
             "外骨骼", "协作机器人", "工业机器人", "服务机器人", "减速器", "伺服",
             "丝杠", "电子皮肤", "遥操作", "VLA", "宇树", "优必选", "智元",
             "银河通用", "傅利叶", "众擎", "星动纪元", "逐际动力", "开普勒", "松延动力",
-            "乐聚", "擎朗", "云深处"]
+            "乐聚", "擎朗", "云深处", "无人机"]
 ROBOT_EN = ["robot", "robots", "robotic", "robotics", "humanoid", "humanoids", "embodied",
             "manipulation", "manipulator", "quadruped", "locomotion", "exoskeleton",
             "boston dynamics", "optimus", "figure ai", "unitree", "agility robotics",
-            "physical intelligence", "teleoperation", "actuator", "gripper"]
+            "physical intelligence", "teleoperation", "actuator", "gripper",
+            "drone", "drones", "uav"]
 
 # 强相关词（摘要级判定：摘要里出现这些词才算真在讲机器人，
 # 避免「某篇文章顺带提一句机器人」被算作机器人内容）
@@ -167,6 +168,11 @@ RELEVANCE_NEG_CHIP = [
     "内存", "cpu", "data center", "data centres", "semiconductor", "wafer",
     "server", "memory",
 ]
+# 与机器人无关的航天/航空主题（标题级），避免航展、商业航天混入
+RELEVANCE_NEG_OTHER = [
+    "商业航天", "航天", "火箭", "卫星", "航展", "commercial space", "rocket",
+    "satellite", "spacex", "nasa",
+]
 # 手机/消费电子硬性排除词（price/display/battery 等泛词不在此列，
 # 避免把“GPU 定价”“机器人电池”这类产业新闻一起挡掉）
 RELEVANCE_NEG_CONSUMER_HARD = [
@@ -201,6 +207,11 @@ RELEVANCE_DC_FIN = [
 RELEVANCE_DIGEST_RE = re.compile(
     r"(早报|晚报|午报|日报|周报|快讯|速览|一览|盘点|汇总|简报|roundup|digest|briefing|newsletter)",
     re.I)
+# 非新闻内容：招聘、账号迁移、奖项/福利/直播预告等，一进板块就是噪声
+RELEVANCE_NON_NEWS_RE = re.compile(
+    r"(迁移通知|新号见|账号迁移|停止更新|诚聘|招聘|虚位以待|加入我们|投递简历|"
+    r"喜提|荣誉刷屏|获奖名单|喜报|抽奖|福利|免费领|直播预告|预约直播|报名通道|"
+    r"活动报名|扫码进群|粉丝群)", re.I)
 RELEVANCE_DIGEST_SPLIT = re.compile(r"\s*[｜|/；;]\s*")
 
 # ---------------------------------------------------------------- 抓取源 ----
@@ -1404,6 +1415,13 @@ def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
                        "why": ["消费电子/手机主题：" + _rel_join(consumer_t)],
                        "flags": ["消费电子"], "segment": classify_news_segment(title, summary)}
 
+    # 航天/航空主题与机器人无关时挡掉（航展、商业航天、火箭、卫星等）
+    other_t = _rel_terms(title, RELEVANCE_NEG_OTHER)
+    if other_t and not robot_main:
+        return False, {"score": score,
+                       "why": ["非机器人主题（航天/航空）：" + _rel_join(other_t)],
+                       "flags": ["航天航空"], "segment": classify_news_segment(title, summary)}
+
     # 汽车：只有纯车型发布/降价/销量等消费者新闻排除；
     # 与机器人、自动驾驶、车载 AI、智能制造、供应链相关则保留
     if auto_t and not (robot_main or auto_ctx_t or summary_auto or summary_hits):
@@ -1424,12 +1442,13 @@ def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
                            "flags": ["无关 IDC"], "segment": classify_news_segment(title, summary)}
 
     # 汽车/数据中心产业条目：给出相关性得分，避免只靠泛科技弱词被分数阈值挡掉
+    # 注意：只有标题本身落在汽车/数据中心场景才加分，摘要顺带出现“芯片/推理”不算
     ctx_all = auto_ctx_t + dc_ctx_t
     ctx_sum = summary_auto + summary_dc
-    if ctx_all or ctx_sum:
+    if ctx_all or (ctx_sum and (auto_t or dc_t)):
         if score < 5:
             score += 3
-        why.append("产业相关：" + _rel_join(ctx_all + ctx_sum))
+        why.append("产业相关：" + _rel_join(ctx_all + (ctx_sum if (auto_t or dc_t) else [])))
         flags.append("汽车/数据中心")
 
     segment = classify_news_segment(title, summary)
@@ -2657,8 +2676,15 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
             status["status"] = "timeout"
             status["error"] = "本轮超过公众号抓取时间预算，未完成，下轮重试；未用其他来源顶替"
         else:
-            def _keep_wx_item(title, link, summary, ts):
+            def _keep_wx_item(title, link, summary, ts, strict_title=False):
                 if not title or not link or ts is None:
+                    return False
+                if RELEVANCE_NON_NEWS_RE.search(title):
+                    return False
+                if strict_title and not (is_robot_related(title, "zh")
+                                         or is_robot_strong(title, "zh")
+                                         or is_robot_related(title, "en")
+                                         or is_robot_strong(title, "en")):
                     return False
                 if ts.tzinfo is None:
                     ts = ts.replace(tzinfo=CST)
@@ -2809,6 +2835,14 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                         ts = None
                 if ts is None or ts < horizon or ts > now + timedelta(hours=6):
                     continue
+                pin_title = info["title"]
+                pin_summary = info.get("summary") or ""
+                if not (is_robot_related(pin_title, "zh") or is_robot_strong(pin_title, "zh")
+                        or is_robot_related(pin_title, "en") or is_robot_strong(pin_title, "en")):
+                    continue
+                pin_ok, pin_rel = relevance_assess(pin_title, pin_summary, sid, "domestic", "zh")
+                if not pin_ok:
+                    continue
                 url_key = re.sub(r"[#?].*$", "", link).rstrip("/")
                 tkey = norm_title(info["title"])[:28]
                 if url_key in seen_urls or (tkey and tkey in seen_titles):
@@ -2829,7 +2863,8 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                     "published": ts.isoformat(),
                     "lang": "zh",
                     "companies": [],
-                    "segment": classify_news_segment(info["title"], info.get("summary") or ""),
+                    "segment": pin_rel.get("segment") or classify_news_segment(info["title"], info.get("summary") or ""),
+                    "relevance": pin_rel,
                     "is_placeholder": False,
                 })
                 pinned += 1
