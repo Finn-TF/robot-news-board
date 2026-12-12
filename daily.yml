@@ -1,7 +1,8 @@
 name: 每日 9 点生成日报
 
 # 北京时间每天 09:00 = UTC 01:00（GitHub cron 只认 UTC）
-# 这里只负责“正式日报”：拉取最新候选池 → DeepSeek 排序/撰写 → 归档当日一期 → 发布
+# 这里只负责“正式日报”：拉取最新候选池 → DeepSeek 排序/撰写 → 归档当日一期
+# → 生成五页科技画报 → 发布；每半小时的常规抓取不重算画报。
 on:
   schedule:
     - cron: "0 1 * * *"
@@ -29,18 +30,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 安装海报依赖（Pillow + 中文字体）
+      - name: 安装画报依赖（Pillow + 中文字体）
         run: |
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk
-          python -m pip install --upgrade Pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python -m pip install --quiet Pillow
 
       - name: 生成当日日报（DeepSeek，失败自动降级规则式）
         env:
           # 在仓库 Settings → Secrets and variables → Actions 配置；
           # 未配置时脚本自动使用规则式日报并照常归档，不会让当天没有日报。
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          WEWE_RSS_BASE_URL: ${{ secrets.WEWE_RSS_BASE_URL }}
         # --daily 内部会重新执行一次完整抓取（网页/检索、公众号白名单、
         # 汽车琰究文章栏），因此即使 8:50 那轮延迟或未完成，也不会用旧数据。
         run: python fetch_news.py --daily --max 60 --per-source 16
@@ -59,12 +59,10 @@ jobs:
           assert age < 45, "日报数据不是本轮新抓的，停止发布"
           PY
 
-      - name: 生成每日 / 每周海报
-        # 每日版取 data.json 最新一期；每周版汇总 archive/ 中最近一个完整自然周。
-        # 海报只读仓库数据，不联网；失败会让本轮任务标红，便于及时发现。
-        run: python make_posters.py --all
+      - name: 生成五页科技画报（每日版）
+        run: python make_posters.py --daily
 
-      - name: 提交日报、归档与海报
+      - name: 提交日报、归档与画报
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -72,7 +70,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "日报无变化，跳过提交"
           else
-            git commit -m "chore: 机器人产业日报（$(date -u +'%Y-%m-%d') UTC）"
+            git commit -m "chore: 机器人产业日报 + 五页科技画报（$(date -u +'%Y-%m-%d') UTC）"
             git push
           fi
 
@@ -93,6 +91,8 @@ jobs:
           cp index.html posters.html data.json data.js _site/
           if [ -d archive ]; then cp -r archive _site/; fi
           if [ -d posters ]; then cp -r posters _site/; fi
+          # 周报主视觉素材（具身智能机器人图）
+          if [ -d assets ]; then cp -r assets _site/; fi
 
       - uses: actions/upload-pages-artifact@v3
         with:

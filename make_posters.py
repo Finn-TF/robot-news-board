@@ -1,25 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-海报画报生成器（每日 / 每周）
+科技画报生成器（每日 / 每周，五页一套）
 --------------------------------
 只读取仓库内的真实数据，不联网、不调用模型：
   - 每日版：data.json（最新一期日报 + 四个板块）
   - 每周版：archive/YYYY-MM-DD.json（最近一个完整自然周，周一至周日）
 
 输出：
-  posters/daily/YYYY-MM-DD/01-cover.png
-  posters/daily/YYYY-MM-DD/02-highlights.png
-  posters/daily/YYYY-MM-DD/03-market.png
-  posters/daily/YYYY-MM-DD/meta.json
-  posters/weekly/YYYY-Www/01-cover.png
-  posters/weekly/YYYY-Www/02-companies.png
-  posters/weekly/YYYY-Www/03-technology.png
-  posters/weekly/YYYY-Www/04-policy.png
-  posters/weekly/YYYY-Www/05-market.png
-  posters/weekly/YYYY-Www/meta.json
+  posters/daily/YYYY-MM-DD/01-cover.png … 05-market.png / meta.json
+  posters/weekly/YYYY-Www/01-cover.png … 05-market.png / meta.json
   posters/manifest.json / posters/manifest.js
 
+视觉：白底科技网格 + 品牌蓝/电光青/红色强调；封面使用 assets/robot_hero_light.png
+（宇树 H2-X 真实素材）。字体优先微软雅黑，缺失时降级 Noto Sans CJK。
 依赖：Pillow；中文字体（Ubuntu 安装 fonts-noto-cjk）。
     python make_posters.py --all
     python make_posters.py --daily
@@ -74,31 +68,39 @@ DIR_COLOR = {"利好": GREEN, "利空": RED, "中性": GRAY, "暂无": GRAY}
 # ---------------------------------------------------------------- 字体 ----
 FONT_CANDIDATES = {
     "serif_bold": [
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.otf",
-        "/System/Library/Fonts/Supplemental/Songti.ttc",
-        "C:/Windows/Fonts/simsun.ttc",
-        "assets/fonts/NotoSerifCJK-Bold.ttc",
-    ],
-    "serif": [
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
-        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.otf",
-        "/System/Library/Fonts/Supplemental/Songti.ttc",
-        "C:/Windows/Fonts/simsun.ttc",
-        "assets/fonts/NotoSerifCJK-Regular.ttc",
-    ],
-    "sans_bold": [
+        "C:/Windows/Fonts/msyhbd.ttc",
+        "C:/Windows/Fonts/msyhbd.ttf",
+        "/System/Library/Fonts/PingFang.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.otf",
+        "assets/fonts/msyhbd.ttc",
+        "assets/fonts/NotoSansCJK-Bold.ttc",
+    ],
+    "serif": [
+        "C:/Windows/Fonts/msyh.ttc",
+        "C:/Windows/Fonts/msyh.ttf",
         "/System/Library/Fonts/PingFang.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.otf",
+        "assets/fonts/msyh.ttc",
+        "assets/fonts/NotoSansCJK-Regular.ttc",
+    ],
+    "sans_bold": [
         "C:/Windows/Fonts/msyhbd.ttc",
+        "C:/Windows/Fonts/msyhbd.ttf",
+        "/System/Library/Fonts/PingFang.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.otf",
+        "assets/fonts/msyhbd.ttc",
         "assets/fonts/NotoSansCJK-Bold.ttc",
     ],
     "sans": [
+        "C:/Windows/Fonts/msyh.ttc",
+        "C:/Windows/Fonts/msyh.ttf",
+        "/System/Library/Fonts/PingFang.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.otf",
-        "/System/Library/Fonts/PingFang.ttc",
-        "C:/Windows/Fonts/msyh.ttc",
+        "assets/fonts/msyh.ttc",
         "assets/fonts/NotoSansCJK-Regular.ttc",
     ],
 }
@@ -484,52 +486,50 @@ class Canvas:
 # ========================================================= 研报风周报主题 ===
 # 版式参考：券商「物理AI周报」——浅色纸面 + 深海军蓝衬线标题 + 金色点缀 + 编号看点卡片。
 # 不展示任何“入库 X 条 / 通道 X/N”等计数：抓取覆盖有限，这类数字不可当作全网统计。
-PAPER_W = (252, 251, 248)
-PAPER_W2 = (238, 244, 251)
-NAVY_R = (14, 42, 84)
-NAVY_R2 = (26, 64, 116)
-GOLD_R = (183, 143, 72)
-GOLD_RL = (214, 180, 116)
-INK_R = (30, 42, 60)
-INK_R2 = (78, 92, 112)
-INK_R3 = (128, 140, 156)
-BLUE_R = (32, 86, 158)
-PALE_BLUE = (226, 237, 250)
-PALE_GOLD = (247, 238, 220)
-LINE_R = (214, 224, 238)
+PAPER_W = (255, 255, 255)
+PAPER_W2 = (245, 250, 255)
+NAVY_R = (9, 22, 40)
+NAVY_R2 = (17, 46, 82)
+GOLD_R = (0, 122, 204)
+GOLD_RL = (184, 216, 242)
+INK_R = (18, 28, 42)
+INK_R2 = (70, 86, 105)
+INK_R3 = (132, 146, 162)
+BLUE_R = (0, 158, 226)
+PALE_BLUE = (232, 244, 255)
+PALE_GOLD = (232, 244, 255)
+LINE_R = (219, 231, 244)
 WHITE_R = (255, 255, 255)
+ACCENT_R = (216, 58, 44)
 
 
 def make_bg_paper(w, h, seed):
-    """米白纸面 + 淡蓝/淡金柔光点 + 细弧线，券商研报风底图。"""
+    """白色科技底：极细蓝色网格 + 冷光晕 + 稀疏像素点，保持简洁留白。"""
     base = Image.new("RGBA", (w, h), PAPER_W + (255,))
     d = ImageDraw.Draw(base, "RGBA")
     for y in range(h):
         t = y / max(1, h - 1)
         c = tuple(int(PAPER_W[i] * (1 - t) + PAPER_W2[i] * t) for i in range(3)) + (255,)
         d.line((0, y, w, y), fill=c)
+    # 科技网格
+    step = 36
+    for x in range(0, w + step, step):
+        d.line((x, 0, x, h), fill=(231, 240, 250, 150), width=1)
+    for y in range(0, h + step, step):
+        d.line((0, y, w, y), fill=(231, 240, 250, 150), width=1)
     rnd = random.Random(seed)
     ov = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     od = ImageDraw.Draw(ov, "RGBA")
-    # 角落柔光
-    for cx, cy, col in [(int(w * 0.08), int(h * 0.12), GOLD_RL),
-                        (int(w * 0.92), int(h * 0.2), BLUE_R),
-                        (int(w * 0.15), int(h * 0.75), BLUE_R),
-                        (int(w * 0.88), int(h * 0.85), GOLD_RL)]:
-        for r in range(180, 20, -20):
+    for cx, cy, col in [(int(w * 0.86), int(h * 0.12), BLUE_R),
+                        (int(w * 0.08), int(h * 0.2), GOLD_R),
+                        (int(w * 0.9), int(h * 0.8), BLUE_R)]:
+        for r in range(220, 30, -24):
             od.ellipse((cx - r, cy - r, cx + r, cy + r), fill=col + (3,))
-    for _ in range(max(50, w * h // 24000)):
+    for _ in range(max(40, w * h // 32000)):
         x = rnd.randint(0, w); y = rnd.randint(0, h)
-        r = rnd.choice([1, 1, 2, 2, 3])
-        col = GOLD_R if rnd.random() < 0.55 else BLUE_R
-        od.ellipse((x - r, y - r, x + r, y + r), fill=col + (rnd.randint(14, 34),))
-    for i in range(4):
-        cx = rnd.choice([-80, w + 80])
-        cy = rnd.randint(0, h)
-        rad = rnd.randint(200, 480)
-        od.arc((cx - rad, cy - rad, cx + rad, cy + rad),
-               rnd.randint(190, 280), rnd.randint(300, 350),
-               fill=GOLD_R + (26,), width=1)
+        r = rnd.choice([1, 1, 2])
+        col = GOLD_R if rnd.random() < 0.6 else BLUE_R
+        od.ellipse((x - r, y - r, x + r, y + r), fill=col + (rnd.randint(10, 26),))
     return Image.alpha_composite(base, ov)
 
 
@@ -690,6 +690,58 @@ def collect_week(week_end):
         "events": events, "listed": list(listed.values()),
         "segments": seg.most_common(8), "counts": counts,
         "per_day": per_day, "mains": mains,
+        "signals": ((snaps[-1][1].get("report") or {}).get("signals") or []) if snaps else [],
+        "judgement": ((snaps[-1][1].get("report") or {}).get("judgement") or {}) if snaps else {},
+    }
+
+
+# ---------------------------------------------------------------- 每日版 ----
+def collect_day(payload):
+    """把最新一期日报整理成与周报同构的五页素材，供每日画报复用。"""
+    rep = payload.get("report") or {}
+    ds = rep.get("date") or (payload.get("generated_at") or "")[:10]
+    day = parse_date(ds)
+    events, listed, seg, counts = [], {}, Counter(), Counter()
+    for it in rep.get("top_news") or []:
+        events.append({
+            "date": (it.get("published") or ds)[:10],
+            "event": it.get("event") or "",
+            "impact": it.get("impact") or it.get("detail") or "",
+            "source": source_of(it), "level": it.get("level") or "",
+            "count": it.get("count") or 1,
+            "links": it.get("links") or [],
+        })
+    for it in rep.get("key_changes") or []:
+        events.append({
+            "date": it.get("date") or ds, "event": it.get("text") or "",
+            "impact": "", "source": source_of(it), "level": it.get("level") or "",
+            "count": it.get("count") or 1,
+            "links": it.get("links") or [],
+        })
+    for it in rep.get("listed_companies") or []:
+        code = it.get("code") or it.get("name") or ""
+        if code and code not in listed:
+            listed[code] = it
+    for k in BOARD_NAMES:
+        counts[k] = board_count(payload, k)
+    for it in all_board_items(payload):
+        name = it.get("segment") or "其他"
+        if name != "其他":
+            seg[name] += 1
+    events = dedupe_similar(dedupe_events(events))
+    # 中文标题优先，保证封面看点对机构客户可读；英文原文保留在技术/供应链页。
+    events.sort(key=lambda e: (any("\u4e00" <= ch <= "\u9fff" for ch in (e.get("event") or "")),
+                               e.get("date") or ""), reverse=True)
+    backfill_event_sources(events, [(day, payload)])
+    return {
+        "key": ds, "start": day, "end": day, "snaps": [(day, payload)],
+        "events": events, "listed": list(listed.values()),
+        "segments": seg.most_common(8), "counts": counts,
+        "per_day": [(ds, sum(counts.values()))],
+        "mains": [(day, rep.get("mainline") or "")],
+        "signals": rep.get("signals") or [],
+        "judgement": rep.get("judgement") or {},
+        "is_daily": True, "issue_no": rep.get("issue_no", ""),
     }
 
 
@@ -778,10 +830,12 @@ def collect_week_news(w):
             if not title:
                 continue
             pub = (it.get("published") or str(day))[:10]
-            if not (str(w["start"]) <= pub <= str(w["end"])):
+            if not w.get("is_daily") and not (str(w["start"]) <= pub <= str(w["end"])):
                 continue
-            # 画报以中文正文为主；海外源保留在日报页，周报优先选用已有中文报道。
-            if not any("\u4e00" <= ch <= "\u9fff" for ch in title):
+            # 周报以中文正文为主；每日版允许技术/供应链/政策资本页使用英文原文，
+            # 避免中文稿不足时整页空白，同时在卡片上标注「英文原文」。
+            is_zh = any("\u4e00" <= ch <= "\u9fff" for ch in title)
+            if not is_zh and not w.get("is_daily"):
                 continue
             key = norm_key(title)
             if not key or key in seen:
@@ -795,23 +849,27 @@ def collect_week_news(w):
                 "board": it.get("board") or "",
                 "verify": (it.get("verify") or {}).get("count") or 1,
                 "url": it.get("url") or "",
-                "lang": "zh",
+                "lang": "zh" if is_zh else "en",
             })
     # 合入日报提炼事件，防止原始列表里遗漏重点事件。
     for ev in w["events"]:
         title = (ev.get("event") or "").strip()
         key = norm_key(title)
         ev_date = (ev.get("date") or "")[:10]
-        if not title or not key or key in seen or not any("\u4e00" <= ch <= "\u9fff" for ch in title):
+        if not title or not key or key in seen:
             continue
-        if ev_date and not (str(w["start"]) <= ev_date <= str(w["end"])):
+        is_zh = any("\u4e00" <= ch <= "\u9fff" for ch in title)
+        if not is_zh and not w.get("is_daily"):
+            continue
+        if ev_date and not w.get("is_daily") and not (str(w["start"]) <= ev_date <= str(w["end"])):
             continue
         seen.add(key)
         raw.append({
             "title": title, "summary": (ev.get("impact") or "").strip(),
             "source": ev.get("source") or "", "date": ev.get("date") or str(w["end"]),
             "board": "domestic", "verify": ev.get("count") or 1,
-            "url": ((ev.get("links") or [{}])[0].get("url") or ""), "lang": "zh",
+            "url": ((ev.get("links") or [{}])[0].get("url") or ""),
+            "lang": "zh" if is_zh else "en",
         })
     # 先修复被截断的标题，再做相似度去重，避免断尾标题抢先占位。
     raw = _repair_truncated_titles(raw)
@@ -833,6 +891,8 @@ def collect_week_news(w):
     for key, limit in limits.items():
         picked, source_count = [], Counter()
         for it in grouped[key]:
+            if key in ("company", "application") and it.get("lang") != "zh":
+                continue
             src = it["source"] or "未知来源"
             if source_count[src] >= 2:
                 continue
@@ -849,21 +909,37 @@ def collect_week_news(w):
 
 
 def weekly_cover(w):
+    daily = bool(w.get("is_daily"))
     H = 2200
     c = PaperCanvas(H, seed=w["key"])
     d = c.draw
-    c.header("国联民生研究所 · 汽车组", "WEEKLY INSIGHT")
-    d.text((W / 2, 168), "机器人产业周报", font=font("serif_bold", 92), fill=NAVY_R, anchor="ma")
-    draw_spaced(d, (W / 2, 288), "EMBODIED AI WEEKLY", font("sans", 17), GOLD_R, 7, "ma")
-    rng = f"{w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%m.%d')}  ·  第 {int(w['key'][-2:])} 周"
+    c.header("国联民生证券研究所 · 汽车组", "ROBOTICS TECH BRIEF")
+    title = "机器人产业科技画报" if daily else "机器人产业周报"
+    d.text((W / 2, 168), title, font=font("serif_bold", 92), fill=NAVY_R, anchor="ma")
+    draw_spaced(d, (W / 2, 288), "ROBOTICS TECH BRIEF · " + ("DAILY" if daily else "WEEKLY"),
+                font("sans", 17), GOLD_R, 7, "ma")
+    if daily:
+        rng = f"{w['start'].strftime('%Y.%m.%d')}  ·  第 {w.get('issue_no', '')} 期"
+    else:
+        rng = f"{w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%m.%d')}  ·  第 {int(w['key'][-2:])} 周"
     f = font("serif_bold", 27)
     pw = text_w(d, rng, f) + 58
     rounded(d, (W / 2 - pw / 2, 328, W / 2 + pw / 2, 386), 29,
-            fill=PALE_GOLD, outline=GOLD_RL, width=2)
+            fill=PALE_BLUE, outline=GOLD_RL, width=2)
     d.text((W / 2, 357), rng, font=f, fill=NAVY_R2, anchor="mm")
-    # 主视觉：宇树 H2-X 人形机器人（浅色底适配版）
+    # 主视觉：仓库内宇树 H2-X 真实素材（浅色底适配版），不绘制虚构机器人。
     hero = os.path.join(BASE_DIR, "assets", "robot_hero_light.png")
     if os.path.exists(hero):
+        # 冷色科技光环
+        ring = Image.new("RGBA", c.img.size, (0, 0, 0, 0))
+        rd = ImageDraw.Draw(ring, "RGBA")
+        cy = 760
+        for r in range(430, 300, -18):
+            rd.ellipse((W / 2 - r, cy - r, W / 2 + r, cy + r),
+                       outline=BLUE_R + (8,), width=2)
+        c.img = Image.alpha_composite(c.img, ring)
+        c.draw = ImageDraw.Draw(c.img, "RGBA")
+        d = c.draw
         him = Image.open(hero).convert("RGBA")
         ih = 780
         iw = int(him.width * ih / him.height)
@@ -875,31 +951,35 @@ def weekly_cover(w):
         c.img = Image.alpha_composite(c.img, layer)
         c.draw = ImageDraw.Draw(c.img, "RGBA")
         d = c.draw
-    # 本周核心观点
+        d.text((W - M, hy + ih - 4), "主视觉：宇树 H2-X（仓库真实素材）",
+               font=font("sans", 13), fill=INK_R3, anchor="ra")
+    # 核心观点
     yd = 1210
     diamond(d, M + 7, yd + 13, 6, GOLD_R)
-    d.text((M + 24, yd), "本周核心观点", font=font("serif_bold", 30), fill=NAVY_R, anchor="la")
+    d.text((M + 24, yd), "今日核心观点" if daily else "本周核心观点",
+           font=font("serif_bold", 30), fill=NAVY_R, anchor="la")
     d.text((W - M, yd + 10), "CORE VIEW", font=font("sans", 13), fill=INK_R3, anchor="ra")
     gold_line(d, M, W - M, yd + 46, GOLD_RL, 2)
-    mainline = w["mains"][-1][1] if w["mains"] else "本周暂无核心观点"
+    mainline = w["mains"][-1][1] if w["mains"] else ("当日暂无核心观点" if daily else "本周暂无核心观点")
+    mainline = _clean_mainline(mainline)
     body = wrap(d, mainline, font("sans", 25), W - M * 2 - 40, max_lines=3)
     bh = 40 + len(body) * 40 + 16
     rounded(d, (M, yd + 62, W - M, yd + 62 + bh), 14, fill=WHITE_R, outline=LINE_R, width=2)
-    d.rectangle((M, yd + 76, M + 5, yd + 62 + bh - 14), fill=GOLD_R)
+    d.rectangle((M, yd + 76, M + 5, yd + 62 + bh - 14), fill=ACCENT_R)
     draw_lines(d, (M + 26, yd + 62 + 22), body, font("sans", 25), INK_R, 40)
     # 四大看点
     yk = yd + 62 + bh + 46
-    d.text((M + 24, yk), "本周四大看点", font=font("serif_bold", 28), fill=NAVY_R, anchor="la")
+    d.text((M + 24, yk), "今日四大看点" if daily else "本周四大看点",
+           font=font("serif_bold", 28), fill=NAVY_R, anchor="la")
     d.text((W - M, yk + 8), "TOP 4", font=font("sans", 13), fill=GOLD_R, anchor="ra")
     gold_line(d, M, W - M, yk + 44, GOLD_RL, 2)
     yy = yk + 60
     tf = font("sans_bold", 21)
     for i, it in enumerate(w["events"][:4]):
-        # 看点标题完整展示（最多两行），不再用省略号截断关键信息。
         tlines = wrap(d, it["event"], tf, W - M * 2 - 186, max_lines=2)
         ch = 14 + len(tlines) * 30 + 30
         rounded(d, (M, yy, W - M, yy + ch), 12,
-                fill=WHITE_R if i % 2 == 0 else (244, 247, 252), outline=LINE_R, width=1)
+                fill=WHITE_R if i % 2 == 0 else (246, 250, 255), outline=LINE_R, width=1)
         d.text((M + 18, yy + 8), f"{i + 1:02d}", font=font("serif_bold", 30), fill=GOLD_R, anchor="la")
         ly = yy + 12
         for line in tlines:
@@ -910,9 +990,10 @@ def weekly_cover(w):
             d.text((W - M - 16, yy + ch - 22), ellipsis(d, meta, font("sans", 14), 460),
                    font=font("sans", 14), fill=INK_R3, anchor="ra")
         yy += ch + 10
-    d.text((M, yy + 8), "资料来源：公开 RSS、官方博客与权威公众号；分类新闻见后续四页（公司 / 技术 / 政策资本 / 产业链）。",
+    d.text((M, yy + 8), "五页一套：封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射；来源随条标注，原文可在日报页回溯。",
            font=font("sans", 14), fill=INK_R3, anchor="la")
-    c.h = int(yy + 46)   # 按实际内容收边，避免底部留白
+    d.text((W - M, yy + 8), "05 PAGES", font=font("sans_bold", 13), fill=GOLD_R, anchor="ra")
+    c.h = int(yy + 46)
     return c.crop()
 
 
@@ -920,9 +1001,17 @@ NEWS_COLORS = {"company": GOLD_R, "application": GREEN, "tech": BLUE_R,
               "supply": GOLD_R, "policy": NAVY_R2, "capital": RED}
 
 
+def _clean_mainline(text):
+    """清掉抓取标题被截断后留下的英文残片，避免画报封面出现半句英文。"""
+    s = str(text or "")
+    s = re.sub(r"「[^」]{0,120}(?:…|\.\.\.)[^」]*」", "「人形机器人新品与量产进展」", s)
+    return s
+
+
 def _news_digest(text, limit=160):
     """按句末标点收尾，避免把一句话截在半截；确实需要裁剪时明确标「节选」。"""
     s = re.sub(r"\s+", " ", str(text or "")).strip()
+    s = re.sub(r"建议结合原文核对细节[。.]?", "", s)
     s = re.split(r"图片来源|本文来源|文章来源|原文链接|appeared first", s, flags=re.I)[0].strip()
     # 版权/转载声明与征订信息不是正文，切掉。
     s = re.split(r"未经.{0,20}授权|严禁转载|如需转载[^。！？]{0,30}|转载请联系|"
@@ -1086,6 +1175,8 @@ def _draw_news_card(c, y, it, idx, category):
             yy += 26
     src = (it.get("source") or "").strip()
     meta = " · ".join([x for x in [it.get("date", "")[5:], src or "待核来源"] if x])
+    if it.get("lang") == "en":
+        meta += " · 英文原文"
     if int(it.get("verify") or 1) > 1:
         meta += " · 多家印证"
     d.text((W - M - 16, y + ch - 24), ellipsis(d, meta, font("sans", 14), 560),
@@ -1096,19 +1187,21 @@ def _draw_news_card(c, y, it, idx, category):
 def _weekly_news_page(w, title, en, section_keys, seed, with_mainline=False):
     c = PaperCanvas(8000, seed=w["key"] + seed)
     d = c.draw
-    y = c.header("ROBOTICS WEEKLY · 分类新闻",
-                 f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}")
+    daily = bool(w.get("is_daily"))
+    right = w["start"].strftime('%m.%d') if daily else f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}"
+    y = c.header("ROBOTICS TECH BRIEF · 分类新闻", right)
     d.text((M, y + 8), title, font=font("serif_bold", 58), fill=NAVY_R, anchor="la")
     d.text((W - M, y + 36), en, font=font("sans", 15), fill=GOLD_R, anchor="ra")
     gold_line(d, M, W - M, y + 92, GOLD_RL, 2)
     y += 124
     if with_mainline:
-        mainline = w["mains"][-1][1] if w["mains"] else "本周主线仍在演化，建议结合后续分类新闻持续跟踪。"
+        mainline = w["mains"][-1][1] if w["mains"] else ("当日主线仍在演化，建议结合分类新闻持续跟踪。" if daily else "本周主线仍在演化，建议结合后续分类新闻持续跟踪。")
+        mainline = _clean_mainline(mainline)
         lines = wrap(d, _news_digest(mainline, 220), font("sans", 22), W - M * 2 - 56, max_lines=3)
         bh = 54 + len(lines) * 34 + 22
         rounded(d, (M, y, W - M, y + bh), 13, fill=WHITE_R, outline=GOLD_RL, width=2)
-        d.rectangle((M, y + 14, M + 5, y + bh - 14), fill=GOLD_R)
-        d.text((M + 26, y + 16), "本周主线", font=font("sans_bold", 18), fill=GOLD_R, anchor="la")
+        d.rectangle((M, y + 14, M + 5, y + bh - 14), fill=ACCENT_R)
+        d.text((M + 26, y + 16), "当日主线" if daily else "本周主线", font=font("sans_bold", 18), fill=GOLD_R, anchor="la")
         draw_lines(d, (M + 26, y + 52), lines, font("sans", 22), INK_R, 34)
         y += bh + 34
     news = collect_week_news(w)
@@ -1116,7 +1209,7 @@ def _weekly_news_page(w, title, en, section_keys, seed, with_mainline=False):
         y = c.section(y, NEWS_LABELS[key], key.upper(), num=f"{sec_i + 1:02d}")
         items = news.get(key) or []
         if not items:
-            d.text((M + 12, y + 6), "本周归档中暂无该类新闻，不作补写。",
+            d.text((M + 12, y + 6), "当日归档中暂无该类新闻，不作补写。" if daily else "本周归档中暂无该类新闻，不作补写。",
                    font=font("sans", 20), fill=INK_R3, anchor="la")
             y += 58
             continue
@@ -1124,7 +1217,7 @@ def _weekly_news_page(w, title, en, section_keys, seed, with_mainline=False):
             y = _draw_news_card(c, y, it, i, key)
         y += 18
     fe = c.footer(y + 12, [
-        f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}",
+        f"统计区间 {w['start'].strftime('%Y.%m.%d')}" if daily else f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}",
         "正文为归档新闻的凝练摘录；来源与日期随条标注，原文链接可在日报页回溯。",
         "抓取覆盖有限，本刊不对信息完整性作保证；不构成投资建议",
     ])
@@ -1142,16 +1235,90 @@ def weekly_technology(w):
                              ["tech", "supply"], "t")
 
 
+def _policy_signal_page(w):
+    daily = bool(w.get("is_daily"))
+    c = PaperCanvas(2600, seed=w["key"] + "p2")
+    d = c.draw
+    right = w["start"].strftime('%m.%d') if daily else f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}"
+    y = c.header("ROBOTICS TECH BRIEF · 政策与资本", right)
+    d.text((M, y + 8), "政策标准与资本市场", font=font("serif_bold", 58), fill=NAVY_R, anchor="la")
+    d.text((W - M, y + 36), "POLICY & CAPITAL", font=font("sans", 15), fill=GOLD_R, anchor="ra")
+    gold_line(d, M, W - M, y + 92, GOLD_RL, 2)
+    y += 124
+    note = ("本期归档暂无新增政策/资本新闻；以下为公开信息中的跟踪信号，未作补写。"
+            if daily else "本周归档暂无新增政策/资本新闻；以下为本期跟踪信号，未作补写。")
+    lines = wrap(d, note, font("sans", 21), W - M * 2 - 48, max_lines=2)
+    bh = 30 + len(lines) * 32
+    rounded(d, (M, y, W - M, y + bh), 12, fill=(246, 250, 255), outline=LINE_R, width=1)
+    d.rectangle((M, y + 12, M + 4, y + bh - 12), fill=ACCENT_R)
+    draw_lines(d, (M + 22, y + 16), lines, font("sans", 21), INK_R2, 32)
+    y += bh + 34
+    y = c.section(y, "政策与资本信号", "SIGNALS")
+    raw_signals = w.get("signals") or []
+    keywords = ["融资", "上市", "IPO", "并购", "收购", "投资", "基金", "订单", "中标",
+                "量产", "交付", "政策", "标准", "监管", "补贴", "估值", "营收", "财报",
+                "million", "funding", "raises", "acquires", "investment", "policy",
+                "order", "delivery", "ipo"]
+    signals = [s for s in raw_signals
+               if any(k.lower() in str(s.get("text") or "").lower()
+                      for k in keywords)][:6]
+    if not signals:
+        d.text((M + 12, y + 6), "本期暂无政策/资本信号。", font=font("sans", 20), fill=INK_R3, anchor="la")
+        y += 58
+    for i, s in enumerate(signals, 1):
+        tag = str(s.get("tag") or "信号")
+        text = str(s.get("text") or "")
+        tlines = wrap(d, text, font("sans_bold", 20), W - M * 2 - 190, max_lines=2)
+        ch = 18 + len(tlines) * 30 + 34
+        rounded(d, (M, y, W - M, y + ch), 11, fill=WHITE_R, outline=LINE_R, width=1)
+        rchip(d, M + 16, y + 14, tag, WHITE_R, PALE_BLUE, GOLD_RL, 14, 9, 24)
+        ly = y + 14
+        for ln in tlines:
+            d.text((M + 150, ly), ln, font=font("sans_bold", 20), fill=NAVY_R, anchor="la")
+            ly += 30
+        src = " · ".join([x for x in [str(s.get("published") or "")[5:10], str(s.get("source") or "")] if x])
+        if src:
+            d.text((W - M - 16, y + ch - 22), ellipsis(d, src, font("sans", 14), 520),
+                   font=font("sans", 14), fill=INK_R3, anchor="ra")
+        y += ch + 12
+    jitems = ((w.get("judgement") or {}).get("items") or [])[:3]
+    if jitems:
+        y = c.section(y + 4, "本期产业判断", "VIEW")
+        for j in jitems:
+            direction = str(j.get("direction") or "中性")
+            seg_name = str(j.get("segment") or "")
+            logic = str(j.get("logic") or "")
+            lines = wrap(d, logic, font("sans", 19), W - M * 2 - 48, max_lines=3)
+            ch = 56 + len(lines) * 30 + 20
+            rounded(d, (M, y, W - M, y + ch), 11, fill=(250, 253, 255), outline=LINE_R, width=1)
+            rchip(d, M + 16, y + 12, direction, WHITE_R, DIR_COLOR.get(direction, GRAY),
+                  DIR_COLOR.get(direction, GRAY), 14, 9, 24)
+            d.text((M + 100, y + 14), ellipsis(d, seg_name, font("sans_bold", 18), 260),
+                   font=font("sans_bold", 18), fill=NAVY_R, anchor="la")
+            draw_lines(d, (M + 24, y + 50), lines, font("sans", 19), INK_R2, 30)
+            y += ch + 10
+    fe = c.footer(y + 10, [
+        f"统计区间 {w['start'].strftime('%Y.%m.%d')}" if daily else f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}",
+        "信号来自公开报道与公告，未新增推断；不构成投资建议",
+    ])
+    c.h = fe + 6
+    return c.crop()
+
+
 def weekly_policy(w):
-    return _weekly_news_page(w, "政策标准与资本市场", "POLICY & CAPITAL",
-                             ["policy", "capital"], "p")
+    news = collect_week_news(w)
+    if news.get("policy") or news.get("capital"):
+        return _weekly_news_page(w, "政策标准与资本市场", "POLICY & CAPITAL",
+                                 ["policy", "capital"], "p")
+    return _policy_signal_page(w)
 
 
 def weekly_market(w):
     c = PaperCanvas(2500, seed=w["key"] + "m")
     d = c.draw
-    y = c.header("ROBOTICS WEEKLY · 技术与产业",
-                 f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}")
+    daily = bool(w.get("is_daily"))
+    right = w["start"].strftime('%m.%d') if daily else f"{w['start'].strftime('%m.%d')}—{w['end'].strftime('%m.%d')}"
+    y = c.header("ROBOTICS TECH BRIEF · 技术与产业", right)
     d.text((M, y + 8), "技术动态与产业链", font=font("serif_bold", 62), fill=NAVY_R, anchor="la")
     d.text((W - M, y + 38), "TECH & VALUE CHAIN", font=font("sans", 15), fill=GOLD_R, anchor="ra")
     gold_line(d, M, W - M, y + 96, GOLD_RL, 2)
@@ -1173,14 +1340,14 @@ def weekly_market(w):
                    font=font("sans_bold", 21), fill=NAVY_R, anchor="la")
         y += ((len(names) + 1) // 2) * 64 + 16
     else:
-        d.text((M, y + 8), "本周暂无环节标注。", font=font("sans", 20), fill=INK_R3, anchor="la")
+        d.text((M, y + 8), "当日暂无环节标注。" if daily else "本周暂无环节标注。", font=font("sans", 20), fill=INK_R3, anchor="la")
         y += 60
 
-    # 本周公司（定性映射，不标数量）
-    y = c.section(y, "本周公司映射", "COMPANIES")
+    # 公司映射（定性，不标数量）
+    y = c.section(y, "当日公司映射" if daily else "本周公司映射", "COMPANIES")
     comps = w["listed"][:10]
     if not comps:
-        d.text((M, y + 8), "本周暂无可核验的上市公司映射。", font=font("sans", 20), fill=INK_R3, anchor="la")
+        d.text((M, y + 8), "当日暂无可核验的上市公司映射。" if daily else "本周暂无可核验的上市公司映射。", font=font("sans", 20), fill=INK_R3, anchor="la")
         y += 60
     colw = (W - M * 2 - 16) // 2
     for i, co in enumerate(comps):
@@ -1213,11 +1380,47 @@ def weekly_market(w):
             y += 30
         y += 8
     fe = c.footer(y + 16, [
-        f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}",
+        f"统计区间 {w['start'].strftime('%Y.%m.%d')}" if daily else f"统计区间 {w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}",
         "自有整理与判断均为公开信息归纳，不构成投资建议",
     ])
     c.h = fe + 6
     return c.crop()
+
+
+def build_daily(payload, out_root):
+    w = collect_day(payload)
+    out_dir = os.path.join(out_root, "daily", w["key"])
+    if os.path.isdir(out_dir):
+        for f in os.listdir(out_dir):
+            fp = os.path.join(out_dir, f)
+            if os.path.isfile(fp):
+                os.remove(fp)
+    os.makedirs(out_dir, exist_ok=True)
+    imgs = [
+        ("01-cover.png", "封面 · 今日焦点与看点", weekly_cover(w)),
+        ("02-companies.png", "公司动态 · 整机商业化与场景落地", weekly_companies(w)),
+        ("03-technology.png", "技术进展 · 具身模型与供应链", weekly_technology(w)),
+        ("04-policy.png", "政策资本 · 标准规范与投融资", weekly_policy(w)),
+        ("05-market.png", "产业映射 · 产业链与公司", weekly_market(w)),
+    ]
+    files = []
+    for name, title, im in imgs:
+        save_png(im, os.path.join(out_dir, name), quantize=False)
+        files.append({"file": f"daily/{w['key']}/{name}", "title": title, "kind": "daily"})
+    focus = w["events"][0]["event"] if w["events"] else "当日暂无重点事件"
+    label = w["start"].strftime("%Y年%m月%d日")
+    if w.get("issue_no"):
+        label += f" · 第 {w['issue_no']} 期"
+    meta = {
+        "kind": "daily", "date": w["key"], "key": w["key"],
+        "label": label, "range": w["start"].strftime("%Y.%m.%d"), "summary": focus,
+        "generated_at": datetime.now(CST).isoformat(timespec="seconds"),
+        "images": files,
+    }
+    with open(os.path.join(out_dir, "meta.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+    print(f"      每日海报：{out_dir}（{len(imgs)} 张）")
+    return meta
 
 
 def build_weekly(week_end, out_root):
@@ -1226,6 +1429,11 @@ def build_weekly(week_end, out_root):
         print(f"      每周海报：{w['start']} — {w['end']} 无归档数据，跳过")
         return None
     out_dir = os.path.join(out_root, "weekly", w["key"])
+    if os.path.isdir(out_dir):
+        for f in os.listdir(out_dir):
+            fp = os.path.join(out_dir, f)
+            if os.path.isfile(fp):
+                os.remove(fp)
     os.makedirs(out_dir, exist_ok=True)
     imgs = [
         ("01-cover.png", "封面 · 本周焦点与看点", weekly_cover(w)),
@@ -1296,6 +1504,11 @@ def main():
         args.all = True
 
     payload = load_json(DATA_JSON)
+    if args.date and (args.all or args.daily):
+        archived = load_archive(args.date)
+        if not archived:
+            raise SystemExit(f"archive/{args.date}.json 不存在，无法生成该日海报")
+        payload = archived
     rep_date = args.date or (payload.get("report") or {}).get("date") \
         or (payload.get("generated_at") or "")[:10]
     if not rep_date:

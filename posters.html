@@ -2,232 +2,143 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050c1c">
-<title>每周画报 · 机器人产业周报</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科技画报 · 机器人产业研究 · 国联民生证券研究所 · 汽车组</title>
 <style>
-:root{
-  --bg:#050c1c;--bg2:#0a1a33;--panel:#0c1e3a;--panel2:#102744;
-  --ink:#eaf6ff;--ink2:#9fb8d0;--ink3:#6c88a6;
-  --line:#1b3a5c;--line2:#15304d;
-  --cyan:#22e0ff;--cyan-soft:rgba(34,224,255,.10);--blue:#347cff;
-  --gold:#ffc45c;
-}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:radial-gradient(1200px 600px at 50% -10%,#0e2b4d 0%,var(--bg) 55%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.62;-webkit-font-smoothing:antialiased;min-height:100vh}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:26px 22px 64px}
-.head{padding-bottom:18px;border-bottom:1px solid var(--line);position:relative}
-.head:after{content:"";position:absolute;left:0;bottom:-1px;width:120px;height:2px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-.kicker{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:700;text-transform:uppercase}
-.head h1{margin:9px 0 0;font-size:32px;line-height:1.12;letter-spacing:-1px;font-weight:800;text-shadow:0 0 22px rgba(34,224,255,.28)}
-.head h1 span{font-size:12px;font-weight:700;color:var(--cyan);letter-spacing:2px;vertical-align:middle}
-.head-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--ink2)}
-.head-row .dot{width:3px;height:3px;border-radius:50%;background:var(--line)}
-.head-row .spacer{margin-left:auto}
-.back{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:650;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--panel)}
-.back:hover{border-color:var(--cyan);color:var(--cyan)}
-.note{margin:18px 0 4px;padding:12px 15px;border:1px solid var(--line);border-left:3px solid var(--cyan);background:var(--panel);border-radius:9px;font-size:12px;color:var(--ink2);line-height:1.7}
-.note b{color:var(--cyan)}
-.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:20px 0 10px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tab{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--ink2);font:inherit;font-size:12.5px;font-weight:600;padding:7px 16px;border-radius:999px;cursor:pointer}
-.tab[aria-selected="true"]{background:var(--cyan);border-color:var(--cyan);color:#04121f;box-shadow:0 0 16px rgba(34,224,255,.45)}
-.sel{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--ink3)}
-.sel select{font:inherit;font-size:11.5px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 9px;max-width:260px}
-.hero{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:stretch;border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(180deg,var(--panel),var(--bg2))}
-.cover{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#050c1c;box-shadow:0 6px 30px rgba(0,180,255,.14)}
-.cover img{display:block;width:100%;height:auto}
-.hero-main{display:flex;flex-direction:column;min-width:0}
-.kind{font-size:10.5px;font-weight:800;letter-spacing:1.6px;color:var(--cyan);text-transform:uppercase}
-.hero h2{margin:7px 0 0;font-size:23px;line-height:1.35;letter-spacing:-.4px;font-weight:800}
-.hero .range{font-size:12px;color:var(--ink3);margin-top:6px}
-.hero p.sum{margin:12px 0 0;font-size:13.5px;line-height:1.75;color:var(--ink2);max-width:640px}
-.stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:11.5px;color:var(--ink3)}
-.stats b{font-family:"SFMono-Regular",Consolas,Menlo,monospace;color:var(--cyan);font-size:14px;margin-right:3px}
-.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:18px}
-.btn{appearance:none;display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:12.5px;font-weight:650;border-radius:9px;padding:9px 15px;border:1px solid var(--line);background:var(--panel);color:var(--ink2);cursor:pointer}
-.btn:hover{border-color:var(--cyan);color:var(--cyan)}
-.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#04121f;box-shadow:0 0 18px rgba(34,224,255,.35)}
-.btn.primary:hover{background:#67ecff}
-.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.thumb{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
-.thumb .im{display:block;background:#050c1c;position:relative;overflow:hidden}
-.thumb .im img{display:block;width:100%;height:230px;object-fit:cover;object-position:top center}
-.thumb .im:hover img{opacity:.9}
-.thumb .cap{padding:10px 12px;font-size:12px;font-weight:650;color:var(--ink);border-top:1px solid var(--line2)}
-.thumb .cap span{display:block;font-weight:400;font-size:11px;color:var(--ink3);margin-top:2px}
-.history{margin-top:26px}
-.history h3{margin:0 0 10px;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--cyan)}
-.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.hcard{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);transition:.15s}
-.hcard:hover{border-color:var(--cyan);box-shadow:0 4px 18px rgba(0,180,255,.14)}
-.hcard img{display:block;width:100%;height:210px;object-fit:cover;object-position:top}
-.hcard .t{padding:8px 10px;font-size:11.5px;font-weight:650;color:var(--ink)}
-.hcard .d{padding:0 10px 9px;font-size:10.5px;color:var(--ink3)}
-.empty{padding:50px 20px;text-align:center;color:var(--ink3);border:1px dashed var(--line);border-radius:14px;margin-top:16px}
-.empty b{display:block;color:var(--ink2);font-size:15px;margin-bottom:6px}
-footer{margin-top:38px;border-top:1px solid var(--line);padding-top:15px;color:var(--ink3);font-size:11.5px;line-height:1.75}
-@media (max-width:760px){
-  .wrap{padding:16px 15px 52px}
-  .head h1{font-size:24px}
-  .hero{grid-template-columns:1fr;padding:14px}
-  .cover{max-width:320px}
-  .thumbs{grid-template-columns:1fr}
-  .thumb .im img{height:auto}
-  .sel{margin-left:0;width:100%}
-  .sel select{max-width:none;flex:1}
-}
+:root{--ink:#0d1b2a;--navy:#123a63;--blue:#0a66c2;--cyan:#00a3c4;--red:#d93a2b;--bg:#f4f8fc;--line:#dfe9f4;--ink2:#53657a;--ink3:#8796a8;--font:"Microsoft YaHei","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;font-family:var(--font)!important}
+body{margin:0;background:var(--bg);color:var(--ink)}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.top{background:linear-gradient(135deg,#081728,#0f2f52 62%,#123a63);color:#fff;position:relative;overflow:hidden}
+.top:after{content:"";position:absolute;right:-140px;top:-180px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(0,163,196,.3),transparent 65%)}
+.top .wrap{position:relative;z-index:1;padding:24px 24px 26px}
+.brand{font-size:12px;letter-spacing:.1em;color:#b9d3ec}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:12px}
+h1{margin:0;font-size:30px;letter-spacing:.03em}
+.sub{margin-top:7px;font-size:13px;color:#c7dcf0}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:8px;padding:8px 12px;font-size:12.5px;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn.solid{background:#fff;color:#123a63;border-color:#fff;font-weight:600}
+main{padding:24px 0 38px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.tabs{display:flex;gap:6px}
+.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
+.tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+select{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--ink)}
+.layout{display:grid;grid-template-columns:1.5fr .8fr;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(18,58,99,.06)}
+.cover{padding:14px}
+.cover img{width:100%;display:block;border-radius:8px;background:#f7fbff}
+.caption{padding:10px 4px 2px;font-size:12px;color:var(--ink3);display:flex;justify-content:space-between;gap:8px}
+.side{padding:16px}
+.side h3{margin:0 0 4px;font-size:14px}
+.side p{margin:0 0 12px;font-size:12px;line-height:1.7;color:var(--ink2)}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.thumb{cursor:pointer;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fbfdff;transition:border-color .15s,transform .15s}
+.thumb:hover{border-color:var(--blue);transform:translateY(-1px)}
+.thumb img{width:100%;display:block}
+.thumb span{display:block;padding:7px 8px;font-size:11px;color:var(--ink2);line-height:1.4}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.chip{background:#eef4fb;color:var(--navy);border-radius:999px;padding:5px 10px;font-size:11.5px}
+.pager{display:flex;gap:8px;margin-top:14px}
+.pager button{flex:1;border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px;font-size:12.5px;cursor:pointer;color:var(--navy)}
+.pager button:disabled{opacity:.4;cursor:not-allowed}
+.note{margin-top:14px;font-size:11.5px;color:var(--ink3);line-height:1.8}
+.light{position:fixed;inset:0;background:rgba(5,14,26,.9);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.light.on{display:flex}
+.light img{max-width:94vw;max-height:88vh;border-radius:6px}
+.light .x{position:fixed;right:22px;top:16px;color:#fff;font-size:34px;cursor:pointer;line-height:1}
+.light .dl{position:fixed;right:22px;bottom:20px;color:#fff;border:1px solid rgba(255,255,255,.4);padding:8px 12px;border-radius:6px;font-size:12px}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);font-size:11.5px;line-height:1.8}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.thumbs{grid-template-columns:1fr 1fr}h1{font-size:25px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="head">
-    <div class="kicker">国联民生研究所 · 汽车组 · 机器人产业研究</div>
-    <h1>每周画报 <span>WEEKLY INSIGHT</span></h1>
-    <div class="head-row">
-      <span>机器人产业周报</span><span class="dot"></span>
-      <span id="latestText">加载中…</span>
-      <span class="spacer"></span>
-      <a class="back" href="index.html">← 返回日报</a>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">国联民生证券研究所 · 汽车组 · 机器人产业研究</div>
+    <div class="head">
+      <div><h1>科技画报</h1><div class="sub">五页一套 · 封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射</div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="index.html">← 返回周报</a>
+        <button class="btn solid" id="btnSave" type="button">保存当前封面</button>
+      </div>
     </div>
-  </header>
+  </div>
+</header>
 
-  <div class="note">
-    每周日自动汇总 archive/ 中最近一个完整自然周（周一至周日）的真实数据，生成五张一套的研报风周报：<b>封面 → 公司动态与场景 → 技术与供应链 → 政策与资本 → 产业链映射</b>。
-    主视觉为具身智能人形机器人。图片可点开看大图、右键或长按保存。
+<main class="wrap">
+  <div class="bar">
+    <div class="tabs">
+      <button class="tab on" data-kind="daily" type="button">每日科技画报</button>
+      <button class="tab" data-kind="weekly" type="button">每周科技画报</button>
+    </div>
+    <select id="sel" aria-label="选择期数"></select>
   </div>
 
-  <div class="toolbar">
-    <div class="tabs" role="tablist" aria-label="海报类型">
-      <button class="tab" role="tab" data-kind="weekly" aria-selected="true">每周画报</button>
+  <div class="layout">
+    <div class="card cover">
+      <img id="mainImg" alt="科技画报封面">
+      <div class="caption"><span id="capLeft">—</span><span id="capRight">—</span></div>
     </div>
-    <label class="sel">往期
-      <select id="histSelect" aria-label="选择往期海报"></select>
-    </label>
+    <aside class="card side">
+      <h3 id="sideTitle">本期看点</h3>
+      <p id="sideSummary">—</p>
+      <div class="thumbs" id="thumbs"></div>
+      <div class="meta" id="meta"></div>
+      <div class="pager"><button id="prev" type="button">← 上一期</button><button id="next" type="button">下一期 →</button></div>
+      <div class="note">共五页：封面、公司动态与场景、技术进展与供应链、政策标准与资本市场、产业映射与公司。点击任意图片查看大图，右键或长按可保存。<br>画报使用当日/当周真实归档数据生成；来源与日期随页标注。</div>
+    </aside>
   </div>
+</main>
 
-  <div id="content"></div>
+<footer><div class="wrap">数据来自公开新闻、公司/机构官网与公众号白名单；抓取覆盖有限，不保证信息完整。内容仅供研究参考，不构成投资建议。</div></footer>
 
-  <footer>
-    <div>每周画报版式：封面 → 公司动态与场景落地 → 技术进展与供应链 → 政策标准与资本市场 → 产业链与公司映射；浅色研报风，新闻按主题归类并保留来源、日期。</div>
-    <div>数据口径：公开 RSS、定向检索、大厂官方博客与已认证公众号白名单；海报中的重点、公司与信号均来自对应日期的 <b>data.json</b> / <b>archive</b>，不额外编造。</div>
-    <div style="margin-top:6px">本资料仅供交流参考，不构成投资建议。</div>
-  </footer>
-</div>
-
+<div class="light" id="light"><span class="x" id="lightX">×</span><img id="lightImg" alt="大图"><a class="dl" id="lightDl" download>下载原图</a></div>
 <script src="posters/manifest.js"></script>
 <script>
 (function(){
-  "use strict";
-  var MANIFEST = window.ROBOT_POSTERS || {daily:[],weekly:[],latest_daily:"",latest_weekly:""};
-  var state = {kind:"weekly", key:""};
-  var $ = function(id){ return document.getElementById(id); };
-  var esc = function(s){
-    return String(s==null?"":s).replace(/[&<>"']/g, function(c){
-      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
-    });
-  };
-  function list(kind){ return (MANIFEST[kind]||[]).slice(); }
-  function find(kind,key){
-    var arr=list(kind);
-    for(var i=0;i<arr.length;i++){ if(arr[i].key===key) return arr[i]; }
-    return arr[0]||null;
-  }
-  function imgUrl(it){ return "posters/" + it.file; }
-
-  function renderTabs(){
-    var tabs=document.querySelectorAll(".tab");
-    for(var i=0;i<tabs.length;i++){
-      tabs[i].setAttribute("aria-selected", tabs[i].getAttribute("data-kind")===state.kind ? "true":"false");
-    }
-  }
-  function renderSelect(){
-    var arr=list(state.kind), sel=$("histSelect");
-    sel.innerHTML="";
-    if(!arr.length){ sel.innerHTML='<option>暂无</option>'; return; }
-    arr.forEach(function(it){
-      var o=document.createElement("option");
-      o.value=it.key;
-      o.textContent=it.label||it.key;
-      sel.appendChild(o);
-    });
-    if(!state.key) state.key=arr[0].key;
-    sel.value=state.key;
-  }
-  function statsHtml(it){
-    // 不展示“入库 X 条”等计数：抓取覆盖有限，这类数字不可当作全网统计。
-    var parts=[];
-    if(it.range) parts.push("<span>覆盖 <b>"+esc(it.range)+"</b></span>");
-    if(it.date) parts.push("<span>发布 <b>"+esc(String(it.date).slice(0,10))+"</b></span>");
-    return parts.join("");
-  }
-  function render(){
-    renderTabs(); renderSelect();
-    var it=find(state.kind,state.key);
-    var root=$("content");
-    if(!it){
-      root.innerHTML='<div class="empty"><b>还没有生成周报</b>运行 <code>python make_posters.py --weekly</code>，或等本周日定时任务完成后刷新本页。</div>';
-      $("latestText").textContent="暂无海报";
-      return;
-    }
-    var images=it.images||[];
-    var cover=images[0]?imgUrl(images[0]):"";
-    var kindName=state.kind==="daily"?"每日画报":"每周画报";
-    var h='<section class="hero">';
-    h+='<a class="cover" href="'+esc(cover)+'" target="_blank" rel="noopener"><img src="'+esc(cover)+'" alt="'+esc(it.label||"")+'"></a>';
-    h+='<div class="hero-main">';
-    h+='<div class="kind">'+kindName+' · POSTER SET</div>';
-    h+='<h2>'+esc(it.label||it.key)+'</h2>';
-    h+='<div class="range">'+esc(it.range||"")+'</div>';
-    h+='<p class="sum">'+esc(it.summary||"")+'</p>';
-    h+='<div class="stats">'+statsHtml(it)+'</div>';
-    h+='<div class="actions">';
-    h+='<a class="btn primary" href="'+esc(cover)+'" target="_blank" rel="noopener">查看大图</a>';
-    h+='<a class="btn" href="'+esc(cover)+'" download>保存封面</a>';
-    h+='</div></div></section>';
-    h+='<div class="thumbs">';
-    images.forEach(function(im,i){
-      h+='<a class="thumb" href="'+esc(imgUrl(im))+'" target="_blank" rel="noopener">';
-      h+='<span class="im"><img src="'+esc(imgUrl(im))+'" alt="'+esc(im.title||"")+'" loading="lazy"></span>';
-      h+='<span class="cap">'+esc(im.title||("第 "+(i+1)+" 张"))+'<span>点击查看 · 右键或长按保存</span></span></a>';
-    });
-    h+='</div>';
-    root.innerHTML=h;
-
-    var arr=list(state.kind), others=arr.filter(function(x){ return x.key!==it.key; });
-    var hist=document.querySelector(".history");
-    if(hist) hist.remove();
-    if(others.length){
-      var hh='<section class="history"><h3>往期海报</h3><div class="hgrid">';
-      others.forEach(function(o){
-        var c=(o.images||[])[0];
-        hh+='<a class="hcard" href="#" data-key="'+esc(o.key)+'">';
-        if(c) hh+='<img src="'+esc(imgUrl(c))+'" alt="" loading="lazy">';
-        hh+='<div class="t">'+esc(o.label||o.key)+'</div><div class="d">'+esc(o.range||"")+'</div></a>';
-      });
-      hh+='</div></section>';
-      root.insertAdjacentHTML("afterend",hh);
-      var cards=document.querySelectorAll(".hcard");
-      for(var i=0;i<cards.length;i++){
-        cards[i].addEventListener("click",function(e){
-          e.preventDefault(); state.key=this.getAttribute("data-key"); render();
-          window.scrollTo({top:0,behavior:"smooth"});
-        });
-      }
-    }
-    $("latestText").textContent=(state.kind==="daily"?"当前每日版 ":"当前每周版 ")+(it.label||it.key);
-  }
-
-  var tabs=document.querySelectorAll(".tab");
-  for(var i=0;i<tabs.length;i++){
-    tabs[i].addEventListener("click",function(){
-      state.kind=this.getAttribute("data-kind"); state.key=""; render();
-    });
-  }
-  $("histSelect").addEventListener("change",function(){ state.key=this.value; render(); });
-  render();
+"use strict";
+var M=window.ROBOT_POSTERS||{daily:[],weekly:[]};
+var $=function(id){return document.getElementById(id);};
+var state={kind:"daily",idx:0};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
+function list(){return (M[state.kind]||[]).slice();}
+function current(){var a=list();return a[state.idx]||null;}
+function url(f){return "posters/"+f;}
+function render(){
+  var a=list(), it=current();
+  document.querySelectorAll(".tab").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-kind")===state.kind);});
+  $("sel").innerHTML=a.map(function(x,i){return '<option value="'+i+'" '+(i===state.idx?"selected":"")+'>'+esc(x.label||x.key)+'</option>';}).join("")||'<option>暂无</option>';
+  if(!it){ $("mainImg").removeAttribute("src"); $("capLeft").textContent="暂无画报"; $("capRight").textContent=""; $("thumbs").innerHTML=""; return; }
+  var imgs=it.images||[];
+  $("mainImg").src=url((imgs[0]||{}).file||"");
+  $("mainImg").dataset.file=(imgs[0]||{}).file||"";
+  $("capLeft").textContent=it.label||it.key||"";
+  $("capRight").textContent=(state.kind==="daily"?"每日版":"每周版")+" · 五页一套";
+  $("sideTitle").textContent=state.kind==="daily"?"当日看点":"本周看点";
+  $("sideSummary").textContent=it.summary||"—";
+  $("thumbs").innerHTML=imgs.map(function(x,i){
+    return '<div class="thumb" data-i="'+i+'"><img loading="lazy" src="'+esc(url(x.file))+'" alt="'+esc(x.title||"")+'"><span>'+esc(x.title||"")+'</span></div>';
+  }).join("");
+  $("thumbs").querySelectorAll("[data-i]").forEach(function(el){el.onclick=function(){openLight(imgs[Number(el.getAttribute("data-i"))].file);};});
+  $("meta").innerHTML='<span class="chip">'+esc(it.range||it.date||"")+'</span><span class="chip">'+(imgs.length)+' 页</span><span class="chip">真实归档</span>';
+  $("prev").disabled=state.idx>=a.length-1;
+  $("next").disabled=state.idx<=0;
+}
+function openLight(f){ if(!f)return; $("lightImg").src=url(f); $("lightDl").href=url(f); $("lightDl").download=f.split("/").pop(); $("light").classList.add("on"); }
+function closeLight(){ $("light").classList.remove("on"); }
+document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){var k=b.getAttribute("data-kind");if(k===state.kind)return;state.kind=k;state.idx=0;render();};});
+$("sel").onchange=function(){state.idx=Number(this.value)||0;render();};
+$("prev").onclick=function(){if(state.idx<list().length-1){state.idx++;render();}};
+$("next").onclick=function(){if(state.idx>0){state.idx--;render();}};
+$("mainImg").onclick=function(){openLight(this.dataset.file);};
+$("btnSave").onclick=function(){openLight($("mainImg").dataset.file);};
+$("lightX").onclick=closeLight;
+$("light").onclick=function(e){if(e.target===$("light"))closeLight();};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLight();});
+render();
 })();
 </script>
 </body>
