@@ -144,7 +144,7 @@ function render(){
   $("reader").innerHTML=imgs.map(function(x,i){
     return '<figure class="page" id="page-'+i+'" data-i="'+i+'">'
       +'<div class="page-img" data-file="'+esc(x.file||"")+'" role="button" tabindex="0" aria-label="查看第 '+(i+1)+' 页大图">'
-      +'<img '+(i===0?'':'loading="lazy"')+' decoding="async" src="'+esc(url(x.file))+'" alt="'+esc(pageLabel(x,i))+'">'
+      +'<img '+(x.w&&x.h?'width="'+x.w+'" height="'+x.h+'" ':'')+'decoding="async" src="'+esc(url(x.file))+'" alt="'+esc(pageLabel(x,i))+'">'
       +'</div>'
       +'<figcaption class="page-cap"><span class="pn">'+String(i+1).padStart(2,"0")+' / '+String(imgs.length).padStart(2,"0")+'</span>'
       +'<span class="pt">'+esc(pageLabel(x,i))+'</span>'

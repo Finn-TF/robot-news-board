@@ -1406,7 +1406,8 @@ def build_daily(payload, out_root):
     files = []
     for name, title, im in imgs:
         save_png(im, os.path.join(out_dir, name), quantize=False)
-        files.append({"file": f"daily/{w['key']}/{name}", "title": title, "kind": "daily"})
+        files.append({"file": f"daily/{w['key']}/{name}", "title": title, "kind": "daily",
+                      "w": im.width, "h": im.height})
     focus = w["events"][0]["event"] if w["events"] else "当日暂无重点事件"
     label = w["start"].strftime("%Y年%m月%d日")
     if w.get("issue_no"):
@@ -1445,7 +1446,8 @@ def build_weekly(week_end, out_root):
     files = []
     for name, title, im in imgs:
         save_png(im, os.path.join(out_dir, name), quantize=False)
-        files.append({"file": f"weekly/{w['key']}/{name}", "title": title, "kind": "weekly"})
+        files.append({"file": f"weekly/{w['key']}/{name}", "title": title, "kind": "weekly",
+                      "w": im.width, "h": im.height})
     rng = f"{w['start'].strftime('%Y.%m.%d')} — {w['end'].strftime('%Y.%m.%d')}"
     focus = w["events"][0]["event"] if w["events"] else "本周暂无重点事件"
     meta = {
