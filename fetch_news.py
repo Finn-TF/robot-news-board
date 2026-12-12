@@ -383,14 +383,33 @@ SOURCES = [
     {"id": "techorange", "name": "科技橘报", "board": "domestic", "lang": "zh",
      "url": "https://buzzorange.com/techorange/feed/", "filter": "zh_title"},
 
-    # ---- 具身智能一手信源补充（2026-12-11） ----
-    # 仅保留实测可解析的公开订阅源；与公众号白名单互补，不冒充公众号直连，
-    # 也不承诺覆盖全网。官网若无 RSS，不添加会静默失败的伪通道。
-    {"id": "sanctuary-ai", "name": "Sanctuary AI", "board": "bigtech", "lang": "en",
-     "url": "https://sanctuary.ai/feed", "filter": "robot_only"},
-    {"id": "arxiv-embodied", "name": "arXiv 具身智能论文", "board": "overseas", "lang": "en",
-     "url": "https://export.arxiv.org/api/query?search_query=%28all%3Ahumanoid+OR+all%3A%22embodied+AI%22+OR+all%3A%22vision-language-action%22%29+AND+all%3Arobot&sortBy=submittedDate&sortOrder=descending&max_results=40",
-     "filter": "robot_only"},
+    # ---- 高可用极速扩充通道（Google News RSS 实时矩阵 + 学术/垂直直连，兜底 Bing 失效） ----
+    {"id": "gnews-cn-1", "name": "Google News · 人形机器人", "board": "domestic", "lang": "zh",
+     "url": gnews("人形机器人 when:3d"), "filter": "zh"},
+    {"id": "gnews-cn-2", "name": "Google News · 具身智能", "board": "domestic", "lang": "zh",
+     "url": gnews("具身智能 when:3d"), "filter": "zh"},
+    {"id": "gnews-cn-3", "name": "Google News · 头部整机厂", "board": "domestic", "lang": "zh",
+     "url": gnews("(宇树 OR 智元 OR 银河通用 OR 优必选 OR 傅利叶) 机器人 when:3d"), "filter": "zh"},
+    {"id": "gnews-cn-4", "name": "Google News · 供应链与部件", "board": "domestic", "lang": "zh",
+     "url": gnews("(灵巧手 OR 谐波减速器 OR 丝杠 OR 执行器) 机器人 when:3d"), "filter": "zh"},
+    {"id": "gnews-cn-5", "name": "Google News · 量产融资订单", "board": "domestic", "lang": "zh",
+     "url": gnews("机器人 (量产 OR 融资 OR 订单 OR 交付 OR 上市) when:3d"), "filter": "zh"},
+    {"id": "gnews-cn-cls", "name": "Google News · 财联社定向", "board": "domestic", "lang": "zh",
+     "url": gnews("site:cls.cn (机器人 OR 具身智能) when:3d"), "filter": "zh"},
+    {"id": "gnews-cn-wx", "name": "Google News · 微信文章补位", "board": "domestic", "lang": "zh",
+     "url": gnews("site:mp.weixin.qq.com (人形机器人 OR 具身智能) when:7d"), "filter": "zh"},
+    {"id": "gnews-en-1", "name": "Google News · Humanoid Robot", "board": "overseas", "lang": "en",
+     "url": gnews('"humanoid robot" when:3d', hl="en-US", gl="US", ceid="US:en"), "filter": "en"},
+    {"id": "gnews-en-2", "name": "Google News · Embodied AI", "board": "overseas", "lang": "en",
+     "url": gnews('"embodied AI" OR "dexterous hand" robot when:3d', hl="en-US", gl="US", ceid="US:en"), "filter": "en"},
+    {"id": "gnews-bt-1", "name": "Google News · Tesla/Figure", "board": "bigtech", "lang": "en",
+     "url": gnews('("Tesla Optimus" OR "Figure AI" OR "1X NEO") robot when:3d', hl="en-US", gl="US", ceid="US:en"), "filter": "robot_only"},
+    {"id": "gnews-bt-2", "name": "Google News · BD/NVIDIA/DeepMind", "board": "bigtech", "lang": "en",
+     "url": gnews('("Boston Dynamics" OR "NVIDIA Isaac" OR "GR00T" OR "DeepMind") robot when:3d', hl="en-US", gl="US", ceid="US:en"), "filter": "robot_only"},
+    {"id": "robotics-automation-news", "name": "Robotics & Automation News", "board": "overseas", "lang": "en",
+     "url": "https://roboticsandautomationnews.com/feed/", "filter": None},
+    {"id": "arxiv-cs-ro", "name": "arXiv cs.RO 机器人论文", "board": "overseas", "lang": "en",
+     "url": "https://rss.arxiv.org/rss/cs.RO", "filter": "en_title"},
 ]
 
 # ---------------------------------------------------------------- 工具 ----
@@ -2088,49 +2107,111 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
             status["status"] = "timeout"
             status["error"] = "本轮超过公众号抓取时间预算，未完成，下轮重试；未用其他来源顶替"
         else:
-            try:
-                page = fetch(status["url"], timeout=15, retries=0)
-                arts = parse_sogou_articles(page)
-                status["raw"] = len(arts)
-                for title, url, summary, ts in arts:
-                    if ts is None or ts < horizon or ts > now + timedelta(hours=6):
-                        continue
-                    if not (is_robot_related(title, "zh")
-                            or is_robot_related(summary, "zh")
-                            or is_robot_strong(title, "zh")
-                            or is_robot_strong(summary, "zh")):
-                        continue
-                    url_key = re.sub(r"[#?].*$", "", url).rstrip("/")
-                    tkey = norm_title(title)[:28]
-                    if url_key in seen_urls or (tkey and tkey in seen_titles):
-                        continue
-                    seen_urls.add(url_key)
-                    if tkey:
-                        seen_titles.add(tkey)
-                    records.append({
-                        "board": "domestic",
-                        "title": title,
-                        "title_original": "",
-                        "summary": shorten(summary, 240),
-                        "summary_original": "",
-                        "source": "公众号·" + name,
-                        "source_id": sid,
-                        "via": name,
-                        "url": url,
-                        "published": ts.isoformat(),
-                        "lang": "zh",
-                        "companies": [],
-                        "segment": classify_news_segment(title, summary),
-                        "is_placeholder": False,
-                    })
-                    status["count"] += 1
-                if status["count"] == 0:
-                    status["status"] = "empty"
-                    status["error"] = ("搜狗微信未返回该号近 30 天的可解析文章"
-                                       "（可能无更新或触发反爬），未使用其他来源顶替")
-            except Exception as e:  # noqa: BLE001
-                status["status"] = "fail"
-                status["error"] = f"{type(e).__name__}: {str(e)[:160]}"
+            # 优先走 WeWe-RSS / RSSHub 订阅源（免搜狗反爬验证码，稳定秒级更新）
+            rss_url = (acc.get("rss_url") or "").strip()
+            wewe_base = (os.environ.get("WEWE_RSS_BASE_URL") or "").strip().rstrip("/")
+            feed_id = (acc.get("feed_id") or "").strip()
+            if not rss_url and wewe_base and feed_id:
+                rss_url = f"{wewe_base}/feeds/{feed_id}.atom"
+            rss_ok = False
+            if rss_url and rss_url.startswith("http"):
+                try:
+                    rss_xml = fetch(rss_url, timeout=15, retries=0)
+                    rss_entries = parse_feed(rss_xml)
+                    status["raw"] += len(rss_entries)
+                    status["url"] = rss_url
+                    for ent in rss_entries:
+                        title = ent.get("title") or ""
+                        link = ent.get("link") or ""
+                        summary = ent.get("summary_raw") or ""
+                        if not title or not link:
+                            continue
+                        ts = parse_date(ent.get("published_raw") or "")
+                        if ts is None:
+                            continue
+                        ts = ts.astimezone(CST)
+                        if ts < horizon or ts > now + timedelta(hours=6):
+                            continue
+                        if not (is_robot_related(title, "zh")
+                                or is_robot_related(summary, "zh")
+                                or is_robot_strong(title, "zh")
+                                or is_robot_strong(summary, "zh")):
+                            continue
+                        url_key = re.sub(r"[#?].*$", "", link).rstrip("/")
+                        tkey = norm_title(title)[:28]
+                        if url_key in seen_urls or (tkey and tkey in seen_titles):
+                            continue
+                        seen_urls.add(url_key)
+                        if tkey:
+                            seen_titles.add(tkey)
+                        records.append({
+                            "board": "domestic",
+                            "title": title,
+                            "title_original": "",
+                            "summary": shorten(summary, 240),
+                            "summary_original": "",
+                            "source": "公众号·" + name,
+                            "source_id": sid,
+                            "via": name,
+                            "url": link,
+                            "published": ts.isoformat(),
+                            "lang": "zh",
+                            "companies": [],
+                            "segment": classify_news_segment(title, summary),
+                            "is_placeholder": False,
+                        })
+                        status["count"] += 1
+                    rss_ok = True
+                    if status["count"] == 0:
+                        status["status"] = "empty"
+                        status["error"] = "RSS 中转源近 30 天无机器人相关文章"
+                except Exception as e:  # noqa: BLE001
+                    status["error"] = f"RSS 中转失败({type(e).__name__})，回退搜狗检索"
+
+            if not rss_ok:
+                try:
+                    page = fetch(status["url"], timeout=15, retries=0)
+                    arts = parse_sogou_articles(page)
+                    status["raw"] = len(arts)
+                    for title, url, summary, ts in arts:
+                        if ts is None or ts < horizon or ts > now + timedelta(hours=6):
+                            continue
+                        if not (is_robot_related(title, "zh")
+                                or is_robot_related(summary, "zh")
+                                or is_robot_strong(title, "zh")
+                                or is_robot_strong(summary, "zh")):
+                            continue
+                        url_key = re.sub(r"[#?].*$", "", url).rstrip("/")
+                        tkey = norm_title(title)[:28]
+                        if url_key in seen_urls or (tkey and tkey in seen_titles):
+                            continue
+                        seen_urls.add(url_key)
+                        if tkey:
+                            seen_titles.add(tkey)
+                        records.append({
+                            "board": "domestic",
+                            "title": title,
+                            "title_original": "",
+                            "summary": shorten(summary, 240),
+                            "summary_original": "",
+                            "source": "公众号·" + name,
+                            "source_id": sid,
+                            "via": name,
+                            "url": url,
+                            "published": ts.isoformat(),
+                            "lang": "zh",
+                            "companies": [],
+                            "segment": classify_news_segment(title, summary),
+                            "is_placeholder": False,
+                        })
+                        status["count"] += 1
+                    if status["count"] == 0:
+                        status["status"] = "empty"
+                        status["error"] = ("搜狗微信未返回该号近 30 天的可解析文章"
+                                           "（可能无更新或触发反爬），未使用其他来源顶替")
+                except Exception as e:  # noqa: BLE001
+                    status["status"] = "fail"
+                    status["error"] = f"{type(e).__name__}: {str(e)[:160]}"
             # 固定链接兜底：搜狗只能按关键词返回前 10 条，常常拿不到该号最新文章；
             # 白名单里配置的 links 逐条直连文章页，人工选定后每轮都会检查是否在窗口内。
             links = [u for u in (acc.get("links") or [])

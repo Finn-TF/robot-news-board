@@ -278,6 +278,15 @@ details[open] summary:before{content:"−"}
   details summary{font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.quick-btn{appearance:none;display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:11.5px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;white-space:nowrap}
+.quick-btn:hover{border-color:#c4c9d0;background:var(--bg2)}
+.quick-btn.active{color:#fff;background:var(--ink);border-color:var(--ink)}
+.quick-btn.primary{color:#fff;background:var(--accent);border-color:var(--accent)}
+.quick-btn.primary:hover{opacity:.92}
+body.quick-mode .judgement,body.quick-mode .listed,body.quick-mode .signals{display:none!important}
+.gl-toast{position:fixed;right:20px;bottom:20px;z-index:999;background:#0c0e11;color:#fff;padding:9px 15px;border-radius:10px;font-size:12.5px;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .2s}
+.gl-toast.on{opacity:1}
 </style>
 </head>
 <body>
@@ -293,7 +302,9 @@ details[open] summary:before{content:"−"}
       <span class="dot"></span>
       <span id="updateLabel">数据更新 —</span>
       <div class="head-tools">
-        <a class="poster-entry" href="posters.html">每周画报</a>
+        <button type="button" class="quick-btn" id="btnQuickMode" title="隐藏中段长研报，直览主线与最新新闻">极简速览</button>
+        <button type="button" class="quick-btn primary" id="btnCopyClientBrief" title="复制适合微信群发送的早报摘要">复制客户简报</button>
+        <a class="poster-entry" href="posters.html">海报画报</a>
         <label class="arch">往期
           <select id="archSelect" aria-label="选择往期日报"></select>
         </label>
@@ -607,11 +618,19 @@ details[open] summary:before{content:"−"}
     }
     $("modeLabel").textContent = mode;
 
-    // 不展示“入库 X 条 / X 通道成功”等计数：抓取覆盖有限，
-    // 这类数字会被误读为全网完整统计，故只保留可核验的区间与口径信息。
+    var st = (rep && rep.stats) || {};
+    var srcN = (DATA.source_report||[]).length;
+    var okN = (DATA.source_report||[]).filter(function(s){ return s.status === "ok"; }).length;
+    var media = {};
+    ["domestic","overseas","bigtech"].forEach(function(k){
+      ((DATA.boards[k]||{}).items||[]).forEach(function(it){ media[it.source]=1; });
+    });
     $("facts").innerHTML =
-      '<span>覆盖区间 <b>'+((rep && rep.window && rep.window.from || "").slice(5) || "—")+'</b> 至 <b>'+((rep && rep.window && rep.window.to || "").slice(5) || "—")+'</b></span>'+
-      '<span>口径：公开 RSS · 官方博客 · 权威公众号白名单</span>';
+      '<span>近 '+((rep && rep.stats && rep.stats.window_days) || 3)+' 天 <b>'+((rep && rep.stats && rep.stats.items) || 0)+'</b>条</span>'+
+      '<span><b>'+((rep && rep.stats && rep.stats.today) || 0)+'</b>条当日</span>'+
+      '<span><b>'+(st.cross||0)+'</b>条多家印证</span>'+
+      '<span><b>'+Object.keys(media).length+'</b>家媒体</span>'+
+      '<span><b>'+okN+'/'+srcN+'</b>通道成功</span>';
     if(rep && rep.window){
       $("windowLabel").textContent = "近 " + (rep.window.days||3) + " 天 · " + (rep.window.from||"").slice(5,10)
         + " 至 " + (rep.window.to||"").slice(5,10) + " · 当日置顶";
@@ -661,9 +680,9 @@ details[open] summary:before{content:"−"}
   function renderTabs(){
     var host = $("tabs");
     host.innerHTML = TABS.map(function(t){
-      // 不显示各板块入库条数：抓取覆盖有限，计数不能代表全网规模。
+      var n = (DATA.boards[t.key] && DATA.boards[t.key].items) ? DATA.boards[t.key].items.length : 0;
       return '<button class="tab" role="tab" data-key="'+t.key+'" aria-selected="'+(state.tab===t.key)+'">'
-        + '<span>'+t.name+'</span></button>';
+        + '<span>'+t.name+'</span><b>'+(n||"–")+'</b></button>';
     }).join("");
     Array.prototype.forEach.call(host.querySelectorAll(".tab"), function(btn){
       btn.addEventListener("click", function(){
@@ -712,10 +731,11 @@ details[open] summary:before{content:"−"}
     var keys = SEGMENTS.filter(function(s){ return sc[s]; });
     Object.keys(sc).forEach(function(s){ if(SEGMENTS.indexOf(s) < 0) keys.push(s); });
     sbox.hidden = false;
-    var shtml = '<button class="chip" data-seg="" aria-pressed="'+(state.segment===null)+'">全部环节</button>';
+    var shtml = '<button class="chip" data-seg="" aria-pressed="'+(state.segment===null)+'">全部环节'
+      + ' <span class="mono" style="opacity:.55">'+base.length+'</span></button>';
     shtml += keys.map(function(s){
       return '<button class="chip" data-seg="'+esc(s)+'" aria-pressed="'+(state.segment===s)+'">'
-        + esc(s)+'</button>';
+        + esc(s)+' <span class="mono" style="opacity:.55">'+sc[s]+'</span></button>';
     }).join("");
     sbox.innerHTML = shtml;
     Array.prototype.forEach.call(sbox.querySelectorAll(".chip"), function(c){
@@ -801,9 +821,11 @@ details[open] summary:before{content:"−"}
       ? "最近成功抓取 " + String(wa.last_success).slice(0,16).replace("T"," ")
       : "尚未成功抓取";
     var autoTxt = auto.status === "ok"
-      ? "合集自动发现：已启用"
+      ? "合集自动发现 " + (auto.count||0) + " 篇"
+        + (auto.albums ? " · " + auto.albums.length + " 个合集" : "")
       : (auto.status === "fail" ? "合集自动发现失败" : "合集自动发现未启用");
-    var winTxt = "固定信源 · 最新文章列表";
+    var winTxt = "最新 " + (wa.max_items || 7) + " 篇 · 共发现 "
+      + (wa.total_found || items.length) + " 篇";
     var dates = items.map(function(a){ return (a.published||"").slice(0,10); })
       .filter(Boolean).sort();
     var spanTxt = dates.length > 1
@@ -860,7 +882,7 @@ details[open] summary:before{content:"−"}
       return ia - ib;
     });
     return '<div class="list">' + groups.map(function(g){
-      return '<div class="seg-h"><i></i><b>'+esc(g.seg)+'</b></div>'
+      return '<div class="seg-h"><i></i><b>'+esc(g.seg)+'</b><span>'+g.items.length+' 条</span></div>'
         + g.items.map(renderItem).join("");
     }).join("") + '</div>';
   }
@@ -868,8 +890,9 @@ details[open] summary:before{content:"−"}
   function renderList(){
     var list = filterItems(), b = board();
     var flat = !!(state.segment || state.tab === "jokes");
-    var live = (state.q||state.segment) ? "筛选结果 · 按发布时间倒序"
-      : (flat ? "按发布时间倒序" : "按环节分组，组内按发布时间倒序");
+    var total = (b.items||[]).length;
+    var live = (state.q||state.segment) ? list.length+" / "+total+" 条"
+      : (flat ? total+" 条 · 按发布时间倒序" : total+" 条 · 按环节分组，组内按发布时间倒序");
     var head = '<div class="board-head"><h2>'+esc(b.name)+'</h2><span class="d">'+esc(b.desc||"")+'</span>'
       + '<span class="live">'+live+'</span></div>';
     var body = list.length
@@ -893,8 +916,8 @@ details[open] summary:before{content:"−"}
       var mark = s.status==="ok" ? '<span class="ok">OK</span>'
         : (s.status==="fail" ? '<span class="bad">FAIL</span>'
         : '<span style="color:#a86400">'+esc(s.status==="empty"?"无更新":"未启用")+'</span>');
-      var note = s.status==="ok" ? "已收录" : esc(s.error||"抓取失败");
-      return '<tr><td>'+mark+'</td><td>'+esc(s.name)+'</td><td>'+note+'</td></tr>';
+      var note = s.status==="ok" ? ("保留 "+s.count+" 条") : esc(s.error||"抓取失败");
+      return '<tr><td>'+mark+'</td><td>'+esc(s.name)+'</td><td class="n">'+(s.raw||0)+'</td><td>'+note+'</td></tr>';
     }).join("");
 
     var wx = DATA.wechat;
@@ -908,7 +931,7 @@ details[open] summary:before{content:"−"}
             : (a.status==="fail" ? '<span class="bad">FAIL</span>'
             : esc(a.status==="empty"?"无更新":(a.status==="timeout"?"超时":"未启用")));
           return '<tr><td>'+sm+'</td><td>'+esc(a.name)+'</td><td>'+esc(a.type||"")+'</td><td>'
-            + esc(a.certified||"")+'</td><td>'
+            + esc(a.certified||"")+'</td><td class="n">'+(a.count||0)+'</td><td>'
             + esc(a.error||a.reason||"")+'</td></tr>';
         }).join("");
         wxHtml = '<div style="margin-top:14px;font-size:11.5px;color:#464c55"><b>公众号白名单</b>'
@@ -918,7 +941,8 @@ details[open] summary:before{content:"−"}
     }
 
     $("srcbody").innerHTML =
-      '<div style="margin-top:8px;font-size:11.5px;color:#464c55">抓取状态：下表仅标注各通道本次是否成功、失败原因；受网络与反爬影响，覆盖有限，不代表信息完整。</div>'
+      '<div style="margin-top:8px;font-size:11.5px;color:#464c55">本次运行：'+ok.length+' 个通道成功，'+bad.length+' 个失败'
+      + (other.length ? '，'+other.length+' 个无更新/未启用' : '')+ '。表内 <span class="mono">原始</span> 为源条目数，最后一列为入库条数或原因。</div>'
       + '<table class="srctable"><tbody>'+rows+'</tbody></table>'
       + wxHtml
       + '<div style="margin-top:8px;font-size:11px;color:#8c929a">数据文件：data.json（最新一期）· archive/&lt;日期&gt;.json（往期快照）· data.js（本地双击时的内嵌副本）</div>';
@@ -1024,6 +1048,47 @@ details[open] summary:before{content:"−"}
       if(e.key === "/" && document.activeElement !== $("q")){ e.preventDefault(); $("q").focus(); }
       if(e.key === "Escape" && document.activeElement === $("q")){ $("q").value=""; state.q=""; renderList(); }
     });
+
+    var toastEl = document.createElement("div");
+    toastEl.className = "gl-toast";
+    document.body.appendChild(toastEl);
+    function showToast(msg){
+      toastEl.textContent = msg;
+      toastEl.classList.add("on");
+      clearTimeout(window._glToastTimer);
+      window._glToastTimer = setTimeout(function(){ toastEl.classList.remove("on"); }, 2400);
+    }
+    var btnQM = $("btnQuickMode");
+    if(btnQM){
+      btnQM.addEventListener("click", function(){
+        var on = document.body.classList.toggle("quick-mode");
+        btnQM.classList.toggle("active", on);
+        btnQM.textContent = on ? "切回完整研报" : "极简速览";
+        showToast(on ? "已切换至极简速览（直看主线与最新新闻）" : "已恢复完整研报视图");
+      });
+    }
+    var btnCB = $("btnCopyClientBrief");
+    if(btnCB){
+      btnCB.addEventListener("click", function(){
+        var r = (DATA && DATA.report) || {};
+        var lines = ["【国联民生汽车组 · 机器人产业极速简报】" + (r.date || "")];
+        if(r.mainline) lines.push("今日主线：" + r.mainline);
+        lines.push("━━━━━━━━━━━━");
+        (r.top_news || []).slice(0, 5).forEach(function(it, i){
+          lines.push((i+1) + ". " + (it.event || it.title || "") + (it.impact ? "\n   ▶ " + it.impact : ""));
+        });
+        var cos = (r.listed_companies || []).map(function(c){ return c.name + "(" + c.code + ")"; });
+        if(cos.length) lines.push("━━━━━━━━━━━━\n相关标的：" + cos.join(" / "));
+        var txt = lines.join("\n");
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(txt).then(function(){ showToast("客户群简报已复制，可直接粘贴发送"); });
+        } else {
+          var ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select();
+          try{ document.execCommand("copy"); showToast("客户群简报已复制"); }catch(e){}
+          document.body.removeChild(ta);
+        }
+      });
+    }
     boot();
   });
 })();
