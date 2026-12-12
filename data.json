@@ -1401,6 +1401,53 @@
     },
     {
      "board": "overseas",
+     "title": "How Toyota is betting on a future beyond cars",
+     "title_original": "",
+     "summary": "Toyota is looking beyond the automotive industry as it places bigger bets on robotics, physical AI, energy, aerospace, and other emerging technologies. Through its venture arm, Woven Capital, the automaker is investing in startups that could help shape what the company looks like decades from now. But as startup valuations climb and competition for promising […]",
+     "summary_original": "",
+     "source": "TechCrunch Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
+     "published": "2026-11-19T05:36:40+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "融资与政策",
+     "is_placeholder": false,
+     "id": "23de88695046",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechCrunch Robotics",
+        "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
+        "published": "2026-11-19T05:36:40+08:00",
+        "host": "techcrunch.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "摘要命中：robotics、physical ai",
+       "产业相关：automotive",
+       "环节：融资与政策"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "融资与政策"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "overseas",
      "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
      "title_original": "",
      "summary": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.",
@@ -1817,6 +1864,52 @@
       ],
       "flags": [],
       "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+     "title_original": "",
+     "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
+     "summary_original": "",
+     "source": "ScienceDaily Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+     "published": "2026-12-06T06:38:35+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "其他",
+     "is_placeholder": false,
+     "id": "bf06c4a0111e",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "ScienceDaily Robotics",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+        "published": "2026-12-06T06:38:35+08:00",
+        "host": "sciencedaily.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 3,
+      "why": [
+       "产业相关：electricity",
+       "环节：其他"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "其他"
      },
      "priority": {
       "rank": 4,
@@ -2320,6 +2413,57 @@
    "items": [
     {
      "board": "bigtech",
+     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+     "title_original": "",
+     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+     "summary_original": "",
+     "source": "NVIDIA Blog",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+     "published": "2026-12-02T09:19:00+08:00",
+     "lang": "en",
+     "companies": [
+      "英伟达"
+     ],
+     "segment": "本体与整机",
+     "is_placeholder": false,
+     "id": "d4fe47d9055f",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "published": "2026-12-02T09:19:00+08:00",
+        "host": "blogs.nvidia.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "大厂 + 汽车/数据中心产业场景：factory",
+       "摘要命中：humanoid、robot、robots、physical ai",
+       "产业相关：factory",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "大厂背景",
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 0
+     }
+    },
+    {
+     "board": "bigtech",
      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
      "title_original": "",
      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
@@ -2641,6 +2785,107 @@
       "label": "机器人本体",
       "short": "本体",
       "tier": 1
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+     "title_original": "",
+     "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+     "summary_original": "",
+     "source": "NVIDIA Blog",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+     "published": "2026-12-08T07:05:46+08:00",
+     "lang": "en",
+     "companies": [
+      "英伟达"
+     ],
+     "segment": "感知与传感器",
+     "is_placeholder": false,
+     "id": "2c71cf7febac",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+        "published": "2026-12-08T07:05:46+08:00",
+        "host": "blogs.nvidia.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "大厂 + 汽车/数据中心产业场景：manufacturing、factory",
+       "摘要命中：robotics",
+       "产业相关：manufacturing、factory",
+       "环节：感知与传感器"
+      ],
+      "flags": [
+       "大厂背景",
+       "汽车/数据中心"
+      ],
+      "segment": "感知与传感器"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 0
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+     "title_original": "",
+     "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+     "summary_original": "",
+     "source": "NVIDIA Blog",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+     "published": "2026-12-04T07:41:53+08:00",
+     "lang": "en",
+     "companies": [
+      "英伟达"
+     ],
+     "segment": "大模型与算法",
+     "is_placeholder": false,
+     "id": "d9f25532ee93",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "published": "2026-12-04T07:41:53+08:00",
+        "host": "blogs.nvidia.com"
+       }
+      ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "大厂 + 汽车/数据中心产业场景：grid、factories、power",
+       "产业相关：grid、factories、power",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "大厂背景",
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 0
      }
     },
     {
@@ -4806,7 +5051,7 @@
    "days": 3,
    "from": "2026-12-07 23:37",
    "to": "2026-12-10 23:37",
-   "count": 21,
+   "count": 22,
    "today": 11
   },
   "mainline": "近三日机器人板块主线在「苹果的「台灯」机器人明年想进你家」，整体偏利好，软件/具身智能、减速器环节进展较集中，后续看量产与订单兑现。",
@@ -4907,24 +5152,26 @@
     ]
    },
    {
-    "date": "2026-12-10",
-    "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "date": "2026-12-08",
+    "text": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
     "level": "single",
     "count": 1,
-    "companies": [],
+    "companies": [
+     "英伟达"
+    ],
     "priority": {
      "rank": 4,
      "label": "产业链/其他",
      "short": "产业链",
-     "tier": 1
+     "tier": 0
     },
     "links": [
      {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch Robotics",
-      "published": "2026-12-10T05:17:22+08:00",
-      "host": "techcrunch.com"
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA Blog",
+      "published": "2026-12-08T07:05:46+08:00",
+      "host": "blogs.nvidia.com"
      }
     ]
    }
@@ -5115,33 +5362,44 @@
     ]
    },
    {
-    "event": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "impact": "新品或新模型发布带来产品力对比窗口，关注性能参数与商业化落地进度。",
+    "event": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "impact": "产业动态更新，暂未形成明确业绩或订单信号。",
     "impact_mode": "rule",
     "level": "single",
     "count": 1,
-    "companies": [],
+    "companies": [
+     "英伟达"
+    ],
     "priority": {
      "rank": 4,
      "label": "产业链/其他",
      "short": "产业链",
-     "tier": 1
+     "tier": 0
     },
-    "board": "overseas",
-    "published": "2026-12-10T05:17:22+08:00",
+    "board": "bigtech",
+    "published": "2026-12-08T07:05:46+08:00",
     "detail": "",
     "links": [
      {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch Robotics",
-      "published": "2026-12-10T05:17:22+08:00",
-      "host": "techcrunch.com"
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA Blog",
+      "published": "2026-12-08T07:05:46+08:00",
+      "host": "blogs.nvidia.com"
      }
     ]
    }
   ],
   "signals": [
+   {
+    "tag": "新品",
+    "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "level": "single",
+    "count": 1,
+    "published": "2026-12-10T05:17:22+08:00",
+    "source": "TechCrunch Robotics",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+   },
    {
     "tag": "上市/资本化",
     "text": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -5171,10 +5429,10 @@
    }
   ],
   "stats": {
-   "items": 21,
+   "items": 22,
    "cross": 1,
-   "single": 20,
-   "clusters": 21,
+   "single": 21,
+   "clusters": 22,
    "candidates": 16,
    "today": 11,
    "window_days": 3
@@ -5188,7 +5446,7 @@
   }
  },
  "meta": {
-  "total_items": 61,
+  "total_items": 66,
   "translated": 0,
   "bigtech_filter": {
    "bt_raw": 288,
@@ -5197,7 +5455,7 @@
   },
   "verify": {
    "cross": 1,
-   "single": 60
+   "single": 65
   },
   "note": "数据来自公开 RSS、按站点限定的定向检索与公众号白名单；每条含来源与原文链接。日报统计窗口为近 3 天，当日条目置顶。抓取失败的源见 source_report。"
  }

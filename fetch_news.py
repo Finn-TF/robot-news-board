@@ -158,14 +158,6 @@ RELEVANCE_POLICY = [
     "policy", "standard", "funding", "raises", "acquisition", "merger", "valuation",
     "order", "mass production", "supply chain",
 ]
-RELEVANCE_NEG_CONSUMER = [
-    "手机", "智能手机", "iphone", "小米18", "红米", "荣耀", "oppo", "vivo", "一加",
-    "真我", "华为mate", "mate系列", "定价", "起售价", "售价", "发布会", "评测",
-    "开箱", "上手", "图赏", "影像", "屏幕", "电池", "充电", "耳机", "手表", "平板",
-    "笔记本", "电视", "空调", "冰箱", "数码", "smartphone", "phone", "pixel",
-    "galaxy", "pricing", "price", "review", "unboxing", "display", "battery",
-    "earbuds", "smartwatch", "tablet", "laptop", "tv",
-]
 RELEVANCE_NEG_AUTO = [
     "车型", "suv", "轿车", "新车", "降价", "销量", "车主", "试驾", "续航", "充电桩",
     "汽车", "car", "cars", "sedan", "vehicle", "vehicles", "auto sales", "test drive",
@@ -174,6 +166,37 @@ RELEVANCE_NEG_CHIP = [
     "数据中心", "显卡", "gpu", "算力", "服务器", "光刻", "晶圆", "存储芯片",
     "内存", "cpu", "data center", "data centres", "semiconductor", "wafer",
     "server", "memory",
+]
+# 手机/消费电子硬性排除词（price/display/battery 等泛词不在此列，
+# 避免把“GPU 定价”“机器人电池”这类产业新闻一起挡掉）
+RELEVANCE_NEG_CONSUMER_HARD = [
+    "手机", "智能手机", "iphone", "小米18", "红米", "荣耀", "oppo", "vivo", "一加",
+    "真我", "华为mate", "mate系列", "定价", "起售价", "售价", "发布会", "评测",
+    "开箱", "图赏", "耳机", "手表", "平板", "笔记本", "电视", "空调", "冰箱",
+    "数码", "smartphone", "phone", "pixel", "galaxy", "pricing", "unboxing",
+    "earbuds", "smartwatch", "tablet", "laptop",
+]
+# 汽车类保留场景：与机器人/自动驾驶/车载 AI/智能制造/供应链相关即可保留
+RELEVANCE_AUTO_CONTEXT = [
+    "自动驾驶", "无人驾驶", "智能驾驶", "辅助驾驶", "车规", "车载", "智能座舱",
+    "智能制造", "汽车产线", "整车厂", "车企", "汽车工厂", "焊装", "涂装", "总装",
+    "汽车零部件", "线控", "域控", "机器人", "具身", "人形", "机械臂", "工厂",
+    "autonomous driving", "self-driving", "autopilot", "adas", "in-vehicle",
+    "vehicle ai", "smart manufacturing", "automotive", "car factory", "auto factory",
+    "factory", "factories", "supply chain", "manufacturing",
+]
+# 数据中心类保留场景：AI 算力、GPU/芯片、服务器、液冷、电力与算力基础设施
+RELEVANCE_DC_CONTEXT = [
+    "ai 算力", "ai算力", "算力", "gpu", "显卡", "芯片", "服务器", "液冷", "电力",
+    "能源", "基础设施", "训练集群", "推理", "加速卡", "hbm", "光模块", "交换机",
+    "机柜", "散热", "compute", "inference", "training cluster", "liquid cooling",
+    "power", "infrastructure", "accelerator", "semiconductor", "grid",
+    "power grid", "electricity",
+]
+# 纯财报/纯采购类数据中心新闻仍需排除
+RELEVANCE_DC_FIN = [
+    "财报", "营收", "净利润", "毛利率", "业绩", "股价", "市值", "财报电话会",
+    "earnings", "revenue", "profit", "quarterly results", "fiscal",
 ]
 RELEVANCE_DIGEST_RE = re.compile(
     r"(早报|晚报|午报|日报|周报|快讯|速览|一览|盘点|汇总|简报|roundup|digest|briefing|newsletter)",
@@ -1306,19 +1329,20 @@ def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
                           if _rel_terms(p, RELEVANCE_STRONG_ZH + RELEVANCE_STRONG_EN
                                         + RELEVANCE_EMBODIED + RELEVANCE_CORE
                                         + RELEVANCE_NATIVE_COMPANIES)]
-            bad_segs = [p for p in segs
-                        if p not in robot_segs
-                        and _rel_terms(p, RELEVANCE_NEG_CONSUMER
-                                       + RELEVANCE_NEG_AUTO + RELEVANCE_NEG_CHIP)]
-            ratio = len(robot_segs) / len(segs)
+            # 汽车/数据中心的产业段（自动驾驶、车载 AI、算力基础设施等）不再视为噪声
+            ctx_segs = [p for p in segs if p not in robot_segs
+                        and _rel_terms(p, RELEVANCE_AUTO_CONTEXT + RELEVANCE_DC_CONTEXT)]
+            bad_segs = [p for p in segs if p not in robot_segs and p not in ctx_segs
+                        and _rel_terms(p, RELEVANCE_NEG_CONSUMER_HARD)]
+            ratio = (len(robot_segs) + len(ctx_segs)) / len(segs)
             if ratio < 0.6 or bad_segs:
-                detail = f"综合早报/多主题：机器人仅 {len(robot_segs)}/{len(segs)} 段"
+                detail = f"综合早报/多主题：机器人/产业主题仅 {len(robot_segs) + len(ctx_segs)}/{len(segs)} 段"
                 if bad_segs:
-                    detail += "，夹带消费电子/汽车/芯片等非机器人内容"
+                    detail += "，夹带手机定价/消费电子等无关内容"
                 return False, {"score": 0, "why": [detail], "flags": ["综合早报"],
                                "segment": classify_news_segment(title, summary)}
             flags.append("综合早报")
-            why.append(f"综合条目：机器人主题 {len(robot_segs)}/{len(segs)} 段")
+            why.append(f"综合条目：机器人/产业主题 {len(robot_segs) + len(ctx_segs)}/{len(segs)} 段")
 
     score = 0
     if strong_t:
@@ -1342,11 +1366,17 @@ def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
         score += 1
         why.append("标题含泛科技词：" + _rel_join(weak_t, 3))
 
-    # 大厂官方博客是泛科技源：标题必须直接讲机器人/具身，不能只靠摘要带一句
-    if board == "bigtech" and not (strong_t or emb_t or core_t or native_t):
+    # 大厂官方博客是泛科技源：标题需直接讲机器人/具身，或明确落在汽车/数据中心产业场景
+    ctx_pre_t = _rel_terms(title, RELEVANCE_AUTO_CONTEXT + RELEVANCE_DC_CONTEXT)
+    ctx_pre_s = _rel_terms(summary, RELEVANCE_AUTO_CONTEXT + RELEVANCE_DC_CONTEXT)
+    if board == "bigtech" and not (strong_t or emb_t or core_t or native_t
+                                   or ctx_pre_t or ctx_pre_s):
         return False, {"score": score,
-                       "why": ["大厂源标题未直接讲机器人/具身智能"],
+                       "why": ["大厂源标题未直接讲机器人/具身智能或汽车/数据中心"],
                        "flags": ["大厂泛科技"], "segment": classify_news_segment(title, summary)}
+    if board == "bigtech" and not (strong_t or emb_t or core_t or native_t) and (ctx_pre_t or ctx_pre_s):
+        score += 3
+        why.append("大厂 + 汽车/数据中心产业场景：" + _rel_join(ctx_pre_t + ctx_pre_s))
 
     # 摘要补强：标题没点名，但摘要明确是机器人本体/核心零部件/具身智能
     summary_hits = _rel_terms(summary, RELEVANCE_STRONG_ZH + RELEVANCE_STRONG_EN
@@ -1358,13 +1388,49 @@ def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
         score += 2
         why.append("政策/资本 + 机器人主体")
 
-    neg_t = _rel_terms(title, RELEVANCE_NEG_CONSUMER + RELEVANCE_NEG_AUTO + RELEVANCE_NEG_CHIP)
-    if neg_t and not (strong_t or emb_t or core_t):
+    robot_main = bool(strong_t or emb_t or core_t)
+    consumer_t = _rel_terms(title, RELEVANCE_NEG_CONSUMER_HARD)
+    auto_t = _rel_terms(title, RELEVANCE_NEG_AUTO)
+    dc_t = _rel_terms(title, RELEVANCE_NEG_CHIP)
+    auto_ctx_t = _rel_terms(title, RELEVANCE_AUTO_CONTEXT)
+    dc_ctx_t = _rel_terms(title, RELEVANCE_DC_CONTEXT)
+    summary_auto = _rel_terms(summary, RELEVANCE_AUTO_CONTEXT)
+    summary_dc = _rel_terms(summary, RELEVANCE_DC_CONTEXT)
+    dc_fin_t = _rel_terms(title, RELEVANCE_DC_FIN)
+
+    # 手机定价、数码评测、消费电子发布会：一律挡掉
+    if consumer_t and not robot_main:
         return False, {"score": score,
-                       "why": ["非机器人主题：" + _rel_join(neg_t)],
-                       "flags": ["消费电子/汽车/芯片"], "segment": classify_news_segment(title, summary)}
-    if neg_t:
-        flags.append("含非机器人词但机器人主体明确")
+                       "why": ["消费电子/手机主题：" + _rel_join(consumer_t)],
+                       "flags": ["消费电子"], "segment": classify_news_segment(title, summary)}
+
+    # 汽车：只有纯车型发布/降价/销量等消费者新闻排除；
+    # 与机器人、自动驾驶、车载 AI、智能制造、供应链相关则保留
+    if auto_t and not (robot_main or auto_ctx_t or summary_auto or summary_hits):
+        return False, {"score": score,
+                       "why": ["纯汽车消费新闻：" + _rel_join(auto_t)],
+                       "flags": ["纯汽车"], "segment": classify_news_segment(title, summary)}
+
+    # 数据中心：与 AI 算力/GPU/服务器/液冷/电力基础设施相关则保留；
+    # 纯财报、纯采购、与 AI 无关的 IDC 新闻仍排除
+    if dc_t:
+        if dc_fin_t and not (robot_main or dc_ctx_t or summary_dc):
+            return False, {"score": score,
+                           "why": ["数据中心纯财报/采购：" + _rel_join(dc_fin_t)],
+                           "flags": ["数据中心财报"], "segment": classify_news_segment(title, summary)}
+        if not (robot_main or dc_ctx_t or summary_dc or summary_hits):
+            return False, {"score": score,
+                           "why": ["与 AI 算力无关的 IDC 新闻：" + _rel_join(dc_t)],
+                           "flags": ["无关 IDC"], "segment": classify_news_segment(title, summary)}
+
+    # 汽车/数据中心产业条目：给出相关性得分，避免只靠泛科技弱词被分数阈值挡掉
+    ctx_all = auto_ctx_t + dc_ctx_t
+    ctx_sum = summary_auto + summary_dc
+    if ctx_all or ctx_sum:
+        if score < 5:
+            score += 3
+        why.append("产业相关：" + _rel_join(ctx_all + ctx_sum))
+        flags.append("汽车/数据中心")
 
     segment = classify_news_segment(title, summary)
     if score < 3:
@@ -1406,6 +1472,16 @@ PRIORITY_HUMANOID_FOCUS = [
     "人形", "具身", "灵巧手", "运动控制", "机器人",
     "humanoid", "humanoids", "robotics", "embodied", "physical ai", "optimus",
     "vla", "dexterous", "manipulation", "robot foundation model", "world model",
+]
+# 只有泛机器人词、且标题落在制造/数据中心等产业场景时，不占头条
+PRIORITY_STRONG_FOCUS = [
+    "人形", "具身", "灵巧手", "humanoid", "humanoids", "embodied", "physical ai",
+    "optimus", "vla", "dexterous", "world model", "robot foundation model",
+]
+PRIORITY_INDUSTRY_CONTEXT = [
+    "manufacturing", "factory", "factories", "supply chain", "data center",
+    "data centre", "grid", "automotive", "vehicle", "汽车", "工厂", "产线",
+    "制造", "数据中心", "算力", "gpu", "服务器", "液冷", "电力",
 ]
 AUTHORITATIVE_MEDIA = [
     "新华社", "人民日报", "央视", "中国新闻网", "证券时报", "上海证券报",
@@ -1463,7 +1539,10 @@ def priority_info(rec):
     title_policy = _rel_terms(title, PRIORITY_POLICY_KEYWORDS)
     if title_big:
         focus = _rel_terms(title + " " + summary, PRIORITY_HUMANOID_FOCUS)
-        if focus:
+        strong = _rel_terms(title + " " + summary, PRIORITY_STRONG_FOCUS)
+        industry = _rel_terms(title + " " + summary, PRIORITY_INDUSTRY_CONTEXT)
+        # 只有泛“机器人/robotics”且落在制造/数据中心场景：是产业链，不是大厂人形进展
+        if focus and (strong or not industry):
             return {"rank": 1, "label": "科技大厂", "short": "大厂", "tier": tier}
         # 大厂但只是泛机器人/顺带提及，不占头条，落到产业链
         return {"rank": 4, "label": "产业链/其他", "short": "产业链", "tier": tier}
@@ -1476,7 +1555,9 @@ def priority_info(rec):
                                   "apple newsroom", "samsung", "tesla", "amazon science",
                                   "meta ai", "华为", "小米", "阿里", "腾讯", "百度", "字节")):
         focus = _rel_terms(title + " " + summary, PRIORITY_HUMANOID_FOCUS)
-        if focus:
+        strong = _rel_terms(title + " " + summary, PRIORITY_STRONG_FOCUS)
+        industry = _rel_terms(title + " " + summary, PRIORITY_INDUSTRY_CONTEXT)
+        if focus and (strong or not industry):
             return {"rank": 1, "label": "科技大厂", "short": "大厂", "tier": tier}
     if _rel_terms(summary, PRIORITY_POLICY_KEYWORDS):
         return {"rank": 3, "label": "政策标准", "short": "政策", "tier": tier}
