@@ -43,7 +43,7 @@ git push -u origin main
 | 项 | 位置 | 换平台时怎么改 |
 |---|---|---|
 | Git 远端 | `git remote -v` | 改成新平台地址；`README` 顶部链接同步改 |
-| 静态发布 | `.github/workflows/daily.yml`、`fetch.yml`、`weekly.yml` 的 `deploy` job | 非 GitHub Pages 时，把 `_site/`（index、posters、data、archive、posters、assets）交给新平台托管 |
+| 静态发布 | `.github/workflows/deploy.yml`（被 daily/fetch/morning/weekly 复用） | 非 GitHub Pages 时，把 `_site/`（index、posters、data、archive、posters、assets）交给新平台托管 |
 | 页面内手动更新 | `index.html` 的 `detectRepo()` 回退值、`ghRepo` 输入框 | GitHub Pages 会自动识别 `owner/repo`；换域名后把回退值改成新 GitHub 仓库，或首次在弹窗里填一次 `owner/repo` + Token |
 | 手动更新的 Token | 浏览器 `sessionStorage`（勾选记住才进 `localStorage`） | 不写仓库、不进 workflow；建议 Fine-Grained Token 只给目标仓库 `Actions: Read and write` + `Contents: Read and write`（只手动触发可只给 `Contents: Read`）；用完可撤销 |
 | 公众号 RSS 中转（可选） | 仓库 Actions Variables / Secrets：`WEWE_RSS_BASE_URL` | WeWe-RSS 或 RSSHub 的公网地址；四个工作流已读取；详见 [docs/wechat-rss.md](docs/wechat-rss.md) |
@@ -63,6 +63,8 @@ git push -u origin main
 | 每天 09:00 | `daily.yml` | 全量抓取 + DeepSeek/规则日报 → 提交 `data`、`archive` → 发布；不生成画报 |
 | 每周日 09:40 | `weekly.yml` | 汇总最近完整自然周，生成五页周报画报并发布 |
 | 手动 | 页面「⚡ 手动更新」 | 调 GitHub Actions `daily.yml` 的 `workflow_dispatch`；填一次 Token 即可 |
+
+- **并发控制**：`fetch.yml` / `daily.yml` / `morning.yml` / `weekly.yml` 各用独立并发组；部署统一复用 `deploy.yml`，调用方在 `pages-queue`、实际发布在 `pages-deploy` 排队（`cancel-in-progress: false` + `queue: max`），抓取和日报不会再顶掉部署。
 
 > GitHub 的 `schedule` 不保证准点，每 30 分钟是“约每 30 分钟”，高峰期可能顺延几分钟；这是平台限制，不是脚本丢任务。工作流有 `concurrency: pages`，不会并发互相覆盖。
 
@@ -141,7 +143,7 @@ python3 make_posters.py --weekly --date 2026-11-23
 | `wechat_articles.json` | 「汽车琰究」文章栏配置 |
 | `assets/robot_hero_light.png` | 画报封面主视觉（宇树 H2-X 真实素材） |
 | `deploy_github.sh` / `.ps1` | 一键推送脚本；默认旧地址，迁移时传新地址 |
-| `.github/workflows/` | `fetch.yml` 每 30 分钟、`daily.yml` 每日 9 点日报、`weekly.yml` 每周日画报、`deploy.yml` 发布 |
+| `.github/workflows/` | `fetch.yml` 每 30 分钟、`daily.yml` 每日 9 点日报、`weekly.yml` 每周日画报、`deploy.yml` 统一发布（被前三个复用） |
 
 ## 相关性口径
 

@@ -5,22 +5,29 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # 供 fetch/daily/morning/weekly 统一调用，避免各自写一份部署逻辑
+  workflow_call:
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# 与定时抓取工作流共用 pages 组，避免两次部署互相覆盖
+# Pages 部署独立并发组：只让部署彼此排队，不与抓取/日报抢占，也不会被取消
 concurrency:
-  group: pages
+  group: pages-deploy
   cancel-in-progress: false
+  # 允许多个部署排队，避免后来的 pending 把前一个顶掉
+  queue: max
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 被其他 workflow 调用时，取调用方刚推送后的最新 main
+          ref: main
 
       - name: 准备静态站点文件
         run: |
