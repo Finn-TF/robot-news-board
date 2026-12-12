@@ -45,7 +45,8 @@ git push -u origin main
 | Git 远端 | `git remote -v` | 改成新平台地址；`README` 顶部链接同步改 |
 | 静态发布 | `.github/workflows/daily.yml`、`fetch.yml`、`weekly.yml` 的 `deploy` job | 非 GitHub Pages 时，把 `_site/`（index、posters、data、archive、posters、assets）交给新平台托管 |
 | 页面内手动更新 | `index.html` 的 `detectRepo()` 回退值、`ghRepo` 输入框 | GitHub Pages 会自动识别 `owner/repo`；换域名后把回退值改成新 GitHub 仓库，或首次在弹窗里填一次 `owner/repo` + Token |
-| 手动更新的 Token | 浏览器 `sessionStorage`（勾选记住才进 `localStorage`） | 不写仓库、不进 workflow；建议 Fine-Grained Token 只给目标仓库 `Actions: Read and write` + `Contents: Read and write`，用完可撤销 |
+| 手动更新的 Token | 浏览器 `sessionStorage`（勾选记住才进 `localStorage`） | 不写仓库、不进 workflow；建议 Fine-Grained Token 只给目标仓库 `Actions: Read and write` + `Contents: Read and write`（只手动触发可只给 `Contents: Read`）；用完可撤销 |
+| 公众号 RSS 中转（可选） | 仓库 Actions Variables / Secrets：`WEWE_RSS_BASE_URL` | WeWe-RSS 或 RSSHub 的公网地址；四个工作流已读取；详见 [docs/wechat-rss.md](docs/wechat-rss.md) |
 | 自定义信源 | `custom_sources.json` | 结构不用改；网页端导出/同步即可；`fetch_news.py` 每次抓取自动读取并做合规审查 |
 | 公众号白名单 | `wechat_sources.json` | 不需要改；`status: active` 的自动抓取，`manual` 的需人工核验认证主体 |
 | 画报主视觉 | `assets/robot_hero_light.png` | 换图请用可追溯的真实素材，并同步修改 `make_posters.py` 中的主视觉说明 |
@@ -113,13 +114,15 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 - **公众号白名单 52 个**：43 个 `active` 自动抓取，9 个 `manual` 待人工核验认证主体；新增「文章级核验」类型，用于页面未暴露认证标识、但样本文章可稳定解析的垂直号——必须配置固定链接/RSS/合集才自动抓，并每轮复核，纯名称不泛抓。抓不到的会在 `source_report` 里如实记录，不冒充已收录。
 - **自定义信源**：页面「➕ 添加信源」支持 RSS / 站点 / 新闻直链 / 公众号文章；校验 http(s)、域名、重复项，并拦截非国联民生系券商来源。导出或同步 `custom_sources.json` 后，`fetch_news.py` 下一轮自动读取。
 - **抓取限制**：微信公众号没有公开全量 API，脚本通过公开检索与文章页抓取，受微信反爬、搜狗/搜索引擎限流影响；部分站点 403/404 属正常，页面会显示受限通道。权威号的最新文章“能抓到多少写多少”，不保证全量。
+- **公众号 RSS 中转（可选）**：想自动发现新文章，可自建 WeWe-RSS，把单号 feed 填进 `wechat_sources.json` 的 `rss_url`，或填 `feed_id` + 仓库变量 `WEWE_RSS_BASE_URL`。部署、扫码、字段格式、验证与风险见 **[docs/wechat-rss.md](docs/wechat-rss.md)**。RSSHub 的微信路由仍存在，但公共实例对严格反爬路由不稳定，只建议临时用。
 
 ## 手动更新与自定义信源
 
-1. 点「⚡ 手动更新」，填 `owner/repo` 与 Fine-Grained Token（`Actions` 与 `Contents` 读写）。
-2. 点「🚀 触发云端更新」，页面调用 GitHub Actions `daily.yml` 的 `workflow_dispatch`，随后轮询 `data.json`，有新数据自动刷新。
-3. Token 默认只存 `sessionStorage`；勾选“在本机记住”才写入 `localStorage`。不会写入仓库、提交或 workflow。
-4. 「➕ 添加信源」校验通过后先在本页即时展示文章/公众号直链；点「☁️ 同步到仓库」写入 `custom_sources.json` 并触发一次更新，或点「⬇ 导出」手动上传。
+1. 点「⚡ 手动更新」，首次填 `owner/repo` 与 Fine-Grained Token（`Actions` 读写 + `Contents` 读写）；勾选“在本机记住”后，之后点「⚡ 手动更新」会**直接用已保存凭据触发，不再弹输入框**。
+2. 未勾选记住时 Token 只存 `sessionStorage`，关浏览器即失效；已保存时可在弹窗里「更换 token / 清除」。
+3. 触发前会先做权限预检（读取 `daily.yml` 与仓库内容），再调用 `workflow_dispatch`；页面会显示排队状态并轮询 `data.json`，有新数据自动刷新。
+4. 失败会分类提示：401 Token 无效/过期、403 权限不足（或组织 SSO 未授权）、404 仓库/workflow 不存在或无权访问、422 Actions 拒绝（分支或 `workflow_dispatch` 配置问题）。Token 不会写入仓库、提交或 workflow。
+5. 「➕ 添加信源」校验通过后先在本页即时展示文章/公众号直链；点「☁️ 同步到仓库」写入 `custom_sources.json` 并触发一次更新（用同一套 Token），或点「⬇ 导出」手动上传。
 
 ## 文件说明
 
@@ -135,6 +138,7 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 | `config.json` | 抓取间隔、条数、翻译、DeepSeek 开关 |
 | `custom_sources.json` | 自定义信源（网页端写入，带合规审查） |
 | `wechat_sources.json` | 公众号白名单（52 个，含认证状态、抓取方式与失败原因） |
+| `docs/wechat-rss.md` | 公众号 RSS 配置说明：WeWe-RSS 部署/扫码/字段、RSSHub 路由现状、验证与账号风险 |
 | `wechat_articles.json` | 「汽车琰究」文章栏配置 |
 | `assets/robot_hero_light.png` | 画报封面主视觉（宇树 H2-X 真实素材） |
 | `deploy_github.sh` / `.ps1` | 一键推送脚本；默认旧地址，迁移时传新地址 |
@@ -143,7 +147,7 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 ## 已知限制
 
 1. **微软雅黑不能随仓库分发**：CI 用 Noto Sans CJK 降级；页面在 Windows 客户端会使用本机微软雅黑。
-2. **公众号抓取不稳定**：无公开全量 API，受反爬/限流影响；白名单里 `manual` 的 9 个号需人工核验后才能自动抓。
+2. **公众号抓取不稳定**：无公开全量 API，受反爬/限流影响；白名单里 `manual` 的 9 个号需人工核验后才能自动抓。要自动发现新文章，推荐自建 WeWe-RSS（见 [docs/wechat-rss.md](docs/wechat-rss.md)）；其依赖微信读书非官方接口，**账号可能被限流/封控**，请用小号并保留 `links` 兜底。
 3. **GitHub cron 有延迟**：每 30 分钟是近似值；每日 9:00 也可能晚几分钟开始。
 4. **部分海外源为英文原文**：画报在中文稿不足时会在技术/供应链/政策资本页保留英文标题并标注「英文原文」，不机翻冒充中文。
 5. **数据覆盖有限**：页面与画报都只基于本轮抓到的公开信息，不保证全网完整，不构成投资建议。

@@ -37,6 +37,7 @@ jobs:
       - name: 生成当日日报以补齐当周归档
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          WEWE_RSS_BASE_URL: ${{ vars.WEWE_RSS_BASE_URL || secrets.WEWE_RSS_BASE_URL }}
         # 周日前一天的数据可能来自常规抓取而非正式日报；这里补跑一次正式日报，
         # 保证周日这一期 top_news / 主线 / 上市公司字段齐全，周报内容完整。
         run: python fetch_news.py --daily --max 60 --per-source 16

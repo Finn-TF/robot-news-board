@@ -121,6 +121,13 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--ink3);fo
 .status{margin-top:12px;padding:10px 12px;border-radius:8px;font-size:12px;line-height:1.7;display:none}
 .status.on{display:block}
 .status.ok{background:#eaf7f0;color:#1c6b48}.status.err{background:#fdeeec;color:#a52d20}.status.info{background:#eef5fd;color:#1b4f82}
+.cred{padding:10px 12px;border-radius:8px;font-size:12px;line-height:1.7;margin-top:10px;background:#f8fbff;border:1px solid var(--line);color:var(--ink2)}
+.cred b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);max-width:min(620px,92vw);padding:12px 16px;border-radius:10px;font-size:13px;line-height:1.6;box-shadow:0 10px 30px rgba(0,0,0,.18);z-index:80;display:none;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.toast.on{display:block}
+.toast.ok{background:#eaf7f0;border-color:#b9e3cc;color:#1c6b48}
+.toast.err{background:#fdeeec;border-color:#f3c2bb;color:#a52d20}
+.toast.info{background:#eef5fd;border-color:#c7def5;color:#1b4f82}
 .pills{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
 .pill{background:var(--soft);border-radius:999px;padding:5px 9px;font-size:11.5px;color:var(--navy);display:flex;gap:6px;align-items:center}
 .pill button{border:0;background:none;color:var(--red);cursor:pointer;font-size:15px;line-height:1}
@@ -144,6 +151,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--ink3);fo
         <button class="btn solid" id="btnPoster" type="button">🎨 科技画报</button>
         <button class="btn" id="btnAddSource" type="button">➕ 添加信源</button>
         <button class="btn red" id="btnUpdate" type="button">⚡ 手动更新</button>
+        <button class="btn" id="btnCred" type="button" title="凭据管理">🔑</button>
         <button class="btn" id="btnCopy" type="button">复制简报</button>
       </div>
     </div>
@@ -216,15 +224,20 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--ink3);fo
     <div class="modal-h"><b>⚡ 手动立即更新</b><button class="modal-x" type="button" data-close>×</button></div>
     <div class="modal-b">
       <div class="hint">触发 GitHub Actions 的每日工作流：抓取最新新闻、生成日报与五页画报，并发布到本站。Token 只保存在本机浏览器，不写入仓库。</div>
+      <div class="cred" id="credState">凭据状态加载中…</div>
       <div class="field" style="margin-top:12px"><label>仓库（owner/repo）</label><input id="ghRepo" type="text" placeholder="finn-tf/robot-news-board"></div>
-      <div class="field"><label>GitHub Fine-Grained Token（Actions 与 Contents 读写）</label><input id="ghToken" type="password" placeholder="github_pat_..."></div>
-      <div class="row"><label class="hint"><input id="ghRemember" type="checkbox" style="width:auto"> 在本机记住（仅浏览器 localStorage）</label></div>
+      <div class="field"><label>GitHub Fine-Grained Token（需 Actions: Read and write + Contents: Read and write）</label><input id="ghToken" type="password" placeholder="github_pat_..."></div>
+      <div class="row"><label class="hint"><input id="ghRemember" type="checkbox" style="width:auto"> 在本机记住（localStorage，下次一键触发）</label></div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn ghost" id="btnChangeCred" type="button">更换 token</button>
+        <button class="btn ghost" id="btnClearCred" type="button">清除本机凭据</button>
+      </div>
       <div class="row" style="margin-top:12px">
         <button class="btn dark" id="btnDispatch" type="button">🚀 触发云端更新</button>
         <button class="btn ghost" id="btnReload" type="button">🔄 仅刷新页面数据</button>
       </div>
       <div class="status" id="updateStatus"></div>
-      <div class="hint" style="margin-top:10px">没有 Token 时，可到仓库 Actions → Daily Brief → Run workflow 手动触发；公开仓库也可直接刷新页面查看已发布数据。</div>
+      <div class="hint" style="margin-top:10px">权限不足、Token 过期或 Actions 拒绝时，这里会显示具体原因。没有 Token 时，可到仓库 Actions → Daily Brief → Run workflow 手动触发。</div>
     </div>
   </div>
 </div>
@@ -245,6 +258,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--ink3);fo
     </div>
   </div>
 </div>
+
+<div class="toast" id="toast" role="status"></div>
 
 <script src="data.js"></script>
 <script>
@@ -439,51 +454,145 @@ function renderPills(){
 function payload(){
   return JSON.stringify({note:"用户通过网页端「添加新闻源/网址」功能校验通过后同步的自定义信源。fetch_news.py 每次抓取都会自动读取并执行合规审查。",rules:{allowed_types:["rss","site","article","wechat"],brokerage_whitelist:["国联民生","国联民生证券","国联证券","民生证券","汽车琰究"]},sources:loadCustom().map(function(x){return {name:x.name,url:x.url,type:x.type,board:x.board||"domestic",enabled:true,added_at:x.added_at};})},null,2);
 }
-function getToken(){ return sessionStorage.getItem(TOKEN_KEY)||localStorage.getItem(TOKEN_KEY)||""; }
-function setToken(t){ sessionStorage.setItem(TOKEN_KEY,t); if($("ghRemember").checked) localStorage.setItem(TOKEN_KEY,t); else localStorage.removeItem(TOKEN_KEY); }
-async function ghFetch(url,opts){
-  var tok=getToken(); if(!tok) throw new Error("未配置 GitHub Token，请先点「手动更新」填入一次。");
-  opts=opts||{}; opts.headers=Object.assign({Authorization:"Bearer "+tok,Accept:"application/vnd.github+json","Content-Type":"application/json"},opts.headers||{});
-  var r=await fetch(url,opts); if(!r.ok) throw new Error("GitHub API HTTP "+r.status); return r;
+function tokenState(){
+  if(localStorage.getItem(TOKEN_KEY)) return "local";
+  if(sessionStorage.getItem(TOKEN_KEY)) return "session";
+  return "none";
+}
+function getToken(){ return localStorage.getItem(TOKEN_KEY)||sessionStorage.getItem(TOKEN_KEY)||""; }
+function storeToken(t,remember){
+  sessionStorage.setItem(TOKEN_KEY,t);
+  if(remember) localStorage.setItem(TOKEN_KEY,t); else localStorage.removeItem(TOKEN_KEY);
+}
+function clearToken(){ localStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(TOKEN_KEY); }
+function toast(text,cls,ms){
+  var el=$("toast");
+  el.className="toast on "+(cls||"info");
+  el.textContent=text;
+  if(toast._t) clearTimeout(toast._t);
+  if(ms) toast._t=setTimeout(function(){ el.className="toast"; },ms);
+}
+function renderCredState(){
+  var st=tokenState(), el=$("credState");
+  if(st==="local"){
+    el.innerHTML="<b>✅ 已保存到本机</b>（localStorage）：之后点「⚡ 手动更新」会直接触发，不再弹输入框。";
+    $("ghRemember").checked=true;
+    $("ghToken").value=getToken();
+  }else if(st==="session"){
+    el.innerHTML="<b>⏳ 仅本次会话保存</b>（sessionStorage）：关闭浏览器后需重新填写。勾选下方「在本机记住」可持久保存。";
+    $("ghRemember").checked=false;
+    $("ghToken").value=getToken();
+  }else{
+    el.innerHTML="<b>⚪ 未保存 Token</b>：填写后勾选「在本机记住」，下次可一键触发。";
+    $("ghRemember").checked=false;
+    $("ghToken").value="";
+  }
+  $("btnChangeCred").style.display=st==="none"?"none":"inline-block";
+  $("btnClearCred").style.display=st==="none"?"none":"inline-block";
+}
+function openUpdateModal(msgCls,msg){
+  $("ghRepo").value=localStorage.getItem(REPO_KEY)||detectRepo();
+  $("updateStatus").className="status";
+  renderCredState();
+  if(msg) updateMsg(msgCls||"info",msg);
+  $("updateModal").classList.add("on");
+}
+async function ghRequest(url,tok,opts){
+  opts=opts||{};
+  var headers=Object.assign({Authorization:"Bearer "+tok,Accept:"application/vnd.github+json","Content-Type":"application/json"},opts.headers||{});
+  var r;
+  try{ r=await fetch(url,Object.assign({},opts,{headers:headers})); }
+  catch(e){ throw new Error("网络无法连接 GitHub API："+e.message); }
+  var text=""; try{ text=await r.text(); }catch(e){}
+  var data=null; try{ data=text?JSON.parse(text):null; }catch(e){}
+  return {res:r,data:data,text:text};
+}
+function ghError(q,label){
+  var s=q.res.status, h=q.res.headers.get("x-accepted-github-permissions")||"";
+  if(s===401) return "Token 无效或已过期（401）。请重新生成 Fine-Grained Token 并更换。";
+  if(s===403) return "权限不足（403）。需要 Actions: Read and write + Contents: Read（同步信源到仓库还需 Contents: Read and write）；组织若启用 SSO 还需授权。"+(h?" GitHub 要求："+h:"");
+  if(s===404) return "仓库或 workflow 不存在，或 Token 无权访问（404）。请核对 owner/repo 与仓库访问权限。";
+  if(s===422) return "Actions 拒绝触发（422）。请确认 main 分支存在且 daily.yml 含 workflow_dispatch。";
+  var m=(q.data&&q.data.message)?(" · "+q.data.message):"";
+  return (label||"GitHub API")+"失败：HTTP "+s+m;
+}
+async function preflight(repo,tok){
+  var checks=[
+    ["https://api.github.com/repos/"+repo+"/actions/workflows/daily.yml","读取 Actions workflow"],
+    ["https://api.github.com/repos/"+repo+"/contents/.github/workflows/daily.yml","读取仓库内容"]
+  ];
+  for(var i=0;i<checks.length;i++){
+    var q=await ghRequest(checks[i][0],tok);
+    if(!q.res.ok) throw new Error(ghError(q,checks[i][1]));
+  }
+}
+async function dispatchUpdate(opts){
+  opts=opts||{};
+  var repo=(opts.repo||$("ghRepo").value||localStorage.getItem(REPO_KEY)||detectRepo()).trim();
+  var tok=(opts.token||$("ghToken").value||getToken()).trim();
+  if(!tok){ openUpdateModal(); updateMsg("err","请先填写 GitHub Token。"); return; }
+  var remember=opts.fromModal ? $("ghRemember").checked : (tokenState()==="local");
+  var triggerBtn=opts.fromSaved ? $("btnUpdate") : $("btnDispatch");
+  var oldText=triggerBtn.textContent;
+  triggerBtn.disabled=true; triggerBtn.textContent="触发中...";
+  if(opts.fromSaved) toast("使用已保存凭据，正在校验权限并触发...","info",0);
+  else updateMsg("info","正在校验 Token 权限与 workflow...");
+  try{
+    await preflight(repo,tok);
+    localStorage.setItem(REPO_KEY,repo);
+    var q=await ghRequest("https://api.github.com/repos/"+repo+"/actions/workflows/daily.yml/dispatches",tok,{method:"POST",body:JSON.stringify({ref:"main"})});
+    if(!q.res.ok) throw new Error(ghError(q,"触发 workflow"));
+    storeToken(tok,remember);
+    var runText="";
+    try{
+      var rq=await ghRequest("https://api.github.com/repos/"+repo+"/actions/runs?event=workflow_dispatch&per_page=1",tok);
+      if(rq.res.ok && rq.data && rq.data.workflow_runs && rq.data.workflow_runs.length){
+        var run=rq.data.workflow_runs[0];
+        runText="，run #"+run.run_number+" 当前状态 "+(run.status||"queued");
+      }
+    }catch(e){}
+    var msg="已触发并排队"+runText+"；通常 1–3 分钟生成新数据与画报，页面会自动刷新。";
+    updateMsg("ok",msg);
+    toast(msg,"ok",9000);
+    var old=CUR.generated_at||"", n=0;
+    var timer=setInterval(async function(){
+      n++;
+      try{
+        var d=await fetch("data.json?ts="+Date.now(),{cache:"no-store"}).then(function(x){return x.json();});
+        if((d.generated_at||"")!==old){ clearInterval(timer); updateMsg("ok","新数据已生成，正在刷新页面..."); toast("新数据已生成，正在刷新页面...","ok",0); setTimeout(function(){location.reload();},800); }
+      }catch(e){}
+      if(n>=12){ clearInterval(timer); updateMsg("info","工作流已触发，但 3 分钟内未检测到新数据；请稍后手动刷新，或到 Actions 查看运行日志。"); }
+    },15000);
+  }catch(e){
+    updateMsg("err",e.message);
+    toast(e.message,"err",10000);
+    if(opts.fromSaved) openUpdateModal("err",e.message);
+  }finally{
+    triggerBtn.disabled=false; triggerBtn.textContent=oldText;
+  }
 }
 async function syncSources(){
-  var repo=detectRepo(); csMsg("info","正在同步到 "+repo+"/custom_sources.json ...");
+  var repo=detectRepo(), tok=getToken();
+  if(!tok){ csMsg("err","同步需要 GitHub Token：请先点右上角「⚡ 手动更新」填写一次并勾选「在本机记住」。"); return; }
+  csMsg("info","正在同步到 "+repo+"/custom_sources.json ...");
   try{
     var api="https://api.github.com/repos/"+repo+"/contents/custom_sources.json";
-    var ex=null; try{ var g=await ghFetch(api); ex=await g.json(); }catch(e){}
+    var ex=null;
+    var g=await ghRequest(api,tok);
+    if(g.res.ok) ex=g.data;
+    else if(g.res.status!==404) throw new Error(ghError(g,"读取 custom_sources.json"));
     var body={message:"chore: update custom_sources.json from web UI",content:btoa(unescape(encodeURIComponent(payload()))),branch:"main"};
     if(ex&&ex.sha) body.sha=ex.sha;
-    await ghFetch(api,{method:"PUT",body:JSON.stringify(body)});
-    try{ await ghFetch("https://api.github.com/repos/"+repo+"/actions/workflows/daily.yml/dispatches",{method:"POST",body:JSON.stringify({ref:"main"})}); }catch(e){}
-    csMsg("ok","已同步到仓库并触发一次更新；约 1–3 分钟后刷新页面即可看到新信源内容。");
+    var put=await ghRequest(api,tok,{method:"PUT",body:JSON.stringify(body)});
+    if(!put.res.ok) throw new Error(ghError(put,"写入 custom_sources.json"));
+    var dp=await ghRequest("https://api.github.com/repos/"+repo+"/actions/workflows/daily.yml/dispatches",tok,{method:"POST",body:JSON.stringify({ref:"main"})});
+    if(!dp.res.ok) csMsg("info","已写入仓库，但自动触发失败："+ghError(dp,"触发 workflow")+"；可稍后点「⚡ 手动更新」再触发。");
+    else csMsg("ok","已同步到仓库并触发一次更新；约 1–3 分钟后刷新页面即可看到新信源内容。");
   }catch(e){ csMsg("err","同步失败："+e.message+"。可点「导出 custom_sources.json」手动上传到仓库根目录。"); }
 }
 
 /* ---------- 手动更新 ---------- */
 function updateMsg(cls,text){ var el=$("updateStatus"); el.className="status on "+cls; el.textContent=text; }
-async function dispatchUpdate(){
-  var repo=($("ghRepo").value||detectRepo()).trim(), tok=($("ghToken").value||"").trim();
-  if(!tok){ updateMsg("err","请填写 GitHub Token。"); return; }
-  setToken(tok); localStorage.setItem(REPO_KEY,repo);
-  var btn=$("btnDispatch"); btn.disabled=true; btn.textContent="触发中...";
-  updateMsg("info","正在触发 "+repo+" 的 Daily Brief 工作流...");
-  try{
-    var r=await fetch("https://api.github.com/repos/"+repo+"/actions/workflows/daily.yml/dispatches",{method:"POST",headers:{Authorization:"Bearer "+tok,Accept:"application/vnd.github+json","Content-Type":"application/json"},body:JSON.stringify({ref:"main"})});
-    if(!r.ok) throw new Error("HTTP "+r.status+"（请确认 Token 有 Actions 读写权限）");
-    updateMsg("ok","已触发。正在等待新数据发布，通常 1–3 分钟；页面会自动刷新。");
-    var old=CUR.generated_at||"";
-    var n=0;
-    var timer=setInterval(async function(){
-      n++;
-      try{
-        var d=await fetch("data.json?ts="+Date.now(),{cache:"no-store"}).then(function(x){return x.json();});
-        if((d.generated_at||"")!==old){ clearInterval(timer); updateMsg("ok","新数据已生成，正在刷新页面..."); setTimeout(function(){location.reload();},800); }
-      }catch(e){}
-      if(n>=12){ clearInterval(timer); updateMsg("info","工作流已触发，但 3 分钟内未检测到新数据；请稍后手动刷新，或到 Actions 查看运行日志。"); }
-    },15000);
-  }catch(e){ updateMsg("err","触发失败："+e.message); }
-  btn.disabled=false; btn.textContent="🚀 触发云端更新";
-}
 
 /* ---------- 事件 ---------- */
 $("btnPoster").onclick=function(){ location.href="posters.html"; };
@@ -493,16 +602,33 @@ $("btnCopy").onclick=async function(){
   try{ await navigator.clipboard.writeText(lines.join("\n")); $("btnCopy").textContent="已复制"; setTimeout(function(){$("btnCopy").textContent="复制简报";},1600); }catch(e){ alert(lines.join("\n")); }
 };
 $("btnUpdate").onclick=function(){
-  $("ghRepo").value=localStorage.getItem(REPO_KEY)||detectRepo();
-  $("ghToken").value=getToken();
-  $("updateStatus").className="status";
-  $("updateModal").classList.add("on");
+  var saved=localStorage.getItem(TOKEN_KEY);
+  if(saved){
+    var repo=localStorage.getItem(REPO_KEY)||detectRepo();
+    dispatchUpdate({token:saved,repo:repo,fromSaved:true});
+  }else{
+    openUpdateModal();
+  }
 };
+$("btnCred").onclick=function(){ openUpdateModal(); };
 $("btnAddSource").onclick=function(){ $("sourceModal").classList.add("on"); renderPills(); $("csStatus").className="status"; };
 document.querySelectorAll("[data-close]").forEach(function(b){ b.onclick=function(){ b.closest(".modal-bg").classList.remove("on"); }; });
 document.querySelectorAll(".modal-bg").forEach(function(m){ m.onclick=function(e){ if(e.target===m) m.classList.remove("on"); }; });
 $("btnReload").onclick=function(){ location.reload(); };
-$("btnDispatch").onclick=dispatchUpdate;
+$("btnDispatch").onclick=function(){ dispatchUpdate({fromModal:true}); };
+$("btnChangeCred").onclick=function(){
+  $("ghToken").value="";
+  $("ghRemember").checked=true;
+  $("ghToken").focus();
+  updateMsg("info","请输入新的 Token；触发成功后才会覆盖旧凭据，取消不影响原凭据。");
+};
+$("btnClearCred").onclick=function(){
+  clearToken();
+  $("ghToken").value="";
+  $("ghRemember").checked=false;
+  renderCredState();
+  updateMsg("info","已清除本机与本次会话的 Token。下次触发需重新填写。");
+};
 $("csAdd").onclick=function(){
   var res=validateSource($("csUrl").value,$("csName").value);
   if(!res.ok){ csMsg("err",res.msg); return; }

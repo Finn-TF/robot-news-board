@@ -41,6 +41,8 @@ jobs:
           # 在仓库 Settings → Secrets and variables → Actions 配置；
           # 未配置时脚本自动使用规则式日报并照常归档，不会让当天没有日报。
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          # 公众号 RSS 中转地址（WeWe-RSS/RSSHub），详见 docs/wechat-rss.md
+          WEWE_RSS_BASE_URL: ${{ vars.WEWE_RSS_BASE_URL || secrets.WEWE_RSS_BASE_URL }}
         # --daily 内部会重新执行一次完整抓取（网页/检索、公众号白名单、
         # 汽车琰究文章栏），因此即使 8:50 那轮延迟或未完成，也不会用旧数据。
         run: python fetch_news.py --daily --max 60 --per-source 16
