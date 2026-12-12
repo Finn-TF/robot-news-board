@@ -97,6 +97,89 @@ ROBOT_COMPANIES = {
 # 官方博客通道：公司名由来源决定，正文里不一定会再提一次
 SOURCE_COMPANY = {"openai": "OpenAI", "nvidia": "英伟达", "deepmind": "谷歌 DeepMind"}
 
+# ------------------------------------------------------------ 相关性闸门 ----
+# 目标：只保留机器人/具身智能/核心零部件/产业链与政策资本；
+# 挡掉手机与消费电子定价/发布会、纯数码评测、与机器人无关的汽车/芯片/数据中心新闻。
+RELEVANCE_STRONG_ZH = [
+    "人形机器人", "人形", "具身智能", "具身大模型", "具身大脑", "机器人本体",
+    "机器人", "机械臂", "灵巧手", "四足机器人", "四足", "机器狗", "外骨骼",
+    "协作机器人", "工业机器人", "服务机器人", "扫地机器人", "双足", "轮式机器人",
+    "关节模组", "谐波减速器", "rv减速器", "行星减速器", "减速器", "行星滚柱丝杠",
+    "滚柱丝杠", "丝杠", "无框力矩电机", "空心杯电机", "伺服电机", "伺服",
+    "电子皮肤", "六维力传感器", "力矩传感器", "触觉传感器", "力觉传感器",
+    "3d视觉", "机器视觉", "激光雷达", "vla", "遥操作", "运动控制",
+    "机器人芯片", "机器人操作系统", "自主移动机器人", "amr", "agv",
+    "无人机", "drone", "uav", "rover", "optimus", "擎天柱", "cyberone",
+    "iros", "microrobot", "microrobots", "microbot", "microbots",
+]
+RELEVANCE_STRONG_EN = [
+    "humanoid", "humanoids", "robot", "robots", "robotic", "robotics",
+    "embodied ai", "embodied intelligence", "manipulation", "manipulator",
+    "quadruped", "locomotion", "exoskeleton", "exosuit", "dexterous hand",
+    "gripper", "actuator", "harmonic drive", "reducer", "ball screw",
+    "servo motor", "tactile sensor", "force sensor", "lidar", "teleoperation",
+    "physical ai", "vision-language-action", "vla", "amr", "agv", "drone", "uav", "rover",
+]
+RELEVANCE_EMBODIED = [
+    "具身智能", "具身大模型", "具身大脑", "世界模型", "机器人基础模型",
+    "物理ai", "物理智能", "端到端机器人", "机器人学习", "模仿学习", "sim2real",
+    "视觉语言动作", "embodied ai", "embodied intelligence", "physical ai",
+    "world model", "robot foundation model", "robot learning", "imitation learning",
+    "vision-language-action",
+]
+RELEVANCE_CORE = [
+    "谐波减速器", "rv减速器", "行星减速器", "减速器", "行星滚柱丝杠", "滚柱丝杠",
+    "丝杠", "关节模组", "灵巧手", "伺服电机", "无框力矩电机", "空心杯电机",
+    "电子皮肤", "六维力传感器", "力矩传感器", "触觉传感器", "力觉传感器",
+    "编码器", "机器人芯片", "机器人操作系统", "harmonic drive", "reducer",
+    "ball screw", "dexterous hand", "servo motor", "tactile sensor",
+    "force sensor", "encoder",
+]
+RELEVANCE_NATIVE_COMPANIES = [
+    "宇树", "unitree", "优必选", "ubtech", "智元", "agibot", "银河通用", "galbot",
+    "傅利叶", "fourier", "众擎", "engineai", "星动纪元", "robotera", "逐际动力",
+    "limx", "松延动力", "noetix", "乐聚", "leju", "擎朗", "keenon", "云深处",
+    "deep robotics", "开普勒", "kepler", "figure ai", "figure robotics",
+    "boston dynamics", "agility robotics", "1x technologies", "physical intelligence",
+]
+RELEVANCE_BIGTECH = [
+    "特斯拉", "tesla", "英伟达", "nvidia", "谷歌", "google", "deepmind", "openai",
+    "meta", "微软", "microsoft", "苹果", "apple", "小米", "xiaomi", "华为", "huawei",
+    "三星", "samsung", "亚马逊", "amazon",
+]
+RELEVANCE_WEAK = [
+    "ai", "人工智能", "大模型", "智能体", "算法", "芯片", "传感器", "电机",
+    "自动化", "智能硬件", "artificial intelligence", "large language model", "llm",
+    "agent", "algorithm", "chip", "sensor", "motor", "automation",
+]
+RELEVANCE_POLICY = [
+    "政策", "标准", "规划", "补贴", "融资", "ipo", "上市", "定增", "并购", "收购",
+    "基金", "估值", "订单", "量产", "产能", "交付", "产业链", "供应链", "国产替代",
+    "policy", "standard", "funding", "raises", "acquisition", "merger", "valuation",
+    "order", "mass production", "supply chain",
+]
+RELEVANCE_NEG_CONSUMER = [
+    "手机", "智能手机", "iphone", "小米18", "红米", "荣耀", "oppo", "vivo", "一加",
+    "真我", "华为mate", "mate系列", "定价", "起售价", "售价", "发布会", "评测",
+    "开箱", "上手", "图赏", "影像", "屏幕", "电池", "充电", "耳机", "手表", "平板",
+    "笔记本", "电视", "空调", "冰箱", "数码", "smartphone", "phone", "pixel",
+    "galaxy", "pricing", "price", "review", "unboxing", "display", "battery",
+    "earbuds", "smartwatch", "tablet", "laptop", "tv",
+]
+RELEVANCE_NEG_AUTO = [
+    "车型", "suv", "轿车", "新车", "降价", "销量", "车主", "试驾", "续航", "充电桩",
+    "汽车", "car", "cars", "sedan", "vehicle", "vehicles", "auto sales", "test drive",
+]
+RELEVANCE_NEG_CHIP = [
+    "数据中心", "显卡", "gpu", "算力", "服务器", "光刻", "晶圆", "存储芯片",
+    "内存", "cpu", "data center", "data centres", "semiconductor", "wafer",
+    "server", "memory",
+]
+RELEVANCE_DIGEST_RE = re.compile(
+    r"(早报|晚报|午报|日报|周报|快讯|速览|一览|盘点|汇总|简报|roundup|digest|briefing|newsletter)",
+    re.I)
+RELEVANCE_DIGEST_SPLIT = re.compile(r"\s*[｜|/；;]\s*")
+
 # ---------------------------------------------------------------- 抓取源 ----
 def bing(query):
     # 注意：带 cc/setlang 参数时 Bing 会返回 HTML 反爬页，只保留最简参数
@@ -1169,6 +1252,127 @@ def classify_news_segment(title, summary=""):
         if s > score:
             best, score = name, s
     return best
+
+
+def _rel_terms(text, terms):
+    """返回文本命中的词（英文按词边界，中文按子串），去重保序。"""
+    low = prep_text(text or "").lower()
+    out = []
+    for term in terms:
+        t = term.lower()
+        if re.fullmatch(r"[a-z0-9][a-z0-9 .+\-]*", t):
+            ok = en_word_hit(low, t)
+        else:
+            ok = t in low
+        if ok and term not in out:
+            out.append(term)
+    return out
+
+
+def _rel_join(terms, limit=5):
+    seen, out = set(), []
+    for t in terms:
+        if t not in seen:
+            seen.add(t)
+            out.append(t)
+    return "、".join(out[:limit])
+
+
+def relevance_assess(title, summary="", source_id="", board="", lang="zh"):
+    """机器人/具身主线相关性闸门。
+
+    返回 (是否保留, 说明字典)。说明字典含 score / why / flags / segment，
+    会随条目写入 data.json，页面可展示“为什么判为相关”。
+    """
+    title = (title or "").strip()
+    summary = (summary or "").strip()
+    if not title:
+        return False, {"score": 0, "why": ["标题为空"], "flags": ["空标题"], "segment": "其他"}
+
+    why, flags = [], []
+    strong_t = _rel_terms(title, RELEVANCE_STRONG_ZH + RELEVANCE_STRONG_EN)
+    emb_t = _rel_terms(title, RELEVANCE_EMBODIED)
+    core_t = _rel_terms(title, RELEVANCE_CORE)
+    native_t = _rel_terms(title, RELEVANCE_NATIVE_COMPANIES)
+    big_t = _rel_terms(title, RELEVANCE_BIGTECH)
+    weak_t = _rel_terms(title, RELEVANCE_WEAK)
+    policy_t = _rel_terms(title, RELEVANCE_POLICY)
+
+    # 综合早报/多主题：机器人只是其中一段时整条挡掉，避免手机定价借“机械臂”混入
+    if RELEVANCE_DIGEST_RE.search(title):
+        segs = [p.strip() for p in RELEVANCE_DIGEST_SPLIT.split(title) if len(p.strip()) >= 4]
+        if len(segs) >= 2:
+            robot_segs = [p for p in segs
+                          if _rel_terms(p, RELEVANCE_STRONG_ZH + RELEVANCE_STRONG_EN
+                                        + RELEVANCE_EMBODIED + RELEVANCE_CORE
+                                        + RELEVANCE_NATIVE_COMPANIES)]
+            bad_segs = [p for p in segs
+                        if p not in robot_segs
+                        and _rel_terms(p, RELEVANCE_NEG_CONSUMER
+                                       + RELEVANCE_NEG_AUTO + RELEVANCE_NEG_CHIP)]
+            ratio = len(robot_segs) / len(segs)
+            if ratio < 0.6 or bad_segs:
+                detail = f"综合早报/多主题：机器人仅 {len(robot_segs)}/{len(segs)} 段"
+                if bad_segs:
+                    detail += "，夹带消费电子/汽车/芯片等非机器人内容"
+                return False, {"score": 0, "why": [detail], "flags": ["综合早报"],
+                               "segment": classify_news_segment(title, summary)}
+            flags.append("综合早报")
+            why.append(f"综合条目：机器人主题 {len(robot_segs)}/{len(segs)} 段")
+
+    score = 0
+    if strong_t:
+        score += 6
+        why.append("标题命中：" + _rel_join(strong_t))
+    elif emb_t:
+        score += 5
+        why.append("标题命中具身智能：" + _rel_join(emb_t))
+    elif core_t:
+        score += 5
+        why.append("标题命中核心零部件：" + _rel_join(core_t))
+
+    if native_t:
+        score += 4
+        why.append("标题点名机器人公司：" + _rel_join(native_t))
+    elif big_t:
+        score += 1
+        flags.append("大厂背景")
+
+    if weak_t and not (strong_t or emb_t or core_t):
+        score += 1
+        why.append("标题含泛科技词：" + _rel_join(weak_t, 3))
+
+    # 大厂官方博客是泛科技源：标题必须直接讲机器人/具身，不能只靠摘要带一句
+    if board == "bigtech" and not (strong_t or emb_t or core_t or native_t):
+        return False, {"score": score,
+                       "why": ["大厂源标题未直接讲机器人/具身智能"],
+                       "flags": ["大厂泛科技"], "segment": classify_news_segment(title, summary)}
+
+    # 摘要补强：标题没点名，但摘要明确是机器人本体/核心零部件/具身智能
+    summary_hits = _rel_terms(summary, RELEVANCE_STRONG_ZH + RELEVANCE_STRONG_EN
+                              + RELEVANCE_EMBODIED + RELEVANCE_CORE)
+    if summary_hits and score < 5:
+        score += 3
+        why.append("摘要命中：" + _rel_join(summary_hits))
+    if policy_t and summary_hits and score < 5:
+        score += 2
+        why.append("政策/资本 + 机器人主体")
+
+    neg_t = _rel_terms(title, RELEVANCE_NEG_CONSUMER + RELEVANCE_NEG_AUTO + RELEVANCE_NEG_CHIP)
+    if neg_t and not (strong_t or emb_t or core_t):
+        return False, {"score": score,
+                       "why": ["非机器人主题：" + _rel_join(neg_t)],
+                       "flags": ["消费电子/汽车/芯片"], "segment": classify_news_segment(title, summary)}
+    if neg_t:
+        flags.append("含非机器人词但机器人主体明确")
+
+    segment = classify_news_segment(title, summary)
+    if score < 3:
+        return False, {"score": score,
+                       "why": why or ["未命中机器人、具身智能或核心零部件"],
+                       "flags": flags, "segment": segment}
+    why.append("环节：" + segment)
+    return True, {"score": score, "why": why[:6], "flags": flags, "segment": segment}
 
 
 def fresh_hours(published, now):
@@ -2252,6 +2456,9 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                         or is_robot_strong(title, "zh")
                         or is_robot_strong(summary, "zh")):
                     return False
+                rel_ok, rel = relevance_assess(title, summary, sid, "domestic", "zh")
+                if not rel_ok:
+                    return False
                 url_key = re.sub(r"[#?].*$", "", link).rstrip("/")
                 tkey = norm_title(title)[:28]
                 if url_key in seen_urls or (tkey and tkey in seen_titles):
@@ -2273,6 +2480,7 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                     "lang": "zh",
                     "companies": [],
                     "segment": classify_news_segment(title, summary),
+                    "relevance": rel,
                     "is_placeholder": False,
                 })
                 status["count"] += 1
@@ -2804,6 +3012,9 @@ def fetch_custom_direct_articles(direct_articles, now, seen_urls, seen_titles):
         nt = norm_title(title)
         if nt in seen_titles:
             continue
+        rel_ok, rel = relevance_assess(title, summary, "custom-article", it["board"], it["lang"])
+        if not rel_ok:
+            continue
         seen_urls.add(url)
         seen_titles.add(nt)
         out.append({
@@ -2820,6 +3031,7 @@ def fetch_custom_direct_articles(direct_articles, now, seen_urls, seen_titles):
             "published_label": now.strftime("%m-%d %H:%M"),
             "links": [{"title": title, "url": url, "source": it["name"]}],
             "related": 1,
+            "relevance": rel,
         })
     return out
 
@@ -2829,7 +3041,7 @@ def collect(verbose=True):
     horizon = now - timedelta(days=60)
     records, report, seen_urls, seen_titles = [], [], set(), set()
     # 大厂通道口径统计：进入判定的条数 / 判定为非机器人被剔除 / 机器人相关但不属大厂被分流
-    stats = {"bt_raw": 0, "bt_dropped": 0, "bt_demoted": 0}
+    stats = {"bt_raw": 0, "bt_dropped": 0, "bt_demoted": 0, "rel_dropped": 0}
 
     custom_channels, custom_articles = load_custom_sources()
     all_sources = list(SOURCES) + custom_channels
@@ -2916,6 +3128,13 @@ def collect(verbose=True):
                     stats["bt_dropped"] += 1
                 continue
 
+            # 统一相关性闸门：泛科技源按条目过滤，避免手机/汽车/芯片新闻混入
+            rel_ok, rel = relevance_assess(title, ent["summary_raw"], src["id"],
+                                           src["board"], src["lang"])
+            if not rel_ok:
+                stats["rel_dropped"] += 1
+                continue
+
             url_key = re.sub(r"[#?].*$", "", link).rstrip("/")
             tkey = norm_title(title)[:28]
             if url_key in seen_urls or (tkey and tkey in seen_titles):
@@ -2982,6 +3201,7 @@ def collect(verbose=True):
                 "lang": lang,
                 "companies": (bt_title or bt_all)[:2],
                 "segment": classify_news_segment(title, summary),
+                "relevance": rel,
                 "is_placeholder": False,
             }
             if is_site:
@@ -3413,6 +3633,7 @@ def run_round(args, cfg, daily=False):
     records, report, now, stats, wechat_meta, article_meta = collect()
     print(f"      原始命中 {len(records)} 条；大厂通道进入判定 {stats['bt_raw']} 条，"
           f"判定非机器人剔除 {stats['bt_dropped']} 条，"
+          f"相关性闸门再剔除 {stats['rel_dropped']} 条，"
           f"机器人相关但不属大厂分流 {stats['bt_demoted']} 条", flush=True)
 
     for rec in records:

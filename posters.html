@@ -5,53 +5,71 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>科技画报 · 机器人产业研究 · 国联民生证券研究所 · 汽车组</title>
 <style>
-:root{--ink:#0d1b2a;--navy:#123a63;--blue:#0a66c2;--cyan:#00a3c4;--red:#d93a2b;--bg:#f4f8fc;--line:#dfe9f4;--ink2:#53657a;--ink3:#8796a8;--font:"Microsoft YaHei","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Helvetica Neue",Arial,sans-serif}
+:root{--ink:#0d1b2a;--navy:#123a63;--blue:#0a66c2;--bg:#eef3f9;--line:#dfe9f4;--ink2:#53657a;--ink3:#8796a8;--font:"Microsoft YaHei","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;font-family:var(--font)!important}
-body{margin:0;background:var(--bg);color:var(--ink)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{text-decoration:none;color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+button,select{font:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 .top{background:linear-gradient(135deg,#081728,#0f2f52 62%,#123a63);color:#fff;position:relative;overflow:hidden}
 .top:after{content:"";position:absolute;right:-140px;top:-180px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(0,163,196,.3),transparent 65%)}
-.top .wrap{position:relative;z-index:1;padding:24px 24px 26px}
+.top .wrap{position:relative;z-index:1;padding:22px 20px 20px}
 .brand{font-size:12px;letter-spacing:.1em;color:#b9d3ec}
-.head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:12px}
-h1{margin:0;font-size:30px;letter-spacing:.03em}
-.sub{margin-top:7px;font-size:13px;color:#c7dcf0}
-.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:8px;padding:8px 12px;font-size:12.5px;cursor:pointer}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px}
+h1{margin:0;font-size:28px;letter-spacing:.03em}
+.sub{margin-top:6px;font-size:12.5px;color:#c7dcf0;line-height:1.6}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:8px;padding:8px 12px;font-size:12.5px;cursor:pointer;white-space:nowrap}
 .btn:hover{background:rgba(255,255,255,.16)}
 .btn.solid{background:#fff;color:#123a63;border-color:#fff;font-weight:600}
-main{padding:24px 0 38px}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.readbar{position:sticky;top:0;z-index:40;background:rgba(244,248,252,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.readbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
 .tabs{display:flex;gap:6px}
-.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
+.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;padding:7px 12px;font-size:12.5px;cursor:pointer}
 .tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
-select{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--ink)}
-.layout{display:grid;grid-template-columns:1.5fr .8fr;gap:16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(18,58,99,.06)}
-.cover{padding:14px}
-.cover img{width:100%;display:block;border-radius:8px;background:#f7fbff}
-.caption{padding:10px 4px 2px;font-size:12px;color:var(--ink3);display:flex;justify-content:space-between;gap:8px}
-.side{padding:16px}
-.side h3{margin:0 0 4px;font-size:14px}
-.side p{margin:0 0 12px;font-size:12px;line-height:1.7;color:var(--ink2)}
-.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.thumb{cursor:pointer;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fbfdff;transition:border-color .15s,transform .15s}
-.thumb:hover{border-color:var(--blue);transform:translateY(-1px)}
-.thumb img{width:100%;display:block}
-.thumb span{display:block;padding:7px 8px;font-size:11px;color:var(--ink2);line-height:1.4}
-.meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+select{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--ink);max-width:240px}
+.progress{font-size:12px;color:var(--ink3);min-width:44px;text-align:center}
+main{padding:18px 0 40px}
+.intro{padding:16px 18px;margin-bottom:12px}
+.intro h2{margin:0 0 6px;font-size:16px}
+.intro p{margin:0;font-size:12.5px;line-height:1.75;color:var(--ink2)}
+.meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
 .chip{background:#eef4fb;color:var(--navy);border-radius:999px;padding:5px 10px;font-size:11.5px}
-.pager{display:flex;gap:8px;margin-top:14px}
-.pager button{flex:1;border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px;font-size:12.5px;cursor:pointer;color:var(--navy)}
-.pager button:disabled{opacity:.4;cursor:not-allowed}
-.note{margin-top:14px;font-size:11.5px;color:var(--ink3);line-height:1.8}
-.light{position:fixed;inset:0;background:rgba(5,14,26,.9);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(18,58,99,.06)}
+.reader{overflow:hidden}
+.page{margin:0;border-top:1px solid var(--line);scroll-margin-top:78px}
+.page:first-child{border-top:0}
+.page-img{display:block;width:100%;background:#f7fbff;cursor:zoom-in;position:relative}
+.page-img img{width:100%;display:block;height:auto}
+.page-img.bad img{display:none}
+.page-img.bad:after{content:"这一页图片加载失败，请刷新或检查 posters/ 文件";display:block;padding:60px 16px;text-align:center;color:#a52d20;font-size:13px;background:#fdeeec}
+.page-cap{display:flex;align-items:center;gap:10px;padding:10px 14px 12px;font-size:12.5px;color:var(--ink2)}
+.page-cap .pn{color:var(--blue);font-weight:700;letter-spacing:.05em;white-space:nowrap}
+.page-cap .pt{flex:1;min-width:0;line-height:1.5}
+.page-cap .save{border:1px solid var(--line);background:#fbfdff;color:var(--navy);border-radius:7px;padding:6px 10px;font-size:12px;cursor:pointer;white-space:nowrap}
+.page-cap .save:hover{background:#eef4fb;border-color:#c7def5}
+.empty{padding:60px 20px;text-align:center;color:var(--ink3);font-size:13px}
+.note{margin-top:12px;font-size:11.5px;color:var(--ink3);line-height:1.8}
+.light{position:fixed;inset:0;background:rgba(5,14,26,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
 .light.on{display:flex}
-.light img{max-width:94vw;max-height:88vh;border-radius:6px}
-.light .x{position:fixed;right:22px;top:16px;color:#fff;font-size:34px;cursor:pointer;line-height:1}
-.light .dl{position:fixed;right:22px;bottom:20px;color:#fff;border:1px solid rgba(255,255,255,.4);padding:8px 12px;border-radius:6px;font-size:12px}
-footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);font-size:11.5px;line-height:1.8}
-@media(max-width:860px){.layout{grid-template-columns:1fr}.thumbs{grid-template-columns:1fr 1fr}h1{font-size:25px}}
+.light img{max-width:96vw;max-height:88vh;border-radius:6px;background:#fff}
+.light .x{position:fixed;right:20px;top:12px;color:#fff;font-size:34px;cursor:pointer;line-height:1}
+.light .dl{position:fixed;right:18px;bottom:18px;color:#fff;border:1px solid rgba(255,255,255,.45);padding:8px 12px;border-radius:6px;font-size:12px;background:rgba(0,0,0,.25)}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);font-size:11.5px;line-height:1.8;background:#fff}
+@media(max-width:720px){
+  h1{font-size:24px}
+  .wrap{padding-left:12px;padding-right:12px}
+  .readbar .wrap{padding-top:8px;padding-bottom:8px;gap:7px}
+  .tabs{width:100%}
+  .tab{flex:1;text-align:center;padding:7px 6px}
+  .controls{width:100%;justify-content:space-between}
+  select{flex:1;max-width:none;min-width:0}
+  .page-cap{flex-wrap:wrap;gap:6px;padding:9px 10px 11px}
+  .page-cap .pt{flex:1 1 100%;order:2}
+  .page-cap .save{margin-left:auto}
+  .reader{border-radius:9px}
+}
 </style>
 </head>
 <body>
@@ -59,85 +77,138 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);fo
   <div class="wrap">
     <div class="brand">国联民生证券研究所 · 汽车组 · 机器人产业研究</div>
     <div class="head">
-      <div><h1>科技画报</h1><div class="sub">五页一套 · 封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射</div></div>
+      <div><h1>科技画报</h1><div class="sub">五页一套连续阅读 · 封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射</div></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <a class="btn" href="index.html">← 返回周报</a>
-        <button class="btn solid" id="btnSave" type="button">保存当前封面</button>
+        <button class="btn solid" id="btnSave" type="button">保存当前页</button>
       </div>
     </div>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="bar">
+<div class="readbar">
+  <div class="wrap">
     <div class="tabs">
       <button class="tab on" data-kind="daily" type="button">每日科技画报</button>
       <button class="tab" data-kind="weekly" type="button">每周科技画报</button>
     </div>
-    <select id="sel" aria-label="选择期数"></select>
-  </div>
-
-  <div class="layout">
-    <div class="card cover">
-      <img id="mainImg" alt="科技画报封面">
-      <div class="caption"><span id="capLeft">—</span><span id="capRight">—</span></div>
+    <div class="controls">
+      <select id="sel" aria-label="选择期数"></select>
+      <span class="progress" id="progress">0 / 0</span>
     </div>
-    <aside class="card side">
-      <h3 id="sideTitle">本期看点</h3>
-      <p id="sideSummary">—</p>
-      <div class="thumbs" id="thumbs"></div>
-      <div class="meta" id="meta"></div>
-      <div class="pager"><button id="prev" type="button">← 上一期</button><button id="next" type="button">下一期 →</button></div>
-      <div class="note">共五页：封面、公司动态与场景、技术进展与供应链、政策标准与资本市场、产业映射与公司。点击任意图片查看大图，右键或长按可保存。<br>画报使用当日/当周真实归档数据生成；来源与日期随页标注。</div>
-    </aside>
   </div>
+</div>
+
+<main class="wrap">
+  <section class="card intro" id="intro">
+    <h2 id="introTitle">本期画报</h2>
+    <p id="introSummary">—</p>
+    <div class="meta" id="meta"></div>
+  </section>
+
+  <section class="card reader" id="reader" aria-label="画报连续阅读区"></section>
+  <div class="note">从上往下滚动即可连续阅读五页；点任意一页查看大图，每页右下角可单独保存图片。画报使用当日/当周真实归档数据生成，来源与日期随页标注。</div>
 </main>
 
 <footer><div class="wrap">数据来自公开新闻、公司/机构官网与公众号白名单；抓取覆盖有限，不保证信息完整。内容仅供研究参考，不构成投资建议。</div></footer>
 
-<div class="light" id="light"><span class="x" id="lightX">×</span><img id="lightImg" alt="大图"><a class="dl" id="lightDl" download>下载原图</a></div>
+<div class="light" id="light" role="dialog" aria-label="查看大图"><span class="x" id="lightX" aria-label="关闭">×</span><img id="lightImg" alt="画报大图"><a class="dl" id="lightDl" download>下载原图</a></div>
 <script src="posters/manifest.js"></script>
 <script>
 (function(){
 "use strict";
 var M=window.ROBOT_POSTERS||{daily:[],weekly:[]};
 var $=function(id){return document.getElementById(id);};
-var state={kind:"daily",idx:0};
+var state={kind:"daily",idx:0,active:0};
 var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
 function list(){return (M[state.kind]||[]).slice();}
 function current(){var a=list();return a[state.idx]||null;}
 function url(f){return "posters/"+f;}
+function pageLabel(x,i){return x.title||("第 "+(i+1)+" 页");}
 function render(){
   var a=list(), it=current();
   document.querySelectorAll(".tab").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-kind")===state.kind);});
   $("sel").innerHTML=a.map(function(x,i){return '<option value="'+i+'" '+(i===state.idx?"selected":"")+'>'+esc(x.label||x.key)+'</option>';}).join("")||'<option>暂无</option>';
-  if(!it){ $("mainImg").removeAttribute("src"); $("capLeft").textContent="暂无画报"; $("capRight").textContent=""; $("thumbs").innerHTML=""; return; }
+  if(!it){
+    $("introTitle").textContent="暂无画报";
+    $("introSummary").textContent="这一期还没有生成画报，请稍后再来。";
+    $("meta").innerHTML="";
+    $("reader").innerHTML='<div class="empty">暂无画报</div>';
+    $("progress").textContent="0 / 0";
+    return;
+  }
   var imgs=it.images||[];
-  $("mainImg").src=url((imgs[0]||{}).file||"");
-  $("mainImg").dataset.file=(imgs[0]||{}).file||"";
-  $("capLeft").textContent=it.label||it.key||"";
-  $("capRight").textContent=(state.kind==="daily"?"每日版":"每周版")+" · 五页一套";
-  $("sideTitle").textContent=state.kind==="daily"?"当日看点":"本周看点";
-  $("sideSummary").textContent=it.summary||"—";
-  $("thumbs").innerHTML=imgs.map(function(x,i){
-    return '<div class="thumb" data-i="'+i+'"><img loading="lazy" src="'+esc(url(x.file))+'" alt="'+esc(x.title||"")+'"><span>'+esc(x.title||"")+'</span></div>';
-  }).join("");
-  $("thumbs").querySelectorAll("[data-i]").forEach(function(el){el.onclick=function(){openLight(imgs[Number(el.getAttribute("data-i"))].file);};});
-  $("meta").innerHTML='<span class="chip">'+esc(it.range||it.date||"")+'</span><span class="chip">'+(imgs.length)+' 页</span><span class="chip">真实归档</span>';
-  $("prev").disabled=state.idx>=a.length-1;
-  $("next").disabled=state.idx<=0;
+  $("introTitle").textContent=it.label||it.key||"本期画报";
+  $("introSummary").textContent=it.summary||"五页一套：封面、公司动态与场景、技术进展与供应链、政策标准与资本市场、产业映射与公司。";
+  $("meta").innerHTML='<span class="chip">'+esc(it.range||it.date||"")+'</span><span class="chip">'+imgs.length+' 页</span><span class="chip">真实归档</span>';
+  $("reader").innerHTML=imgs.map(function(x,i){
+    return '<figure class="page" id="page-'+i+'" data-i="'+i+'">'
+      +'<div class="page-img" data-file="'+esc(x.file||"")+'" role="button" tabindex="0" aria-label="查看第 '+(i+1)+' 页大图">'
+      +'<img '+(i===0?'':'loading="lazy"')+' decoding="async" src="'+esc(url(x.file))+'" alt="'+esc(pageLabel(x,i))+'">'
+      +'</div>'
+      +'<figcaption class="page-cap"><span class="pn">'+String(i+1).padStart(2,"0")+' / '+String(imgs.length).padStart(2,"0")+'</span>'
+      +'<span class="pt">'+esc(pageLabel(x,i))+'</span>'
+      +'<button class="save" type="button" data-file="'+esc(x.file||"")+'">保存本页</button></figcaption>'
+      +'</figure>';
+  }).join("")||'<div class="empty">这一期没有图片</div>';
+
+  $("reader").querySelectorAll(".page-img").forEach(function(el){
+    var f=el.getAttribute("data-file");
+    el.onclick=function(){openLight(f);};
+    el.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();openLight(f);}};
+    var img=el.querySelector("img");
+    img.onerror=function(){el.classList.add("bad");};
+  });
+  $("reader").querySelectorAll(".save").forEach(function(b){
+    b.onclick=function(e){e.stopPropagation();download(b.getAttribute("data-file"));};
+  });
+  state.active=0;
+  updateActive(0);
 }
-function openLight(f){ if(!f)return; $("lightImg").src=url(f); $("lightDl").href=url(f); $("lightDl").download=f.split("/").pop(); $("light").classList.add("on"); }
+function updateActive(i){
+  state.active=i;
+  $("progress").textContent=(i+1)+" / "+Math.max(1,(current()&&current().images||[]).length);
+}
+function download(f){
+  if(!f)return;
+  var a=document.createElement("a");
+  a.href=url(f);a.download=f.split("/").pop();document.body.appendChild(a);a.click();a.remove();
+}
+function openLight(f){
+  if(!f)return;
+  $("lightImg").src=url(f);
+  $("lightDl").href=url(f);
+  $("lightDl").download=f.split("/").pop();
+  $("light").classList.add("on");
+}
 function closeLight(){ $("light").classList.remove("on"); }
-document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){var k=b.getAttribute("data-kind");if(k===state.kind)return;state.kind=k;state.idx=0;render();};});
-$("sel").onchange=function(){state.idx=Number(this.value)||0;render();};
-$("prev").onclick=function(){if(state.idx<list().length-1){state.idx++;render();}};
-$("next").onclick=function(){if(state.idx>0){state.idx--;render();}};
-$("mainImg").onclick=function(){openLight(this.dataset.file);};
-$("btnSave").onclick=function(){openLight($("mainImg").dataset.file);};
+function scrollToReader(){
+  var y=$("reader").getBoundingClientRect().top+window.pageYOffset-70;
+  window.scrollTo({top:Math.max(0,y),behavior:"smooth"});
+}
+document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){
+  var k=b.getAttribute("data-kind");if(k===state.kind)return;
+  state.kind=k;state.idx=0;render();scrollToReader();
+};});
+$("sel").onchange=function(){state.idx=Number(this.value)||0;render();scrollToReader();};
+$("btnSave").onclick=function(){var it=current();if(it&&it.images&&it.images[state.active])download(it.images[state.active].file);};
 $("lightX").onclick=closeLight;
 $("light").onclick=function(e){if(e.target===$("light"))closeLight();};
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLight();});
+function activeFromScroll(){
+  var ps=$("reader").querySelectorAll(".page");
+  if(!ps.length)return;
+  var line=window.pageYOffset+window.innerHeight*0.42, idx=0;
+  ps.forEach(function(p,i){
+    var top=p.getBoundingClientRect().top+window.pageYOffset;
+    if(top<=line)idx=i;
+  });
+  updateActive(idx);
+}
+var oldRender=render;
+render=function(){oldRender();setTimeout(activeFromScroll,80);};
+window.addEventListener("scroll",activeFromScroll,{passive:true});
+window.addEventListener("resize",activeFromScroll);
 render();
 })();
 </script>

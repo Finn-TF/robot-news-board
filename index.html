@@ -83,6 +83,8 @@ main{padding:26px 0 40px}
 .news-detail{display:none;margin:10px 0 2px 0;padding:12px 14px;background:#f8fbff;border-left:3px solid var(--blue);border-radius:0 8px 8px 0;font-size:13px;line-height:1.75;color:var(--ink2)}
 .news.open .news-detail{display:block}
 .news-detail a{color:var(--blue);font-size:12px}
+.news-detail .rel{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12px;color:var(--ink3);line-height:1.7}
+.news-detail .rel b{color:var(--navy);font-weight:600}
 .more{display:block;width:100%;margin-top:12px;border:1px dashed var(--line);background:#fff;color:var(--navy);border-radius:8px;padding:10px;font-size:12.5px;cursor:pointer}
 .more:hover{background:var(--soft)}
 .deep{margin-top:16px}
@@ -386,6 +388,7 @@ function renderNews(){
         '<span class="arrow">'+(open?"收起 −":"详情 +")+'</span>'+
       '</div>'+
       '<div class="news-detail">'+esc((it.summary||"暂无摘要").replace(/建议结合原文核对细节[。.]?/g,""))+
+        (it.relevance&&(it.relevance.why||[]).length?'<div class="rel"><b>相关性</b> '+esc((it.relevance.why||[]).join("；"))+'</div>':'')+
         '<div style="margin-top:8px"><a href="'+esc(link)+'" target="_blank" rel="noopener">查看原文 ↗</a></div></div>'+
     '</article>';
   }).join("") || '<div style="padding:26px 0;color:var(--ink3);font-size:13px">没有匹配的新闻，试试清空搜索或切换板块。</div>';

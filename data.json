@@ -34,6 +34,15 @@
         "host": "chinanews.com.cn"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -63,6 +72,15 @@
         "host": "tmtpost.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     },
     {
@@ -95,6 +113,16 @@
         "host": "leiphone.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：人形机器人、人形、机器人、双足",
+       "标题点名机器人公司：银河通用",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -126,6 +154,15 @@
         "host": "leiphone.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     },
     {
@@ -155,6 +192,15 @@
         "host": "qbitai.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：灵巧手",
+       "环节：执行器与关节"
+      ],
+      "flags": [],
+      "segment": "执行器与关节"
      }
     },
     {
@@ -184,6 +230,17 @@
         "host": "ifanr.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "本体与整机"
      }
     },
     {
@@ -216,67 +273,15 @@
         "host": "leiphone.com"
        }
       ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
-     "title_original": "",
-     "summary": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元 · 消息称英伟达部分董事希望再次推迟提交季报 · 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-     "summary_original": "",
-     "source": "爱范儿",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
-     "published": "2026-12-09T08:13:05+08:00",
-     "lang": "zh",
-     "companies": [
-      "英伟达"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "2ba5a7e6f822",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "爱范儿",
-        "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
-        "published": "2026-12-09T08:13:05+08:00",
-        "host": "ifanr.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "OpenAI首次公开预训练核心指标",
-     "title_original": "",
-     "summary": "OpenAI首席科学家：行业急需新的统一标尺",
-     "summary_original": "",
-     "source": "公众号·量子位",
-     "via": "量子位",
-     "url": "https://mp.weixin.qq.com/s/pwTOua2ccmqJL2nv47pk_g",
-     "published": "2026-11-23T09:09:20+08:00",
-     "lang": "zh",
-     "companies": [
-      "OpenAI"
-     ],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "7b5532d2736b",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "公众号·量子位",
-        "url": "https://mp.weixin.qq.com/s/pwTOua2ccmqJL2nv47pk_g",
-        "published": "2026-11-23T09:09:20+08:00",
-        "host": "mp.weixin.qq.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：机器人",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     }
    ],
@@ -315,6 +320,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：rover",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
      }
     },
     {
@@ -344,64 +358,15 @@
         "host": "wired.com"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "The next big weight-loss drug is already raising unexpected safety questions",
-     "title_original": "",
-     "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-     "published": "2026-12-10T12:49:17+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "9b5c65cbcf19",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-        "published": "2026-12-10T12:49:17+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-     "title_original": "",
-     "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-     "published": "2026-12-10T09:15:44+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "de0abd844987",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-        "published": "2026-12-10T09:15:44+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     },
     {
@@ -431,6 +396,15 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     },
     {
@@ -460,6 +434,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -489,6 +472,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -541,7 +533,16 @@
        "host": "techcrunch.com"
       }
      ],
-     "related": 2
+     "related": 2,
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
+     }
     },
     {
      "board": "overseas",
@@ -570,35 +571,15 @@
         "host": "robohub.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Boats dock autonomously in unpredictable waters using adaptive algorithms",
-     "title_original": "",
-     "summary": "It's much more challenging for a vehicle to autonomously park in water than on land, especially in rough or crowded conditions. Purdue University engineers have shown that algorithms they developed could help a range of marine vehicles more safely dock autonomously in a constantly changing sea environment.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-boats-dock-autonomously-unpredictable-algorithms.html",
-     "published": "2026-12-09T02:20:04+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "大模型与算法",
-     "is_placeholder": false,
-     "id": "7544b94d6a60",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-boats-dock-autonomously-unpredictable-algorithms.html",
-        "published": "2026-12-09T02:20:04+08:00",
-        "host": "techxplore.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotic",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -628,6 +609,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -657,6 +647,16 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 4,
+      "why": [
+       "标题含泛科技词：ai",
+       "摘要命中：robots",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
      }
     },
     {
@@ -686,6 +686,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
      }
     },
     {
@@ -715,35 +724,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-     "title_original": "",
-     "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-     "published": "2026-12-08T20:30:59+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "399d1cb3cdf7",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-        "published": "2026-12-08T20:30:59+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：drone",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
      }
     },
     {
@@ -773,35 +762,15 @@
         "host": "robohub.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "MIT scientists reveal the hidden death toll of America’s data centers",
-     "title_original": "",
-     "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
-     "published": "2026-12-06T06:38:35+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "bf06c4a0111e",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
-        "published": "2026-12-06T06:38:35+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：iros、robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -831,6 +800,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -860,6 +838,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -889,6 +876,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：执行器与关节"
+      ],
+      "flags": [],
+      "segment": "执行器与关节"
      }
     },
     {
@@ -918,6 +914,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：microrobots",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
      }
     },
     {
@@ -950,6 +955,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -979,6 +993,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotic",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
      }
     },
     {
@@ -1008,6 +1031,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1037,6 +1069,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：humanoid、robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1066,6 +1107,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotic",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1095,6 +1145,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1124,6 +1183,15 @@
         "host": "techxplore.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1153,35 +1221,15 @@
         "host": "techxplore.com"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-     "title_original": "",
-     "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-     "published": "2026-12-02T20:25:20+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "1ccf8efe54ac",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-        "published": "2026-12-02T20:25:20+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1211,6 +1259,15 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1240,64 +1297,15 @@
         "host": "robohub.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "A tiny electronic device that learns like the brain could transform AI",
-     "title_original": "",
-     "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-     "published": "2026-12-01T20:25:47+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "材料与结构件",
-     "is_placeholder": false,
-     "id": "71ee079e0987",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-        "published": "2026-12-01T20:25:47+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-     "title_original": "",
-     "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-     "published": "2026-12-01T08:06:49+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "8abb68e7d421",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-        "published": "2026-12-01T08:06:49+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1327,6 +1335,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1356,6 +1373,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot、robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1385,6 +1411,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：iros、robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1416,35 +1451,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-     "title_original": "",
-     "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-     "published": "2026-11-25T17:30:54+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "02b272d5a57f",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-        "published": "2026-11-25T17:30:54+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
      }
     },
     {
@@ -1474,6 +1489,15 @@
         "host": "amazon.science"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1503,6 +1527,15 @@
         "host": "sciencedaily.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：robots",
+       "环节：材料与结构件"
+      ],
+      "flags": [],
+      "segment": "材料与结构件"
      }
     },
     {
@@ -1532,93 +1565,15 @@
         "host": "robohub.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "Mysterious new viruses reveal a missing link in evolution",
-     "title_original": "",
-     "summary": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden capabilities far beyond simply infecting cells.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
-     "published": "2026-11-23T18:45:53+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "13d96e5778ab",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
-        "published": "2026-11-23T18:45:53+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
-     "title_original": "",
-     "summary": "Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 patients. By revealing subtle patterns that conventional screening misses, the technology could help doctors detect cancer earlier and spare patients unnecessary invasive procedures.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
-     "published": "2026-11-22T11:43:18+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "b1e0d94cf3ec",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
-        "published": "2026-11-22T11:43:18+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI may not work like the human brain after all, scientists discover",
-     "title_original": "",
-     "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn't use, raising important questions about their reliability in neuroscience research.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
-     "published": "2026-11-21T23:24:58+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "大模型与算法",
-     "is_placeholder": false,
-     "id": "c71963e744d1",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
-        "published": "2026-11-21T23:24:58+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1650,6 +1605,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：drone",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1679,6 +1643,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot",
+       "环节：执行器与关节"
+      ],
+      "flags": [],
+      "segment": "执行器与关节"
      }
     },
     {
@@ -1708,35 +1681,15 @@
         "host": "robohub.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "How Toyota is betting on a future beyond cars",
-     "title_original": "",
-     "summary": "Toyota is looking beyond the automotive industry as it places bigger bets on robotics, physical AI, energy, aerospace, and other emerging technologies. Through its venture arm, Woven Capital, the automaker is investing in startups that could help shape what the company looks like decades from now. But as startup valuations climb and competition for promising […]",
-     "summary_original": "",
-     "source": "TechCrunch Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
-     "published": "2026-11-19T05:36:40+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "融资与政策",
-     "is_placeholder": false,
-     "id": "23de88695046",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechCrunch Robotics",
-        "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
-        "published": "2026-11-19T05:36:40+08:00",
-        "host": "techcrunch.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：exosuit",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
      }
     },
     {
@@ -1766,6 +1719,15 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
      }
     },
     {
@@ -1795,6 +1757,15 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
      }
     },
     {
@@ -1824,6 +1795,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robot、robots",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     },
     {
@@ -1855,6 +1835,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robots",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
      }
     },
     {
@@ -1884,6 +1873,15 @@
         "host": "robohub.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：iros",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1916,6 +1914,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -1945,64 +1952,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI discovers a hidden heart signal that could predict sudden death",
-     "title_original": "",
-     "summary": "Scientists have uncovered a hidden warning sign in routine heart scans that could predict sudden cardiac death before it strikes. The AI-powered discovery outperformed conventional screening methods, potentially revealing thousands of people at risk of a fatal heart malfunction that doctors might otherwise miss.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
-     "published": "2026-11-15T09:05:10+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "其他",
-     "is_placeholder": false,
-     "id": "04256a4b6658",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
-        "published": "2026-11-15T09:05:10+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "AI supercharges laser physics with a stunning 250x speed boost",
-     "title_original": "",
-     "summary": "Researchers at Stanford, UCLA, and SLAC have developed an AI system that simulates complex laser interactions thousands of times faster than conventional methods. The breakthrough allows scientists to predict how laser pulses behave inside special crystals in just milliseconds, without sacrificing much accuracy. This could dramatically improve the precision and efficiency of powerful X-ray lasers used in cutting-edge scientific research.",
-     "summary_original": "",
-     "source": "ScienceDaily Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261111005913.htm",
-     "published": "2026-11-14T07:41:08+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "感知与传感器",
-     "is_placeholder": false,
-     "id": "5a900f656abe",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "ScienceDaily Robotics",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261111005913.htm",
-        "published": "2026-11-14T07:41:08+08:00",
-        "host": "sciencedaily.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：drone",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
      }
     },
     {
@@ -2034,6 +1992,15 @@
         "host": "spectrum.ieee.org"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：rover",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     }
    ],
@@ -2074,6 +2041,16 @@
         "host": "chinanews.com.cn"
        }
       ]
+     },
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：机器人",
+       "标题点名机器人公司：宇树",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
      }
     },
     {
@@ -2105,130 +2082,15 @@
         "host": "ithome.com"
        }
       ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-     "title_original": "",
-     "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
-     "summary_original": "",
-     "source": "NVIDIA Blog",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-     "published": "2026-12-08T07:05:46+08:00",
-     "lang": "en",
-     "companies": [
-      "英伟达"
-     ],
-     "segment": "感知与传感器",
-     "is_placeholder": false,
-     "id": "2c71cf7febac",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-        "published": "2026-12-08T07:05:46+08:00",
-        "host": "blogs.nvidia.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-     "title_original": "",
-     "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-     "summary_original": "",
-     "source": "NVIDIA Blog",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-     "published": "2026-12-04T07:41:53+08:00",
-     "lang": "en",
-     "companies": [
-      "英伟达"
-     ],
-     "segment": "大模型与算法",
-     "is_placeholder": false,
-     "id": "d9f25532ee93",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-        "published": "2026-12-04T07:41:53+08:00",
-        "host": "blogs.nvidia.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-     "title_original": "",
-     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-     "summary_original": "",
-     "source": "NVIDIA Blog",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-     "published": "2026-12-02T09:19:00+08:00",
-     "lang": "en",
-     "companies": [
-      "英伟达"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "d4fe47d9055f",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-        "published": "2026-12-02T09:19:00+08:00",
-        "host": "blogs.nvidia.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-     "title_original": "",
-     "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-     "summary_original": "",
-     "source": "NVIDIA Blog",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-     "published": "2026-12-01T18:00:26+08:00",
-     "lang": "en",
-     "companies": [
-      "英伟达"
-     ],
-     "segment": "本体与整机",
-     "is_placeholder": false,
-     "id": "d72eabdcd7c5",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-        "published": "2026-12-01T18:00:26+08:00",
-        "host": "blogs.nvidia.com"
-       }
-      ]
+     },
+     "relevance": {
+      "score": 4,
+      "why": [
+       "标题点名机器人公司：宇树",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
      }
     },
     {
@@ -2260,6 +2122,17 @@
         "host": "blogs.nvidia.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：robots",
+       "环节：落地应用与场景"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "落地应用与场景"
      }
     },
     {
@@ -2291,6 +2164,15 @@
         "host": "deepmind.google"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
      }
     },
     {
@@ -2322,6 +2204,15 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：humanoid、robot",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     },
     {
@@ -2353,6 +2244,17 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：robots",
+       "环节：感知与传感器"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "感知与传感器"
      }
     },
     {
@@ -2384,6 +2286,17 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：optimus、robot",
+       "环节：感知与传感器"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "感知与传感器"
      }
     },
     {
@@ -2415,6 +2328,17 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：physical ai",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "本体与整机"
      }
     },
     {
@@ -2446,6 +2370,17 @@
         "host": "techcrunch.com"
        }
       ]
+     },
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：robotics",
+       "环节：执行器与关节"
+      ],
+      "flags": [
+       "大厂背景"
+      ],
+      "segment": "执行器与关节"
      }
     },
     {
@@ -2475,6 +2410,15 @@
         "host": "deepmind.google"
        }
       ]
+     },
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
      }
     }
    ],
@@ -4488,7 +4432,7 @@
   "issue_no": 11,
   "date": "2026-12-10",
   "date_label": "2026年12月10日 周四",
-  "team": "国联民生研究所汽车组",
+  "team": "国联民生证券研究所 · 汽车组",
   "mode": "rule",
   "generated_at": "2026-12-10T23:37:57.284542+08:00",
   "generated_label": "2026-12-10 23:37",
@@ -4496,8 +4440,8 @@
    "days": 3,
    "from": "2026-12-07 23:37",
    "to": "2026-12-10 23:37",
-   "count": 28,
-   "today": 14
+   "count": 21,
+   "today": 11
   },
   "mainline": "近三日机器人板块主线在「Reflection Robotics launches with new mo…」，整体偏利好，软件/具身智能、减速器环节进展较集中，后续看量产与订单兑现。",
   "key_changes": [
@@ -4558,6 +4502,24 @@
    },
    {
     "date": "2026-12-10",
+    "text": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+    "level": "single",
+    "count": 1,
+    "companies": [
+     "英伟达"
+    ],
+    "links": [
+     {
+      "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+      "url": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
+      "source": "雷峰网",
+      "published": "2026-12-10T15:37:00+08:00",
+      "host": "leiphone.com"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
     "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
     "level": "single",
     "count": 1,
@@ -4568,29 +4530,6 @@
       "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "source": "TechCrunch Robotics",
       "published": "2026-12-10T05:17:22+08:00",
-      "host": "techcrunch.com"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
-    "level": "cross",
-    "count": 2,
-    "companies": [],
-    "links": [
-     {
-      "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
-      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
-      "source": "SiliconANGLE AI",
-      "published": "2026-12-10T01:40:23+08:00",
-      "host": "siliconangle.com"
-     },
-     {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "source": "TechCrunch Robotics",
-      "published": "2026-12-09T20:00:00+08:00",
       "host": "techcrunch.com"
      }
     ]
@@ -4678,22 +4617,15 @@
     "count": 2,
     "companies": [],
     "board": "overseas",
-    "published": "2026-12-10T01:40:23+08:00",
+    "published": "2026-12-09T20:00:00+08:00",
     "detail": "",
     "links": [
      {
       "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
       "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
       "source": "SiliconANGLE AI",
-      "published": "2026-12-10T01:40:23+08:00",
-      "host": "siliconangle.com"
-     },
-     {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "source": "TechCrunch Robotics",
       "published": "2026-12-09T20:00:00+08:00",
-      "host": "techcrunch.com"
+      "host": "siliconangle.com"
      }
     ]
    },
@@ -4721,30 +4653,8 @@
     ]
    },
    {
-    "event": "曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
-    "impact": "新品或新模型发布带来产品力对比窗口，关注性能参数与商业化落地进度。",
-    "impact_mode": "rule",
-    "level": "single",
-    "count": 1,
-    "companies": [
-     "英伟达"
-    ],
-    "board": "domestic",
-    "published": "2026-12-09T08:13:05+08:00",
-    "detail": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元 · 消息称英伟达部分董事希望再次推迟提交季报 · 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "links": [
-     {
-      "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
-      "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "published": "2026-12-09T08:13:05+08:00",
-      "host": "ifanr.com"
-     }
-    ]
-   },
-   {
     "event": "宇树科技王兴兴：机器人未来可能免费提供服务",
-    "impact": "产业动态更新，暂无明确信号，建议结合原文核对细节。",
+    "impact": "产业动态更新，暂未形成明确业绩或订单信号。",
     "impact_mode": "rule",
     "level": "single",
     "count": 1,
@@ -4766,7 +4676,7 @@
    },
    {
     "event": "36 岁的宇树王兴兴当选浙江省科协副主席",
-    "impact": "产业动态更新，暂无明确信号，建议结合原文核对细节。",
+    "impact": "产业动态更新，暂未形成明确业绩或订单信号。",
     "impact_mode": "rule",
     "level": "single",
     "count": 1,
@@ -4785,18 +4695,29 @@
       "host": "ithome.com"
      }
     ]
+   },
+   {
+    "event": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "impact": "新品或新模型发布带来产品力对比窗口，关注性能参数与商业化落地进度。",
+    "impact_mode": "rule",
+    "level": "single",
+    "count": 1,
+    "companies": [],
+    "board": "overseas",
+    "published": "2026-12-10T05:17:22+08:00",
+    "detail": "",
+    "links": [
+     {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch Robotics",
+      "published": "2026-12-10T05:17:22+08:00",
+      "host": "techcrunch.com"
+     }
+    ]
    }
   ],
   "signals": [
-   {
-    "tag": "新品",
-    "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "level": "single",
-    "count": 1,
-    "published": "2026-12-10T05:17:22+08:00",
-    "source": "TechCrunch Robotics",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-   },
    {
     "tag": "上市/资本化",
     "text": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -4826,24 +4747,24 @@
    }
   ],
   "stats": {
-   "items": 28,
-   "cross": 2,
-   "single": 26,
-   "clusters": 27,
+   "items": 21,
+   "cross": 1,
+   "single": 20,
+   "clusters": 21,
    "candidates": 16,
-   "today": 14,
+   "today": 11,
    "window_days": 3
   },
   "llm": {
-   "enabled": true,
+   "enabled": false,
    "used": false,
    "provider": "deepseek",
    "model": "deepseek-chat",
-   "error": "RuntimeError: 环境变量 DEEPSEEK_API_KEY 为空，未配置 key"
+   "error": ""
   }
  },
  "meta": {
-  "total_items": 82,
+  "total_items": 61,
   "translated": 0,
   "bigtech_filter": {
    "bt_raw": 288,
@@ -4851,8 +4772,8 @@
    "bt_demoted": 1
   },
   "verify": {
-   "cross": 2,
-   "single": 81
+   "cross": 1,
+   "single": 60
   },
   "note": "数据来自公开 RSS、按站点限定的定向检索与公众号白名单；每条含来源与原文链接。日报统计窗口为近 3 天，当日条目置顶。抓取失败的源见 source_report。"
  }

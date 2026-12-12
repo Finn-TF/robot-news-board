@@ -81,7 +81,7 @@ git push -u origin main
 - 每日版：`posters/daily/YYYY-MM-DD/01-cover.png … 05-market.png`，由 `daily.yml` 在 09:00 日报后自动生成。
 - 每周版：`posters/weekly/YYYY-Www/01-cover.png … 05-market.png`，由 `weekly.yml` 每周日生成。
 - 索引：`posters/manifest.json` 与 `posters/manifest.js`，`posters.html` 直接读取。
-- 在线查看：首页右上角「🎨 科技画报」，或直接打开 `/posters.html`。
+- 在线查看：首页右上角「🎨 科技画报」，或直接打开 `/posters.html`；五页按顺序**连续纵向滚动**阅读，点单页看大图，每页可单独保存图片。
 
 ### 字体说明（重要）
 
@@ -129,7 +129,7 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 | 文件 | 作用 |
 |---|---|
 | `index.html` | 机构周报首页：摘要、催化、分板块精炼、折叠详情、手动更新、添加信源 |
-| `posters.html` | 科技画报画廊：每日/每周、五页、往期、大图、下载 |
+| `posters.html` | 科技画报连续阅读页：每日/每周、五页纵向滚动、单页大图、下载 |
 | `make_posters.py` | 五页画报生成器：读取 `data.json` / `archive/`，输出每日/每周与 manifest |
 | `posters/` | 已生成画报（daily / weekly / manifest） |
 | `fetch_news.py` | 抓取 + 候选池 + 日报（规则 / DeepSeek）+ 公众号 + 自定义信源 + 归档 |
@@ -143,6 +143,13 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 | `assets/robot_hero_light.png` | 画报封面主视觉（宇树 H2-X 真实素材） |
 | `deploy_github.sh` / `.ps1` | 一键推送脚本；默认旧地址，迁移时传新地址 |
 | `.github/workflows/` | `fetch.yml` 每 30 分钟、`daily.yml` 每日 9 点+画报、`weekly.yml` 每周日、`deploy.yml` 发布 |
+
+## 相关性口径
+
+- 主线只保留：机器人/人形机器人/具身智能、核心零部件（减速器、丝杠、伺服、传感器、灵巧手、关节模组等）、具身大模型、产业链与政策资本。
+- 泛科技源（爱范儿、IT之家、量子位、NVIDIA Blog 等）**按条目过滤**，不整源剔除；标题必须直接讲机器人/具身，或摘要有明确的机器人主体。
+- 综合早报/多主题条目，机器人主题需占 60% 以上；夹带手机定价、消费电子发布会、纯数码评测、与机器人无关的汽车/芯片内容时整条挡掉。
+- 每条入库记录带 `relevance` 字段（`score` / `why` / `segment` / `flags`），页面「详情」里显示“相关性：标题命中……；环节：……”，可追溯为什么被收录。
 
 ## 已知限制
 
