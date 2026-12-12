@@ -55,6 +55,28 @@
     },
     {
      "board": "domestic",
+     "title": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
+     "title_original": "",
+     "summary": "2026年12月3日，特斯拉在得州召开年度股东大会。马斯克预计公司约80% 的长期价值来自Optimus，目标2027年四季度规模化量产。特斯拉正建设弗里蒙特百万台产线并规划得州千万台设施，配合2027年二季度量产的AI5芯片。马斯克直言量产难度至少是原型设计的10倍，零部件与产线设备均需定制。 现场问答中，Scott Walter指出年产百万台需约1400万个谐波减速器，达全球年产量的6倍，询问",
+     "summary_original": "",
+     "source": "公众号·人形机器人洞察研究",
+     "source_id": "wechat-humanoid-insight",
+     "via": "人形机器人洞察研究",
+     "url": "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ",
+     "published": "2026-12-12T12:11:36+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "减速器与传动",
+     "is_placeholder": false,
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 2
+     }
+    },
+    {
+     "board": "domestic",
      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
      "title_original": "",
      "summary": "王鹤：2028 年将实现具身智能的“ChatGPT 时刻”。 作者丨 邓哲敏 编辑丨 齐铖湧 12 月 9 日，北京，银河通用 2026 全球生态大会。 过去三年，银河通用一直是“大脑优先”，本体方面，G1、S1 都用轮式底盘，硬件直接采购宇树等成熟方案。据公开报道，2025 年银河通用为宇树贡献了超 1800 万元销售额。 然而，这次大会上，这家“轻本体”的公司第一次拿出全尺寸双足人形机器人。",
@@ -98,6 +120,74 @@
       "rank": 2,
       "label": "机器人本体",
       "short": "本体",
+      "tier": 1
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式",
+     "title_original": "",
+     "summary": "机器之心发布 在受控环境里，对精心设计的任务进行长训练达到过拟合的效果的精细流畅实验，并不一定是通往真正的通用的具身智能的正确的道路。 让 GPT、Claude 这样强大的大模型，花 20 分钟去叠一块抹布或者衣服，也有些大材小用了。这就像用成吨的 TNT 去炸开自家后院的门，杀鸡焉用牛刀。 而 VLA 或者 WAM 靠海量的真机数据或第一视角数据去堆泛化能力，又受限于高昂的采集成本与有限的数据多样性，性能上限同样被卡住了。",
+     "summary_original": "",
+     "source": "公众号·机器之心",
+     "source_id": "wechat-jiqizhixin",
+     "via": "机器之心",
+     "url": "https://mp.weixin.qq.com/s/5k6B1vtuELwMsdtP31m1IA",
+     "published": "2026-12-12T22:50:51+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "摘要命中：具身智能、机器人、机械臂、vla、遥操作",
+       "产业相关：具身、机器人、机械臂、算力、gpu",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "DeepSeek再投机器人初创公司；超200亿估值工业具身企业完成股改 | 一周资本大事件",
+     "title_original": "",
+     "summary": "加入高工机器人专业行业群， 加微信： 13590381326 ，出示名片，仅限机器人及智能制造产业链相关企业。 *本文共约 4374 字，阅读完成需 8.5 分钟。 未来机器人完成数亿元D轮融资 12月10日， 山东未来机器人股份有限公司（以下简称“未来机器人”）宣布完成数亿元D轮融资，本轮融资由兖矿资本旗下上海兖矿资产战略领投。 本轮融资将主要用于全电驱动、大深度深海作业装备的研发，工作级ROV等产品的规模化量产，以及国内外市场拓展。",
+     "summary_original": "",
+     "source": "公众号·高工机器人",
+     "source_id": "wechat-gg-robot",
+     "via": "高工机器人",
+     "url": "https://mp.weixin.qq.com/s/G8lo1cvQda9bxo~XRKLnxg",
+     "published": "2026-12-12T22:50:33+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "融资与政策",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人、具身、自动驾驶、智能驾驶、智能制造",
+       "环节：融资与政策"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "融资与政策"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
       "tier": 1
      }
     },
@@ -324,6 +414,40 @@
       "label": "产业链/其他",
       "short": "产业链",
       "tier": 1
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "Sunday机器人CEO万字对谈：具身智能每两年就发明一个新名词",
+     "title_original": "",
+     "summary": "“想创办一家好公司，不一定要在种子轮就融到1亿美元” 12月4日，Sunday Robotics公布了旗下家庭机器人Memo的最新Beta部署进展。 据Sunday披露，目前Memo已经进入20个真实家庭，累计处理1860件衣物，完成121次折叠任务。在数周的测试中，Memo有99.8%的任务时间无需远程操作介入，部署时无需针对新家庭进行额外训练，且整个测试期间没有发生硬件故障。",
+     "summary_original": "",
+     "source": "公众号·高工人形机器人",
+     "source_id": "wechat-gg-humanoid",
+     "via": "高工人形机器人",
+     "url": "https://mp.weixin.qq.com/s/6GdW87bE7rImS3uHbKkjLQ",
+     "published": "2026-12-12T22:50:42+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能、机器人",
+       "产业相关：机器人、具身、自动驾驶、人形、基础设施",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
      }
     }
    ],
@@ -4569,11 +4693,11 @@
    "id": "wechat-gg-robot",
    "name": "公众号·高工机器人",
    "board": "wechat",
-   "url": "https://weixin.sogou.com/weixin?type=2&ie=utf8&s_from=input&query=%E9%AB%98%E5%B7%A5%E6%9C%BA%E5%99%A8%E4%BA%BA",
-   "status": "fail",
-   "count": 0,
-   "raw": 0,
-   "error": "RuntimeError: 搜狗微信触发反爬验证（需人工登录/换 IP）"
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3704286265.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
   },
   {
    "id": "wechat-leiphone",
@@ -4599,11 +4723,11 @@
    "id": "wechat-jiqizhixin",
    "name": "公众号·机器之心",
    "board": "wechat",
-   "url": "https://weixin.sogou.com/weixin?type=2&ie=utf8&s_from=input&query=%E6%9C%BA%E5%99%A8%E4%B9%8B%E5%BF%83",
-   "status": "fail",
-   "count": 0,
-   "raw": 0,
-   "error": "RuntimeError: 搜狗微信触发反爬验证（需人工登录/换 IP）"
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3073282833.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
   },
   {
    "id": "wechat-zhidx",
@@ -4714,6 +4838,28 @@
    "count": 0,
    "raw": 0,
    "error": "认证状态未核验（certified≠已认证），暂不自动抓取"
+  },
+  {
+   "id": "wechat-humanoid-insight",
+   "name": "公众号·人形机器人洞察研究",
+   "board": "wechat",
+   "kind": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3906437959.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 0,
+   "error": "RSS 返回空内容（该公众号尚未采集到文章）；固定链接补收 1 篇"
+  },
+  {
+   "id": "wechat-gg-humanoid",
+   "name": "公众号·高工人形机器人",
+   "board": "wechat",
+   "kind": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3270350103.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
   }
  ],
  "wechat": {
@@ -5051,7 +5197,7 @@
    "days": 3,
    "from": "2026-12-07 23:37",
    "to": "2026-12-10 23:37",
-   "count": 22,
+   "count": 26,
    "today": 11
   },
   "mainline": "近三日机器人板块主线在「苹果的「台灯」机器人明年想进你家」，整体偏利好，软件/具身智能、减速器环节进展较集中，后续看量产与订单兑现。",
@@ -5075,6 +5221,28 @@
       "source": "爱范儿",
       "published": "2026-12-09T18:00:03+08:00",
       "host": "ifanr.com"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
+    "level": "single",
+    "count": 1,
+    "companies": [],
+    "priority": {
+     "rank": 1,
+     "label": "科技大厂",
+     "short": "大厂",
+     "tier": 2
+    },
+    "links": [
+     {
+      "title": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
+      "url": "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ",
+      "source": "公众号·人形机器人洞察研究",
+      "published": "2026-12-12T12:11:36+08:00",
+      "host": "mp.weixin.qq.com"
      }
     ]
    },
@@ -5150,30 +5318,6 @@
       "host": "ithome.com"
      }
     ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-    "level": "single",
-    "count": 1,
-    "companies": [
-     "英伟达"
-    ],
-    "priority": {
-     "rank": 4,
-     "label": "产业链/其他",
-     "short": "产业链",
-     "tier": 0
-    },
-    "links": [
-     {
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source": "NVIDIA Blog",
-      "published": "2026-12-08T07:05:46+08:00",
-      "host": "blogs.nvidia.com"
-     }
-    ]
    }
   ],
   "judgement": {
@@ -5182,13 +5326,19 @@
     {
      "direction": "利好",
      "segment": "软件/具身智能",
-     "logic": "软件/具身智能环节出现积极进展（银河通用 2026 生态大会：发布全尺寸双足人形机器人）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
-     "count": 1
+     "logic": "软件/具身智能环节出现积极进展（银河通用 2026 生态大会：发布全尺寸双足人形机器人；速度、成功率双超GPT-6 Astra！）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
+     "count": 2
     },
     {
      "direction": "利好",
      "segment": "减速器",
-     "logic": "减速器环节出现积极进展（AI helps cyborg cockroaches na…）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
+     "logic": "减速器环节出现积极进展（硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80…）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
+     "count": 1
+    },
+    {
+     "direction": "利好",
+     "segment": "应用场景",
+     "logic": "应用场景环节出现积极进展（硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80…）。若量产、订单或技术进展兑现，将直接抬升该环节需求，并向上下游零部件与设备传导。",
      "count": 1
     }
    ]
@@ -5247,6 +5397,33 @@
     "impact": "中",
     "confidence": "中",
     "reason": "软件/具身智能环节出现利好信号；公司主营智驾与机器人芯片，属于该环节相关标的。"
+   },
+   {
+    "name": "均胜电子",
+    "code": "600699",
+    "segment": "应用场景",
+    "direction": "利好",
+    "impact": "中",
+    "confidence": "中",
+    "reason": "应用场景环节出现利好信号；公司主营汽车电子，属于该环节相关标的。"
+   },
+   {
+    "name": "天奇股份",
+    "code": "002009",
+    "segment": "应用场景",
+    "direction": "利好",
+    "impact": "中",
+    "confidence": "中",
+    "reason": "应用场景环节出现利好信号；公司主营汽车自动化装备，属于该环节相关标的。"
+   },
+   {
+    "name": "东杰智能",
+    "code": "300486",
+    "segment": "应用场景",
+    "direction": "利好",
+    "impact": "中",
+    "confidence": "中",
+    "reason": "应用场景环节出现利好信号；公司主营物流自动化系统，属于该环节相关标的。"
    }
   ],
   "top_news": [
@@ -5273,6 +5450,32 @@
       "source": "爱范儿",
       "published": "2026-12-09T18:00:03+08:00",
       "host": "ifanr.com"
+     }
+    ]
+   },
+   {
+    "event": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
+    "impact": "量产/交付信号直接影响产业链订单预期，重点跟踪产能爬坡与实际出货节奏。",
+    "impact_mode": "rule",
+    "level": "single",
+    "count": 1,
+    "companies": [],
+    "priority": {
+     "rank": 1,
+     "label": "科技大厂",
+     "short": "大厂",
+     "tier": 2
+    },
+    "board": "domestic",
+    "published": "2026-12-12T12:11:36+08:00",
+    "detail": "2026年12月3日，特斯拉在得州召开年度股东大会。马斯克预计公司约80% 的长期价值来自Optimus，目标2027年四季度规模化量产。特斯拉正建设弗里蒙特百万台产线并规划得州千万台设施，配合2027年二季度量产的AI5芯片。马斯克直言量产难度至少是原型设计的10倍，零部件与产线设备均需定制。",
+    "links": [
+     {
+      "title": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
+      "url": "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ",
+      "source": "公众号·人形机器人洞察研究",
+      "published": "2026-12-12T12:11:36+08:00",
+      "host": "mp.weixin.qq.com"
      }
     ]
    },
@@ -5360,37 +5563,27 @@
       "host": "ithome.com"
      }
     ]
-   },
-   {
-    "event": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-    "impact": "产业动态更新，暂未形成明确业绩或订单信号。",
-    "impact_mode": "rule",
-    "level": "single",
-    "count": 1,
-    "companies": [
-     "英伟达"
-    ],
-    "priority": {
-     "rank": 4,
-     "label": "产业链/其他",
-     "short": "产业链",
-     "tier": 0
-    },
-    "board": "bigtech",
-    "published": "2026-12-08T07:05:46+08:00",
-    "detail": "",
-    "links": [
-     {
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source": "NVIDIA Blog",
-      "published": "2026-12-08T07:05:46+08:00",
-      "host": "blogs.nvidia.com"
-     }
-    ]
    }
   ],
   "signals": [
+   {
+    "tag": "新品",
+    "text": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式",
+    "level": "single",
+    "count": 1,
+    "published": "2026-12-12T22:50:51+08:00",
+    "source": "公众号·机器之心",
+    "url": "https://mp.weixin.qq.com/s/5k6B1vtuELwMsdtP31m1IA"
+   },
+   {
+    "tag": "量产/交付",
+    "text": "DeepSeek再投机器人初创公司；超200亿估值工业具身企业完成股改 | 一周资本大事件",
+    "level": "single",
+    "count": 1,
+    "published": "2026-12-12T22:50:33+08:00",
+    "source": "公众号·高工机器人",
+    "url": "https://mp.weixin.qq.com/s/G8lo1cvQda9bxo~XRKLnxg"
+   },
    {
     "tag": "新品",
     "text": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
@@ -5417,22 +5610,13 @@
     "published": "2026-12-10T00:20:09+08:00",
     "source": "TechXplore Robotics",
     "url": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html"
-   },
-   {
-    "tag": "上市/资本化",
-    "text": "AI helps cyborg cockroaches navigate without camera tracking",
-    "level": "single",
-    "count": 1,
-    "published": "2026-12-08T23:20:02+08:00",
-    "source": "TechXplore Robotics",
-    "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html"
    }
   ],
   "stats": {
-   "items": 22,
+   "items": 26,
    "cross": 1,
-   "single": 21,
-   "clusters": 22,
+   "single": 25,
+   "clusters": 26,
    "candidates": 16,
    "today": 11,
    "window_days": 3
@@ -5446,7 +5630,7 @@
   }
  },
  "meta": {
-  "total_items": 66,
+  "total_items": 70,
   "translated": 0,
   "bigtech_filter": {
    "bt_raw": 288,
@@ -5455,7 +5639,7 @@
   },
   "verify": {
    "cross": 1,
-   "single": 65
+   "single": 69
   },
   "note": "数据来自公开 RSS、按站点限定的定向检索与公众号白名单；每条含来源与原文链接。日报统计窗口为近 3 天，当日条目置顶。抓取失败的源见 source_report。"
  }

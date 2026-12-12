@@ -2722,16 +2722,22 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
             elif rss_url and rss_url.startswith("http"):
                 try:
                     rss_xml = fetch(rss_url, timeout=15, retries=0)
-                    rss_entries = parse_feed(rss_xml)
-                    status["raw"] += len(rss_entries)
-                    status["url"] = rss_url
-                    for ent in rss_entries:
-                        _keep_wx_item(ent.get("title") or "", ent.get("link") or "",
-                                      ent.get("summary_raw") or "", parse_date(ent.get("published_raw") or ""))
-                    rss_ok = True
-                    if status["count"] == 0:
+                    if not (rss_xml or "").strip():
                         status["status"] = "empty"
-                        status["error"] = "RSS 中转源近 30 天无机器人相关文章"
+                        status["url"] = rss_url
+                        status["error"] = "RSS 返回空内容（该公众号尚未采集到文章）"
+                        rss_ok = True
+                    else:
+                        rss_entries = parse_feed(rss_xml)
+                        status["raw"] += len(rss_entries)
+                        status["url"] = rss_url
+                        for ent in rss_entries:
+                            _keep_wx_item(ent.get("title") or "", ent.get("link") or "",
+                                          ent.get("summary_raw") or "", parse_date(ent.get("published_raw") or ""))
+                        rss_ok = True
+                        if status["count"] == 0:
+                            status["status"] = "empty"
+                            status["error"] = "RSS 中转源近 30 天无机器人相关文章"
                 except Exception as e:  # noqa: BLE001
                     status["error"] = f"RSS 中转失败({type(e).__name__})，尝试后续通道"
 

@@ -5,15 +5,15 @@
   {
    "id": "wechat-humanoid-insight",
    "name": "人形机器人洞察研究",
-   "type": "行业",
+   "type": "公众号",
    "certified": "文章级核验",
    "biz": "MzkwNjQzNzk1OQ==",
    "user_name": "gh_3e52242ae32d",
    "reason": "人形机器人垂直行业号；样本文章《硬核专家逐帧拆透特斯拉Optimus V3结构》可直连解析标题/时间/作者/摘要。页面未暴露微信认证标识，按文章级核验收录，以固定链接逐轮复核。",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3906437959.rss",
+   "feed_id": "MP_WXS_3906437959",
    "links": [
     "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ"
    ]
@@ -131,13 +131,13 @@
   {
    "id": "wechat-gg-robot",
    "name": "高工机器人",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "高工机器人（GGII）产业媒体，出货与订单数据",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3704286265.rss",
+   "feed_id": "MP_WXS_3704286265"
   },
   {
    "id": "wechat-leiphone",
@@ -167,13 +167,13 @@
   {
    "id": "wechat-jiqizhixin",
    "name": "机器之心",
-   "type": "行业",
+   "type": "公众号",
    "certified": "已认证",
    "reason": "人工智能与机器人技术媒体",
    "status": "active",
    "error": "",
-   "rss_url": "",
-   "feed_id": ""
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3073282833.rss",
+   "feed_id": "MP_WXS_3073282833"
   },
   {
    "id": "wechat-zhidx",
@@ -581,6 +581,22 @@
    "error": "认证主体与公众号全称需人工核验，暂不自动抓取",
    "rss_url": "",
    "feed_id": ""
+  },
+  {
+   "id": "wechat-gg-humanoid",
+   "name": "高工人形机器人",
+   "type": "公众号",
+   "certified": "文章级核验",
+   "biz": "",
+   "user_name": "MP_WXS_3270350103",
+   "reason": "高工机器人旗下人形机器人垂直号；WeWe-RSS 直连 feed 可稳定解析标题/时间/链接/摘要，按文章级核验+固定链接收录。",
+   "status": "active",
+   "error": "",
+   "rss_url": "http://47.94.111.129:8001/feed/MP_WXS_3270350103.rss",
+   "feed_id": "MP_WXS_3270350103",
+   "links": [
+    "https://mp.weixin.qq.com/s/6GdW87bE7rImS3uHbKkjLQ"
+   ]
   }
  ]
 }

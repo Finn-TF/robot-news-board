@@ -303,7 +303,7 @@ function currentList(){
   }).sort(function(a,b){
     var pa=(a.priority&&a.priority.rank)||4, pb=(b.priority&&b.priority.rank)||4;
     if(pa!==pb) return pa-pb;
-    var ta=(a.priority&&a.priority.tier)||2, tb=(b.priority&&b.priority.tier)||2;
+    var ta=(a.priority&&a.priority.tier!=null)?a.priority.tier:2, tb=(b.priority&&b.priority.tier!=null)?b.priority.tier:2;
     if(ta!==tb) return ta-tb;
     return String(b.published||"").localeCompare(String(a.published||""));
   });
