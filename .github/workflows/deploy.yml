@@ -32,6 +32,8 @@ jobs:
           if [ -d posters ]; then cp -r posters _site/; fi
           # 周报主视觉素材（具身智能机器人图）
           if [ -d assets ]; then cp -r assets _site/; fi
+          # 配置文档（docs/wechat-rss.md 等）
+          if [ -d docs ]; then cp -r docs _site/; fi
           ls -lh _site
 
       - uses: actions/upload-pages-artifact@v3
