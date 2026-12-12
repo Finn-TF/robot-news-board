@@ -2,7 +2,7 @@ name: 每日 9 点生成日报
 
 # 北京时间每天 09:00 = UTC 01:00（GitHub cron 只认 UTC）
 # 这里只负责“正式日报”：拉取最新候选池 → DeepSeek 排序/撰写 → 归档当日一期
-# → 生成五页科技画报 → 发布；每半小时的常规抓取不重算画报。
+# → 发布；科技画报只在每周日的 weekly.yml 中生成，常规抓取与日报都不重算画报。
 on:
   schedule:
     - cron: "0 1 * * *"
@@ -30,12 +30,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 安装画报依赖（Pillow + 中文字体）
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk
-          python -m pip install --quiet Pillow
-
       - name: 生成当日日报（DeepSeek，失败自动降级规则式）
         env:
           # 在仓库 Settings → Secrets and variables → Actions 配置；
@@ -61,18 +55,15 @@ jobs:
           assert age < 45, "日报数据不是本轮新抓的，停止发布"
           PY
 
-      - name: 生成五页科技画报（每日版）
-        run: python make_posters.py --daily
-
-      - name: 提交日报、归档与画报
+      - name: 提交日报与归档
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json data.js archive posters
+          git add data.json data.js archive
           if git diff --cached --quiet; then
             echo "日报无变化，跳过提交"
           else
-            git commit -m "chore: 机器人产业日报 + 五页科技画报（$(date -u +'%Y-%m-%d') UTC）"
+            git commit -m "chore: 机器人产业日报（$(date -u +'%Y-%m-%d') UTC）"
             git push
           fi
 

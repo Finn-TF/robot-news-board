@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>科技画报 · 机器人产业研究 · 国联民生证券研究所 · 汽车组</title>
+<title>每周科技画报 · 机器人产业研究 · 国联民生证券研究所 · 汽车组</title>
 <style>
 :root{--ink:#0d1b2a;--navy:#123a63;--blue:#0a66c2;--bg:#eef3f9;--line:#dfe9f4;--ink2:#53657a;--ink3:#8796a8;--font:"Microsoft YaHei","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;font-family:var(--font)!important}
@@ -24,9 +24,6 @@ h1{margin:0;font-size:28px;letter-spacing:.03em}
 .btn.solid{background:#fff;color:#123a63;border-color:#fff;font-weight:600}
 .readbar{position:sticky;top:0;z-index:40;background:rgba(244,248,252,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .readbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.tabs{display:flex;gap:6px}
-.tab{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;padding:7px 12px;font-size:12.5px;cursor:pointer}
-.tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 select{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--ink);max-width:240px}
 .progress{font-size:12px;color:var(--ink3);min-width:44px;text-align:center}
@@ -61,8 +58,6 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);fo
   h1{font-size:24px}
   .wrap{padding-left:12px;padding-right:12px}
   .readbar .wrap{padding-top:8px;padding-bottom:8px;gap:7px}
-  .tabs{width:100%}
-  .tab{flex:1;text-align:center;padding:7px 6px}
   .controls{width:100%;justify-content:space-between}
   select{flex:1;max-width:none;min-width:0}
   .page-cap{flex-wrap:wrap;gap:6px;padding:9px 10px 11px}
@@ -77,7 +72,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);fo
   <div class="wrap">
     <div class="brand">国联民生证券研究所 · 汽车组 · 机器人产业研究</div>
     <div class="head">
-      <div><h1>科技画报</h1><div class="sub">五页一套连续阅读 · 封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射</div></div>
+      <div><h1>每周科技画报</h1><div class="sub">每周一套五页连续阅读 · 封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射</div></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <a class="btn" href="index.html">← 返回周报</a>
         <button class="btn solid" id="btnSave" type="button">保存当前页</button>
@@ -88,10 +83,6 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);fo
 
 <div class="readbar">
   <div class="wrap">
-    <div class="tabs">
-      <button class="tab on" data-kind="daily" type="button">每日科技画报</button>
-      <button class="tab" data-kind="weekly" type="button">每周科技画报</button>
-    </div>
     <div class="controls">
       <select id="sel" aria-label="选择期数"></select>
       <span class="progress" id="progress">0 / 0</span>
@@ -107,7 +98,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);fo
   </section>
 
   <section class="card reader" id="reader" aria-label="画报连续阅读区"></section>
-  <div class="note">从上往下滚动即可连续阅读五页；点任意一页查看大图，每页右下角可单独保存图片。画报使用当日/当周真实归档数据生成，来源与日期随页标注。</div>
+  <div class="note">从上往下滚动即可连续阅读五页；点任意一页查看大图，每页右下角可单独保存图片。每周画报使用当周真实归档数据生成，来源与日期随页标注。</div>
 </main>
 
 <footer><div class="wrap">数据来自公开新闻、公司/机构官网与公众号白名单；抓取覆盖有限，不保证信息完整。内容仅供研究参考，不构成投资建议。</div></footer>
@@ -117,17 +108,16 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--ink3);fo
 <script>
 (function(){
 "use strict";
-var M=window.ROBOT_POSTERS||{daily:[],weekly:[]};
+var M=window.ROBOT_POSTERS||{weekly:[]};
 var $=function(id){return document.getElementById(id);};
-var state={kind:"daily",idx:0,active:0};
+var state={idx:0,active:0};
 var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
-function list(){return (M[state.kind]||[]).slice();}
+function list(){return (M.weekly||[]).slice();}
 function current(){var a=list();return a[state.idx]||null;}
 function url(f){return "posters/"+f;}
 function pageLabel(x,i){return x.title||("第 "+(i+1)+" 页");}
 function render(){
   var a=list(), it=current();
-  document.querySelectorAll(".tab").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-kind")===state.kind);});
   $("sel").innerHTML=a.map(function(x,i){return '<option value="'+i+'" '+(i===state.idx?"selected":"")+'>'+esc(x.label||x.key)+'</option>';}).join("")||'<option>暂无</option>';
   if(!it){
     $("introTitle").textContent="暂无画报";
@@ -186,10 +176,6 @@ function scrollToReader(){
   var y=$("reader").getBoundingClientRect().top+window.pageYOffset-70;
   window.scrollTo({top:Math.max(0,y),behavior:"smooth"});
 }
-document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){
-  var k=b.getAttribute("data-kind");if(k===state.kind)return;
-  state.kind=k;state.idx=0;render();scrollToReader();
-};});
 $("sel").onchange=function(){state.idx=Number(this.value)||0;render();scrollToReader();};
 $("btnSave").onclick=function(){var it=current();if(it&&it.images&&it.images[state.active])download(it.images[state.active].file);};
 $("lightX").onclick=closeLight;

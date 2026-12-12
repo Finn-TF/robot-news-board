@@ -28,7 +28,7 @@ jobs:
           cp index.html posters.html data.json data.js _site/
           # 往期日报归档（若存在）
           if [ -d archive ]; then cp -r archive _site/; fi
-          # 每日 / 每周海报（若存在）
+          # 每周科技画报（若存在）
           if [ -d posters ]; then cp -r posters _site/; fi
           # 周报主视觉素材（具身智能机器人图）
           if [ -d assets ]; then cp -r assets _site/; fi

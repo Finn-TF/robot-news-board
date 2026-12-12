@@ -1,22 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-科技画报生成器（每日 / 每周，五页一套）
+科技画报生成器（每周，五页一套）
 --------------------------------
 只读取仓库内的真实数据，不联网、不调用模型：
-  - 每日版：data.json（最新一期日报 + 四个板块）
   - 每周版：archive/YYYY-MM-DD.json（最近一个完整自然周，周一至周日）
 
 输出：
-  posters/daily/YYYY-MM-DD/01-cover.png … 05-market.png / meta.json
   posters/weekly/YYYY-Www/01-cover.png … 05-market.png / meta.json
   posters/manifest.json / posters/manifest.js
 
 视觉：白底科技网格 + 品牌蓝/电光青/红色强调；封面使用 assets/robot_hero_light.png
 （宇树 H2-X 真实素材）。字体优先微软雅黑，缺失时降级 Noto Sans CJK。
 依赖：Pillow；中文字体（Ubuntu 安装 fonts-noto-cjk）。
-    python make_posters.py --all
-    python make_posters.py --daily
+    python make_posters.py --weekly
     python make_posters.py --weekly --date 2026-11-23
 """
 
@@ -695,56 +692,6 @@ def collect_week(week_end):
     }
 
 
-# ---------------------------------------------------------------- 每日版 ----
-def collect_day(payload):
-    """把最新一期日报整理成与周报同构的五页素材，供每日画报复用。"""
-    rep = payload.get("report") or {}
-    ds = rep.get("date") or (payload.get("generated_at") or "")[:10]
-    day = parse_date(ds)
-    events, listed, seg, counts = [], {}, Counter(), Counter()
-    for it in rep.get("top_news") or []:
-        events.append({
-            "date": (it.get("published") or ds)[:10],
-            "event": it.get("event") or "",
-            "impact": it.get("impact") or it.get("detail") or "",
-            "source": source_of(it), "level": it.get("level") or "",
-            "count": it.get("count") or 1,
-            "links": it.get("links") or [],
-        })
-    for it in rep.get("key_changes") or []:
-        events.append({
-            "date": it.get("date") or ds, "event": it.get("text") or "",
-            "impact": "", "source": source_of(it), "level": it.get("level") or "",
-            "count": it.get("count") or 1,
-            "links": it.get("links") or [],
-        })
-    for it in rep.get("listed_companies") or []:
-        code = it.get("code") or it.get("name") or ""
-        if code and code not in listed:
-            listed[code] = it
-    for k in BOARD_NAMES:
-        counts[k] = board_count(payload, k)
-    for it in all_board_items(payload):
-        name = it.get("segment") or "其他"
-        if name != "其他":
-            seg[name] += 1
-    events = dedupe_similar(dedupe_events(events))
-    # 中文标题优先，保证封面看点对机构客户可读；英文原文保留在技术/供应链页。
-    events.sort(key=lambda e: (any("\u4e00" <= ch <= "\u9fff" for ch in (e.get("event") or "")),
-                               e.get("date") or ""), reverse=True)
-    backfill_event_sources(events, [(day, payload)])
-    return {
-        "key": ds, "start": day, "end": day, "snaps": [(day, payload)],
-        "events": events, "listed": list(listed.values()),
-        "segments": seg.most_common(8), "counts": counts,
-        "per_day": [(ds, sum(counts.values()))],
-        "mains": [(day, rep.get("mainline") or "")],
-        "signals": rep.get("signals") or [],
-        "judgement": rep.get("judgement") or {},
-        "is_daily": True, "issue_no": rep.get("issue_no", ""),
-    }
-
-
 # ---------------------------------------------------------------- 周报新闻分类 ----
 NEWS_RULES = {
     "policy": ["政策", "工信部", "科技部", "国务院", "发改委", "标准", "监管", "立法",
@@ -1387,43 +1334,6 @@ def weekly_market(w):
     return c.crop()
 
 
-def build_daily(payload, out_root):
-    w = collect_day(payload)
-    out_dir = os.path.join(out_root, "daily", w["key"])
-    if os.path.isdir(out_dir):
-        for f in os.listdir(out_dir):
-            fp = os.path.join(out_dir, f)
-            if os.path.isfile(fp):
-                os.remove(fp)
-    os.makedirs(out_dir, exist_ok=True)
-    imgs = [
-        ("01-cover.png", "封面 · 今日焦点与看点", weekly_cover(w)),
-        ("02-companies.png", "公司动态 · 整机商业化与场景落地", weekly_companies(w)),
-        ("03-technology.png", "技术进展 · 具身模型与供应链", weekly_technology(w)),
-        ("04-policy.png", "政策资本 · 标准规范与投融资", weekly_policy(w)),
-        ("05-market.png", "产业映射 · 产业链与公司", weekly_market(w)),
-    ]
-    files = []
-    for name, title, im in imgs:
-        save_png(im, os.path.join(out_dir, name), quantize=False)
-        files.append({"file": f"daily/{w['key']}/{name}", "title": title, "kind": "daily",
-                      "w": im.width, "h": im.height})
-    focus = w["events"][0]["event"] if w["events"] else "当日暂无重点事件"
-    label = w["start"].strftime("%Y年%m月%d日")
-    if w.get("issue_no"):
-        label += f" · 第 {w['issue_no']} 期"
-    meta = {
-        "kind": "daily", "date": w["key"], "key": w["key"],
-        "label": label, "range": w["start"].strftime("%Y.%m.%d"), "summary": focus,
-        "generated_at": datetime.now(CST).isoformat(timespec="seconds"),
-        "images": files,
-    }
-    with open(os.path.join(out_dir, "meta.json"), "w", encoding="utf-8") as f:
-        json.dump(meta, f, ensure_ascii=False, indent=1)
-    print(f"      每日海报：{out_dir}（{len(imgs)} 张）")
-    return meta
-
-
 def build_weekly(week_end, out_root):
     w = collect_week(week_end)
     if not w["snaps"]:
@@ -1465,24 +1375,20 @@ def build_weekly(week_end, out_root):
 
 # ---------------------------------------------------------------- 索引 ----
 def rebuild_manifest(out_root):
-    items = {"daily": [], "weekly": []}
-    for kind in ["daily", "weekly"]:
-        root = os.path.join(out_root, kind)
-        if not os.path.isdir(root):
-            continue
+    items = []
+    root = os.path.join(out_root, "weekly")
+    if os.path.isdir(root):
         for name in sorted(os.listdir(root), reverse=True):
             mp = os.path.join(root, name, "meta.json")
             if os.path.exists(mp):
                 try:
-                    items[kind].append(load_json(mp))
+                    items.append(load_json(mp))
                 except Exception:  # noqa: BLE001
                     pass
     manifest = {
         "generated_at": datetime.now(CST).isoformat(timespec="seconds"),
-        "latest_daily": items["daily"][0]["key"] if items["daily"] else "",
-        "latest_weekly": items["weekly"][0]["key"] if items["weekly"] else "",
-        "daily": items["daily"],
-        "weekly": items["weekly"],
+        "latest_weekly": items[0]["key"] if items else "",
+        "weekly": items,
     }
     os.makedirs(out_root, exist_ok=True)
     with open(os.path.join(out_root, "manifest.json"), "w", encoding="utf-8") as f:
@@ -1496,21 +1402,12 @@ def rebuild_manifest(out_root):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--all", action="store_true", help="生成每日 + 每周")
-    ap.add_argument("--daily", action="store_true", help="生成每日海报")
+    ap.add_argument("--all", action="store_true", help="生成每周画报（默认）")
     ap.add_argument("--weekly", action="store_true", help="生成每周海报")
     ap.add_argument("--date", default=None, help="以指定日期为准（YYYY-MM-DD），默认最新 data.json")
     ap.add_argument("--out", default=POSTER_DIR, help="输出目录（默认 posters/）")
     args = ap.parse_args()
-    if not (args.all or args.daily or args.weekly):
-        args.all = True
-
     payload = load_json(DATA_JSON)
-    if args.date and (args.all or args.daily):
-        archived = load_archive(args.date)
-        if not archived:
-            raise SystemExit(f"archive/{args.date}.json 不存在，无法生成该日海报")
-        payload = archived
     rep_date = args.date or (payload.get("report") or {}).get("date") \
         or (payload.get("generated_at") or "")[:10]
     if not rep_date:
@@ -1518,14 +1415,11 @@ def main():
     day = parse_date(rep_date)
     print(f"[海报] 基准日期 {day}，输出 {args.out}", flush=True)
 
-    if args.all or args.daily:
-        build_daily(payload, args.out)
-    if args.all or args.weekly:
-        end = day if day.weekday() == 6 else day - timedelta(days=day.weekday() + 1)
-        # 指定日期时按该日期所在完整周；否则取最近一个完整自然周
-        build_weekly(end, args.out)
+    end = day if day.weekday() == 6 else day - timedelta(days=day.weekday() + 1)
+    # 指定日期时按该日期所在完整周；否则取最近一个完整自然周
+    build_weekly(end, args.out)
     manifest = rebuild_manifest(args.out)
-    print(f"[海报] 完成：每日 {len(manifest['daily'])} 期，每周 {len(manifest['weekly'])} 期", flush=True)
+    print(f"[海报] 完成：每周 {len(manifest['weekly'])} 期", flush=True)
 
 
 if __name__ == "__main__":

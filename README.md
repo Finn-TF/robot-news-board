@@ -1,6 +1,6 @@
 # 机器人产业机构周报 / 科技画报 · 国联民生证券研究所汽车组
 
-面向机构与基金客户的机器人产业研究看板：首页先给「本周核心观点 + 三条关键催化」，再用分板块精炼条目浏览，细节按需展开；右上角「🎨 科技画报」提供每日 / 每周两套**五页一套**的图片画报。
+面向机构与基金客户的机器人产业研究看板：首页先给「本周核心观点 + 三条关键催化」，再用分板块精炼条目浏览，细节按需展开；右上角「🎨 科技画报」提供每周**五页一套**的图片画报。
 
 - 线上地址：<https://finn-tf.github.io/robot-news-board/>
 - 仓库：<https://github.com/finn-tf/robot-news-board>
@@ -12,7 +12,7 @@
 - **结构更清楚**：本周核心观点 → 三条关键催化 → 分板块精炼（全部 / 国内 / 海外 / 大厂 / 段子）→ 产业链判断与公司 → 跟踪信号 → 抓取状态，后三块默认折叠。
 - **画报重做**：白底科技网格 + 品牌蓝/电光青/红色强调，五页一套（封面 / 公司场景 / 技术供应链 / 政策资本 / 产业映射），封面主视觉使用仓库内宇树 H2-X 真实素材 `assets/robot_hero_light.png`。
 - **字统一**：页面与画报优先使用 Microsoft YaHei（微软雅黑）；无法安装时自动降级 PingFang / Noto Sans CJK，见「字体说明」。
-- **更新更快**：常规抓取每 30 分钟一次；每天 09:00 生成正式日报与五页画报；页面「⚡ 手动更新」可触发一次云端 `daily.yml`。
+- **更新更快**：常规抓取每 30 分钟一次；每天 09:00 生成正式日报；每周日 09:40 生成五页科技画报；页面「⚡ 手动更新」可触发一次云端 `daily.yml`。
 - **信源更多**：内置 173 个抓取通道（国内 88 / 海外 44 / 大厂 41）+ 52 个公众号白名单（43 个自动、9 个待核验）+ 用户自定义信源。
 - **可自填信源**：页面「➕ 添加信源」做基础合规校验，导出或同步 `custom_sources.json` 后进入下一轮抓取与展示链路。
 - **已删除**页面上「建议结合原文核对细节」这句话。
@@ -60,13 +60,13 @@ git push -u origin main
 | 时间（北京时间） | 工作流 | 做什么 |
 |---|---|---|
 | 每 30 分钟 | `fetch.yml` | 抓取最新新闻，更新 `data.json` / `data.js` / `archive/` 并发布；**不重算画报** |
-| 每天 09:00 | `daily.yml` | 全量抓取 + DeepSeek/规则日报 → 生成五页每日画报 → 提交 `data`、`archive`、`posters` → 发布 |
+| 每天 09:00 | `daily.yml` | 全量抓取 + DeepSeek/规则日报 → 提交 `data`、`archive` → 发布；不生成画报 |
 | 每周日 09:40 | `weekly.yml` | 汇总最近完整自然周，生成五页周报画报并发布 |
 | 手动 | 页面「⚡ 手动更新」 | 调 GitHub Actions `daily.yml` 的 `workflow_dispatch`；填一次 Token 即可 |
 
 > GitHub 的 `schedule` 不保证准点，每 30 分钟是“约每 30 分钟”，高峰期可能顺延几分钟；这是平台限制，不是脚本丢任务。工作流有 `concurrency: pages`，不会并发互相覆盖。
 
-## 科技画报（每日 / 每周，五页一套）
+## 科技画报（每周，五页一套）
 
 画报由 `make_posters.py` 用仓库内真实数据离线渲染，不联网、不调用模型、不编造内容。
 
@@ -76,11 +76,10 @@ git push -u origin main
 | 02 公司场景 | 整机与商业化、行业应用与场景 |
 | 03 技术供应链 | 具身技术与模型、零部件与供应链 |
 | 04 政策资本 | 政策标准、投融资与资本市场；无新增时展示跟踪信号 + 产业判断，并明确标注“未补写” |
-| 05 产业映射 | 产业链环节、当日/当周公司映射、来源与口径 |
+| 05 产业映射 | 产业链环节、当周公司映射、来源与口径 |
 
-- 每日版：`posters/daily/YYYY-MM-DD/01-cover.png … 05-market.png`，由 `daily.yml` 在 09:00 日报后自动生成。
-- 每周版：`posters/weekly/YYYY-Www/01-cover.png … 05-market.png`，由 `weekly.yml` 每周日生成。
-- 索引：`posters/manifest.json` 与 `posters/manifest.js`，`posters.html` 直接读取。
+- 每周版：`posters/weekly/YYYY-Www/01-cover.png … 05-market.png`，由 `weekly.yml` 每周日生成；每日画报已下线，页面不再提供每日入口。
+- 索引：`posters/manifest.json` 与 `posters/manifest.js`，只包含 `weekly` 期次，`posters.html` 直接读取。
 - 在线查看：首页右上角「🎨 科技画报」，或直接打开 `/posters.html`；五页按顺序**连续纵向滚动**阅读，点单页看大图，每页可单独保存图片。
 
 ### 字体说明（重要）
@@ -93,9 +92,8 @@ git push -u origin main
 
 ```bash
 python3 -m pip install Pillow
-python3 make_posters.py --daily                 # 最新一期，五页
+python3 make_posters.py --weekly                # 最近一个完整自然周，五页
 python3 make_posters.py --weekly --date 2026-11-23
-python3 make_posters.py --all                   # 每日 + 最近完整周
 ```
 
 ## 页面结构
@@ -129,9 +127,9 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 | 文件 | 作用 |
 |---|---|
 | `index.html` | 机构周报首页：摘要、催化、分板块精炼、折叠详情、手动更新、添加信源 |
-| `posters.html` | 科技画报连续阅读页：每日/每周、五页纵向滚动、单页大图、下载 |
-| `make_posters.py` | 五页画报生成器：读取 `data.json` / `archive/`，输出每日/每周与 manifest |
-| `posters/` | 已生成画报（daily / weekly / manifest） |
+| `posters.html` | 每周科技画报连续阅读页：五页纵向滚动、单页大图、下载 |
+| `make_posters.py` | 五页周报画报生成器：读取 `archive/`，输出每周画报与 manifest |
+| `posters/` | 已生成的每周画报（weekly / manifest） |
 | `fetch_news.py` | 抓取 + 候选池 + 日报（规则 / DeepSeek）+ 公众号 + 自定义信源 + 归档 |
 | `data.json` / `data.js` | 最新一期数据；`data.js` 供 `file://` 双击打开 |
 | `archive/` | 往期完整快照与索引 |
@@ -142,7 +140,7 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 | `wechat_articles.json` | 「汽车琰究」文章栏配置 |
 | `assets/robot_hero_light.png` | 画报封面主视觉（宇树 H2-X 真实素材） |
 | `deploy_github.sh` / `.ps1` | 一键推送脚本；默认旧地址，迁移时传新地址 |
-| `.github/workflows/` | `fetch.yml` 每 30 分钟、`daily.yml` 每日 9 点+画报、`weekly.yml` 每周日、`deploy.yml` 发布 |
+| `.github/workflows/` | `fetch.yml` 每 30 分钟、`daily.yml` 每日 9 点日报、`weekly.yml` 每周日画报、`deploy.yml` 发布 |
 
 ## 相关性口径
 
@@ -175,8 +173,7 @@ python3 make_posters.py --all                   # 每日 + 最近完整周
 ```bash
 python3 fetch_news.py --daily --max 60 --per-source 16   # 正式日报 + 归档
 python3 fetch_news.py --max 60 --per-source 16           # 常规抓取（规则式）
-python3 make_posters.py --daily                          # 每日五页
-python3 make_posters.py --weekly                         # 每周五页
-python3 make_posters.py --all                            # 两者
+python3 make_posters.py --weekly                         # 每周五页（最近一个完整自然周）
+python3 make_posters.py --weekly --date 2026-11-23       # 指定周所在的完整自然周
 python3 check_llm.py                                     # 检查 DEEPSEEK_API_KEY
 ```
