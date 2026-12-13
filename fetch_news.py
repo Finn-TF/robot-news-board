@@ -2754,6 +2754,8 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
             def _keep_wx_item(title, link, summary, ts, strict_title=False):
                 if not title or not link or ts is None:
                     return False
+                if is_market_commentary(title):
+                    return False
                 if RELEVANCE_NON_NEWS_RE.search(title):
                     return False
                 if strict_title and not (is_robot_related(title, "zh")
@@ -2914,6 +2916,8 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                     continue
                 pin_title = info["title"]
                 pin_summary = info.get("summary") or ""
+                if is_market_commentary(pin_title):
+                    continue
                 if not (is_robot_related(pin_title, "zh") or is_robot_strong(pin_title, "zh")
                         or is_robot_related(pin_title, "en") or is_robot_strong(pin_title, "en")):
                     continue
@@ -3564,6 +3568,9 @@ def collect(verbose=True):
             seen_urls.add(url_key)
             if tkey:
                 seen_titles.add(tkey)
+            # 行情评论式标题（走势稳健/震荡/涨停/股价…）不是新闻事件，整条不入库
+            if is_market_commentary(title):
+                continue
             record = {
                 "board": board,
                 "title": title,
