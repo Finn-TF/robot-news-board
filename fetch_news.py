@@ -3326,13 +3326,13 @@ def collect(verbose=True):
     # 再用同关键词的 Google News RSS 批量兜底，避免在逐条解析时串行重试。
     fb_map = {}
     for src in all_sources:
+        src.pop("_gnews_fallback", None)   # 常驻进程多轮抓取时重置上一轮标记
         kind = src.get("channel") or ("bing" if src["id"].startswith("bing") else "direct")
         body, err = fetched.get(src["id"], (None, ""))
         if err or not body or kind not in ("bing", "bing_site"):
             continue
         if not looks_like_xml(body):
             fb_map[src["id"]] = {"id": src["id"], "url": bing_gnews_url(src)}
-            src["_bing_payload"] = body
     if fb_map:
         fb = fetch_sources(list(fb_map.values()), workers=8, timeout=10)
         src_by_id = {s["id"]: s for s in all_sources}
