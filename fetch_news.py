@@ -1847,6 +1847,11 @@ def rule_signals(candidates, top_ids, limit=5):
     return out
 
 
+# 只能当语气词、不构成事件名的标题主干
+FOCUS_STOPWORDS = {"刚刚", "最新", "突发", "快讯", "重磅", "独家", "热点", "观察",
+                   "解读", "速递", "盘前", "早报", "晚报", "日报", "周报"}
+
+
 def rule_mainline(candidates, judgement, now=None):
     """规则式新闻焦点：用新闻视角说清近三日发生了什么、后续看什么。
 
@@ -1861,8 +1866,10 @@ def rule_mainline(candidates, judgement, now=None):
                   if not is_market_commentary(c["rep"].get("title") or "")),
                  candidates[0])
     raw_title = clean_headline(first["rep"].get("title") or "")
-    # 焦点里只取标题主干（逗号/括号前），不按冒号切，避免只留下「马斯克」这类发言人名
+    # 焦点里只取标题主干（逗号/括号前）；主干太短（如「刚刚」「突发」）就退回完整标题
     title = re.split(r"[，,（(]", raw_title)[0].strip()
+    if len(title) < 6 or title in FOCUS_STOPWORDS:
+        title = raw_title
     title = shorten(title, 40)
     items = (judgement or {}).get("items") or []
     pos = [it.get("segment") for it in items
