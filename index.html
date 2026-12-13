@@ -319,6 +319,18 @@ function segOptions(){
   allItems().forEach(function(it){ if(it.segment) set[it.segment]=1; });
   return Object.keys(set).sort();
 }
+function srSummary(sr){
+  var o={total:sr.length,ok:0,bingTotal:0,bingOk:0,bingFallback:0,bingFail:0,otherFails:[]};
+  sr.forEach(function(s){
+    var isBing=/^bing/i.test(s.id||"")||/bing|必应/i.test(s.name||"")||s.kind==="bing"||s.kind==="bing_site";
+    if(s.status==="ok"){
+      o.ok++;
+      if(isBing){o.bingTotal++;o.bingOk++;if(s.fallback==="gnews")o.bingFallback++;}
+    }else if(isBing){o.bingTotal++;o.bingFail++;}
+    else{o.otherFails.push(s);}
+  });
+  return o;
+}
 function renderHeader(){
   var r=CUR.report||{}, sr=CUR.source_report||[];
   $("issueTag").textContent = r.issue_no ? ("第 "+r.issue_no+" 期") : "最新一期";
@@ -344,8 +356,8 @@ function renderSummary(){
   $("kpiTotal").textContent = st.items || allItems().length;
   $("kpiCross").textContent = cross;
   $("kpiBigtech").textContent = boardItems("bigtech").length;
-  var sr=CUR.source_report||[], ok=sr.filter(function(s){return s.status==="ok";}).length;
-  $("kpiSources").textContent = sr.length ? (ok+"/"+sr.length) : "—";
+  var sr=CUR.source_report||[], ss=srSummary(sr);
+  $("kpiSources").textContent = sr.length ? (ss.ok+"/"+ss.total) : "—";
   $("summaryChips").innerHTML =
     '<span class="chip">近 3 日 <b>'+(st.items||0)+'</b> 条</span>'+
     '<span class="chip">当日 <b>'+(st.today||0)+'</b> 条</span>'+
@@ -422,10 +434,19 @@ function renderDeep(){
   $("sigBox").innerHTML = (r.signals||[]).slice(0,6).map(function(s){
     return '<div><b>'+esc(s.tag||"信号")+'</b> · '+esc(s.text||"")+' <a href="'+esc(s.url||"#")+'" target="_blank" rel="noopener">'+esc(s.source||"原文")+' ↗</a></div>';
   }).join("") || '<div>本期暂无新增跟踪信号。</div>';
-  var sr=CUR.source_report||[];
-  var fails=sr.filter(function(s){return s.status!=="ok";});
-  $("sourceBox").innerHTML = '本期共 '+sr.length+' 个信源通道，正常 '+sr.filter(function(s){return s.status==="ok";}).length+' 个，失败/受限 '+fails.length+' 个。'+
-    (fails.length?'<br><span class="fail">受限通道（如实记录，不补写）：</span> '+fails.slice(0,14).map(function(s){return esc(s.name||s.id)+'（'+esc(s.status||"失败")+'）';}).join("、")+(fails.length>14?" 等":"") : "")+
+  var sr=CUR.source_report||[], ss=srSummary(sr);
+  var bingLine="";
+  if(ss.bingTotal){
+    bingLine='<br><span class="'+(ss.bingFail?"single":"ok")+'">必应检索 · '+ss.bingTotal+' 个通道</span>：正常 '+ss.bingOk+' 个'+
+      (ss.bingFallback?'（其中 '+ss.bingFallback+' 个经 Google News 兜底成功）':'')+
+      (ss.bingFail?'，兜底后仍失败 '+ss.bingFail+' 个，已合并为这一行，不逐条列出':'');
+  }
+  var other=ss.otherFails, otherFail=ss.total-ss.ok-ss.bingFail;
+  $("sourceBox").innerHTML = '本期共 '+ss.total+' 个信源通道，正常 '+ss.ok+' 个'+
+    (otherFail>0?'，其他受限 '+otherFail+' 个':'')+
+    (ss.bingTotal?'；必应 '+ss.bingTotal+' 个通道单独聚合如下':'')+'。'+
+    bingLine+
+    (other.length?'<br><span class="fail">其他受限通道：</span> '+other.slice(0,14).map(function(s){return esc(s.name||s.id)+'（'+esc(s.status||"失败")+'）';}).join("、")+(other.length>14?" 等":""):"")+
     '<br>公众号白名单与自定义信源会随每日抓取自动核验；抓不到的来源不会伪装成已收录。';
 }
 function renderAll(){ renderHeader(); renderSummary(); renderCatalysts(); renderTabs(); renderNews(); renderDeep(); }
