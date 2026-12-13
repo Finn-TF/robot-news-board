@@ -1850,6 +1850,10 @@ def rule_signals(candidates, top_ids, limit=5):
 # 只能当语气词、不构成事件名的标题主干
 FOCUS_STOPWORDS = {"刚刚", "最新", "突发", "快讯", "重磅", "独家", "热点", "观察",
                    "解读", "速递", "盘前", "早报", "晚报", "日报", "周报"}
+# 标题开头的语气前缀，如「刚刚，」「突发：」，不构成事件本身
+FOCUS_PREFIX_RE = re.compile(
+    r"^\s*(?:刚刚|最新消息|最新|突发|快讯|重磅|独家|热点|速递|盘前|早报|晚报)"
+    r"[，,：:！!\s]*")
 
 
 def rule_mainline(candidates, judgement, now=None):
@@ -1866,11 +1870,17 @@ def rule_mainline(candidates, judgement, now=None):
                   if not is_market_commentary(c["rep"].get("title") or "")),
                  candidates[0])
     raw_title = clean_headline(first["rep"].get("title") or "")
+    # 去掉「刚刚，」「突发：」这类前缀，只留真正的事件主干
+    raw_title = FOCUS_PREFIX_RE.sub("", raw_title).strip()
     # 焦点里只取标题主干（逗号/括号前）；主干太短（如「刚刚」「突发」）就退回完整标题
     title = re.split(r"[，,（(]", raw_title)[0].strip()
     if len(title) < 6 or title in FOCUS_STOPWORDS:
         title = raw_title
     title = shorten(title, 40)
+    if is_market_commentary(title):
+        # 极端情况：候选全是行情评论式标题，就不硬挑一条当焦点
+        return ("近三日新闻分散在产业链各环节，暂无单一焦点事件；"
+                "建议结合分类新闻与原文核对。")
     items = (judgement or {}).get("items") or []
     pos = [it.get("segment") for it in items
            if it.get("direction") == "利好" and it.get("segment")][:2]
