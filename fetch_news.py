@@ -53,6 +53,31 @@ CST = timezone(timedelta(hours=8))
 # 兜底：任何漏配 timeout 的 socket 都按 20 秒处理，避免个别源无限期挂起
 socket.setdefaulttimeout(20)
 
+# ---------------------------------------------------------------- 计时 ----
+# 全流程分段计时：打印到日志，并写进 data.json 的 meta.timing，便于线上核对耗时分布
+_ROUND_T0 = time.time()
+_LAST_TICK = _ROUND_T0
+TIMING = {}
+
+
+def tick(label, verbose=True):
+    """记录上一段到当前段的耗时（秒），用于定位真正的时间大头。"""
+    global _LAST_TICK
+    now = time.time()
+    dur = now - _LAST_TICK
+    _LAST_TICK = now
+    TIMING[label] = round(TIMING.get(label, 0) + dur, 1)
+    if verbose:
+        print(f"[t {now - _ROUND_T0:6.1f}s] +{dur:5.1f}s  {label}", flush=True)
+    return dur
+
+
+def reset_timing():
+    global _ROUND_T0, _LAST_TICK
+    _ROUND_T0 = time.time()
+    _LAST_TICK = _ROUND_T0
+    TIMING.clear()
+
 # ---------------------------------------------------------------- 关键词 ----
 # 机器人相关词（标题级判定：命中即可视为在讲机器人）
 ROBOT_ZH = ["机器人", "人形", "具身智能", "具身", "机械臂", "灵巧手", "四足", "机器狗",
@@ -2515,13 +2540,18 @@ def translate(text, cache):
 
 
 # ---------------------------------------------------------------- 主流程 ----
-def fetch_sources(sources, workers=10, timeout=18):
-    """并发拉取所有通道；单个通道失败只记录原因，不影响其他通道。"""
+def fetch_sources(sources, workers=16, timeout=12, retries=0):
+    """并发拉取所有通道；单个通道失败只记录原因，不影响其他通道。
+
+    失败通道不再逐条重试：168 个通道里大量站点在境外机房会超时，
+    「2 次尝试 × 超时」会把整轮拖到 10 分钟以上；这里改成单次尝试 + 更短超时，
+    真正失败的原因仍然照实写进 source_report。
+    """
     results = {}
 
     def one(src):
         try:
-            return src["id"], fetch(src["url"], timeout=timeout), ""
+            return src["id"], fetch(src["url"], timeout=timeout, retries=retries), ""
         except Exception as e:  # noqa: BLE001
             return src["id"], None, f"{type(e).__name__}: {str(e)[:160]}"
 
@@ -2669,14 +2699,19 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
     """
     records, report, meta = [], [], []
     horizon = now - timedelta(days=30)
-    deadline = time.time() + 240
+    deadline = time.time() + 150
     wewe_base = (os.environ.get("WEWE_RSS_BASE_URL") or "").strip().rstrip("/")
     wewe_all, wewe_note = _load_wewe_all_feeds(wewe_base) if wewe_base else ({}, "")
-    sogou_blocked = 0
-    for acc in accounts:
+    # 账号之间互相独立，改成小并发（4 路）+ 共享去重锁 + 搜狗熔断计数：
+    # 串行时 22 个号逐个等超时，单这一段的硬上限就到 5 分钟；并发后按账号最慢的那个算。
+    dedup_lock = threading.Lock()
+    sogou_state = {"blocked": 0}
+
+    def _one_account(acc):
+        records = []
         name = (acc.get("name") or "").strip()
         if not name:
-            continue
+            return None
         sid = acc.get("id") or ("wechat-" + hashlib.md5(name.encode("utf-8")).hexdigest()[:8])
         status = {"id": sid, "name": "公众号·" + name, "board": "wechat",
                   "url": wechat_search_url(name), "status": "ok", "count": 0,
@@ -2719,11 +2754,12 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                     return False
                 url_key = re.sub(r"[#?].*$", "", link).rstrip("/")
                 tkey = norm_title(title)[:28]
-                if url_key in seen_urls or (tkey and tkey in seen_titles):
-                    return False
-                seen_urls.add(url_key)
-                if tkey:
-                    seen_titles.add(tkey)
+                with dedup_lock:
+                    if url_key in seen_urls or (tkey and tkey in seen_titles):
+                        return False
+                    seen_urls.add(url_key)
+                    if tkey:
+                        seen_titles.add(tkey)
                 records.append({
                     "board": "domestic",
                     "title": title,
@@ -2810,7 +2846,7 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
 
             # 3) 搜狗微信检索回退（带云端反爬熔断）
             if not rss_ok and not album_ok:
-                if sogou_blocked >= 2:
+                if sogou_state["blocked"] >= 2:
                     status["status"] = "fail"
                     status["error"] = "搜狗微信对当前云端 IP 触发反爬验证（已熔断）；配置 WEWE_RSS_BASE_URL 或账号 albums 即可自动抓取"
                 else:
@@ -2828,7 +2864,8 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                         status["status"] = "fail"
                         status["error"] = f"{type(e).__name__}: {str(e)[:160]}"
                         if "反爬" in str(e) or "验证码" in str(e):
-                            sogou_blocked += 1
+                            with dedup_lock:
+                                sogou_state["blocked"] += 1
             # 固定链接兜底：搜狗只能按关键词返回前 10 条，常常拿不到该号最新文章；
             # 白名单里配置的 links 逐条直连文章页，人工选定后每轮都会检查是否在窗口内。
             links = [u for u in (acc.get("links") or [])
@@ -2862,11 +2899,12 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                     continue
                 url_key = re.sub(r"[#?].*$", "", link).rstrip("/")
                 tkey = norm_title(info["title"])[:28]
-                if url_key in seen_urls or (tkey and tkey in seen_titles):
-                    continue
-                seen_urls.add(url_key)
-                if tkey:
-                    seen_titles.add(tkey)
+                with dedup_lock:
+                    if url_key in seen_urls or (tkey and tkey in seen_titles):
+                        continue
+                    seen_urls.add(url_key)
+                    if tkey:
+                        seen_titles.add(tkey)
                 records.append({
                     "board": "domestic",
                     "title": info["title"],
@@ -2890,8 +2928,7 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
                 status["count"] += pinned
                 status["error"] = ((status["error"] + "；") if status["error"] else "") \
                     + f"固定链接补收 {pinned} 篇"
-        report.append(status)
-        meta.append({
+        return records, status, {
             "name": name,
             "type": acc.get("type") or "",
             "certified": acc.get("certified") or "",
@@ -2899,11 +2936,24 @@ def fetch_wechat(accounts, now, seen_urls, seen_titles, verbose=True):
             "status": status["status"],
             "error": status["error"],
             "count": status["count"],
-        })
-        if verbose:
-            print(f"  [{'OK  ' if status['status'] == 'ok' else status['status'].upper():<6}]"
-                  f" {status['name']:<26} kept={status['count']}"
-                  + (f" {status['error']}" if status["error"] else ""))
+        }
+
+    from concurrent.futures import ThreadPoolExecutor
+    todo = [a for a in accounts if (a.get("name") or "").strip()]
+    if todo:
+        # 4 路并发：既压缩整段耗时，又不至于瞬间打满搜狗/微信触发反爬
+        with ThreadPoolExecutor(max_workers=min(4, len(todo))) as pool:
+            for res in pool.map(_one_account, todo):
+                if not res:
+                    continue
+                recs, status, meta_entry = res
+                records.extend(recs)
+                report.append(status)
+                meta.append(meta_entry)
+                if verbose:
+                    print(f"  [{'OK  ' if status['status'] == 'ok' else status['status'].upper():<6}]"
+                          f" {status['name']:<26} kept={status['count']}"
+                          + (f" {status['error']}" if status["error"] else ""), flush=True)
     return records, report, meta
 
 
@@ -3021,7 +3071,7 @@ def fetch_wechat_articles(cfg, now, verbose=True):
     prev = load_prev_article_cache()
     items, errors = [], []
     # 与公众号白名单同理：给文章栏设总预算，避免个别页面拖住整轮任务
-    deadline = time.time() + 180
+    deadline = time.time() + 120
     auto = {"enabled": bool(cfg.get("auto_discover")),
             "status": "off", "count": 0, "label": "", "error": ""}
 
@@ -3054,7 +3104,7 @@ def fetch_wechat_articles(cfg, now, verbose=True):
             errors.append("本轮超过文章栏抓取时间预算，其余手动链接跳过")
             break
         try:
-            page = fetch(url.strip(), timeout=30, retries=1)
+            page = fetch(url.strip(), timeout=12, retries=0)
             meta = parse_wechat_article_page(page)
             acc = (meta.get("account") or "").strip()
             if not acc:
@@ -3122,7 +3172,7 @@ def fetch_wechat_articles(cfg, now, verbose=True):
                         })
                         continue
                     try:
-                        page = fetch(a["url"], timeout=30, retries=1)
+                        page = fetch(a["url"], timeout=12, retries=0)
                         meta = parse_wechat_article_page(page)
                         meta["title"] = meta.get("title") or a["title"]
                         meta["published"] = meta.get("published") or a["published"]
@@ -3321,6 +3371,7 @@ def collect(verbose=True):
     if verbose:
         print(f"      并发拉取 {len(all_sources)} 个通道（含自定义 {len(custom_channels)} 个）...", flush=True)
     fetched = fetch_sources(all_sources)
+    tick(f"通道并发抓取（{len(all_sources)} 个）")
 
     # Bing 会间歇性把 RSS 请求 302 到首页 HTML；先并发识别非 XML 响应，
     # 再用同关键词的 Google News RSS 批量兜底，避免在逐条解析时串行重试。
@@ -3334,7 +3385,7 @@ def collect(verbose=True):
         if not looks_like_xml(body):
             fb_map[src["id"]] = {"id": src["id"], "url": bing_gnews_url(src)}
     if fb_map:
-        fb = fetch_sources(list(fb_map.values()), workers=8, timeout=10)
+        fb = fetch_sources(list(fb_map.values()), workers=12, timeout=8)
         src_by_id = {s["id"]: s for s in all_sources}
         recovered = 0
         for sid in fb_map:
@@ -3345,6 +3396,7 @@ def collect(verbose=True):
                 recovered += 1
         if verbose:
             print(f"      Bing 非 RSS {len(fb_map)} 个，Google News 兜底恢复 {recovered} 个", flush=True)
+    tick(f"Bing 非RSS检测 + GoogleNews 兜底（{len(fb_map)} 个）")
 
     for src in all_sources:
         kind = src.get("channel") or ("bing" if src["id"].startswith("bing") else "direct")
@@ -3521,6 +3573,8 @@ def collect(verbose=True):
             flag = "OK  " if status["status"] == "ok" else "FAIL"
             print(f"  [{flag}] {src['name']:<26} raw={status['raw']:<4} kept={status['count']}")
 
+    tick("解析 + 相关性闸门")
+
     # ---- 微信公众号白名单（独立通道：失败/无更新/未启用都如实记录） ----
     wechat_accounts, wechat_note = load_wechat_sources()
     wechat_meta = []
@@ -3534,7 +3588,7 @@ def collect(verbose=True):
                                                    seen_urls, seen_titles, verbose)),
             daemon=True)
         th.start()
-        th.join(timeout=300)
+        th.join(timeout=180)
         if box:
             w_records, w_report, w_meta = box[0]
         else:
@@ -3542,7 +3596,7 @@ def collect(verbose=True):
             w_report = [{"id": a.get("id") or "wechat", "name": "公众号·" + (a.get("name") or ""),
                          "board": "wechat", "url": "", "status": "timeout", "count": 0,
                          "raw": 0,
-                         "error": "公众号抓取超过 5 分钟上限，本轮未完成；未用其他来源顶替"}
+                         "error": "公众号抓取超过 3 分钟上限，本轮未完成；未用其他来源顶替"}
                         for a in wechat_accounts]
             w_meta = [{"name": a.get("name") or "", "type": a.get("type") or "",
                        "certified": a.get("certified") or "", "reason": a.get("reason") or "",
@@ -3551,6 +3605,7 @@ def collect(verbose=True):
         records.extend(w_records)
         report.extend(w_report)
         wechat_meta = {"note": wechat_note, "accounts": w_meta}
+    tick(f"公众号白名单（{len(wechat_accounts)} 个）")
 
     # ---- 「汽车琰究」文章栏：手动链接清单 + 合集自动发现，抓不到也保留栏目 ----
     article_cfg = load_wechat_article_cfg()
@@ -3559,13 +3614,13 @@ def collect(verbose=True):
                                                                            verbose)),
                            daemon=True)
     th2.start()
-    th2.join(timeout=240)
+    th2.join(timeout=120)
     if abox:
         article_meta = abox[0]
     else:
         article_meta = {
             "account": "汽车琰究", "type": "券商", "certified": "已认证",
-            "status": "fail", "error": "文章栏抓取超过 4 分钟上限，本轮未完成",
+            "status": "fail", "error": "文章栏抓取超过 2 分钟上限，本轮未完成",
             "max_items": int(article_cfg.get("max_items") or 7), "total_found": 0,
             "rejected": [], "external_records": [], "last_attempt": now.isoformat(),
             "last_success": "",
@@ -3584,11 +3639,14 @@ def collect(verbose=True):
         except Exception:  # noqa: BLE001
             pass
 
+    tick("公众号文章栏（汽车琰究）")
+
     if custom_articles:
         c_recs = fetch_custom_direct_articles(custom_articles, now, seen_urls, seen_titles)
         records.extend(c_recs)
         if verbose:
             print(f"      自定义直链文章命中 {len(c_recs)} 条", flush=True)
+    tick("自定义直链文章")
     return records, report, now, stats, wechat_meta, article_meta
 
 
@@ -3645,7 +3703,7 @@ def enrich_summaries(records, verbose=True, limit=40):
     return filled
 
 
-def translate_records(records, verbose=True, budget=420):
+def translate_records(records, verbose=True, budget=180):
     cache = load_cache()
     total = [r for r in records if r["lang"] == "en"]
     done, fails = 0, 0
@@ -3938,9 +3996,11 @@ def run_round(args, cfg, daily=False):
     max_items = args.max or int(cfg.get("max", 60))
     per_source = args.per_source or int(cfg.get("per_source", 16))
     do_translate = (not args.no_translate) and bool(cfg.get("translate", True))
+    reset_timing()
 
     print(f"[1/4] 抓取 {len(SOURCES)} 个公开来源 + 公众号白名单 ...", flush=True)
     records, report, now, stats, wechat_meta, article_meta = collect()
+    print(f"[t {time.time() - _ROUND_T0:6.1f}s] collect 阶段合计（含收尾）", flush=True)
     print(f"      原始命中 {len(records)} 条；大厂通道进入判定 {stats['bt_raw']} 条，"
           f"判定非机器人剔除 {stats['bt_dropped']} 条，"
           f"相关性闸门再剔除 {stats['rel_dropped']} 条，"
@@ -3962,10 +4022,13 @@ def run_round(args, cfg, daily=False):
 
     selected = [r for k in ["domestic", "overseas", "bigtech"] for r in boards[k]]
     print(f"      加工完成：候选 {len(records)} 条 → 板块入选 {len(selected)} 条", flush=True)
+    tick("公司/优先级/板块筛选")
     if do_translate:
         print(f"[2/4] 补全缺失摘要 + 翻译英文条目（{len([r for r in selected if r['lang'] == 'en'])} 条英文待翻译）...", flush=True)
         enrich_summaries(selected)
+        tick("补全缺失摘要")
         translated = translate_records(selected)
+        tick("翻译英文条目")
         print(f"      已翻译 {translated} 条", flush=True)
     else:
         print("[2/4] 跳过翻译（--no-translate）", flush=True)
@@ -3985,6 +4048,7 @@ def run_round(args, cfg, daily=False):
     attach_verification(selected)
     cross = len([r for r in selected if r["verify"]["level"] == "cross"])
     print(f"      信息核对：已交叉印证 {cross} 条，单一来源 {len(selected) - cross} 条", flush=True)
+    tick("翻译后去重 + 信息核对")
 
     # 同一板块内同一事件的零碎报道合并为一条，多个原文链接挂在同一条下
     raw_total = len(selected)
@@ -3992,6 +4056,7 @@ def run_round(args, cfg, daily=False):
         boards[key] = merge_board_events(boards[key])
     merged_total = sum(len(boards[k]) for k in ["domestic", "overseas", "bigtech"])
     print(f"      同事件合并：列表 {raw_total} 条 → {merged_total} 条")
+    tick("同事件合并")
 
     # 期号：同一日期重跑沿用原期号，新日期顺延
     archive_index = load_archive_index()
@@ -4021,6 +4086,7 @@ def run_round(args, cfg, daily=False):
           f"信号 {len(daily_report['signals'])} 条、"
           f"关键变化 {len(daily_report.get('key_changes') or [])} 条、"
           f"上市公司 {len(daily_report.get('listed_companies') or [])} 家（{mode_txt}）")
+    tick("日报生成（规则式/沿用）")
 
     # 保留已有段子（脚本绝不改写段子内容，也不写入任何示例占位内容）
     existing_jokes = []
@@ -4071,13 +4137,17 @@ def run_round(args, cfg, daily=False):
             "verify": {"cross": cross, "single": len(selected) - cross},
             "note": "数据来自公开 RSS、按站点限定的定向检索与公众号白名单；每条含来源与原文链接。"
                     "日报统计窗口为近 3 天，当日条目置顶。抓取失败的源见 source_report。",
+            "timing": dict(TIMING),
         },
     }
 
     archive_index = save_archive(payload, force=daily)
     write_data_files(payload, archive_index)
+    tick("写入 data.json / data.js / archive")
 
     print("[3/4] 写入 data.json / data.js / archive 完成", flush=True)
+    print(f"      本轮总耗时 {time.time() - _ROUND_T0:.0f}s；分段耗时："
+          + "，".join(f"{k} {v:.0f}s" for k, v in TIMING.items()), flush=True)
     print("[4/4] 汇总：", flush=True)
     for k in ["domestic", "overseas", "bigtech", "jokes"]:
         n = len(payload["boards"][k]["items"])
