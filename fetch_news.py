@@ -18,6 +18,7 @@
 """
 
 import argparse
+import faulthandler
 import gzip
 import hashlib
 import html
@@ -3889,11 +3890,16 @@ def pick_board_records(records, key, max_items, per_source):
             buckets.setdefault(sid, []).append(rec)
         out, queues = [], [q for q in buckets.values() if q]
         while len(out) < quota and queues:
+            moved = False
             for q in queues:
                 if len(out) >= quota:
                     break
                 if q:
                     out.append(q.pop(0))
+                    moved = True
+            # 池子里的条目全部取完仍不够配额就收尾；否则空队列会让 while 永远转下去
+            if not moved:
+                break
         return out
 
     # 定向检索（原站可追溯）优先于泛检索补位
@@ -4006,15 +4012,24 @@ def run_round(args, cfg, daily=False):
           f"相关性闸门再剔除 {stats['rel_dropped']} 条，"
           f"机器人相关但不属大厂分流 {stats['bt_demoted']} 条", flush=True)
 
-    for rec in records:
+    print(f"      开始加工 {len(records)} 条（公司识别 / 优先级 / 板块筛选）...", flush=True)
+    for i, rec in enumerate(records, 1):
+        # 个别源会把整页 HTML 塞进标题/摘要，正则扫描会被拖着走；超长文本先截断再判定
+        if len(rec.get("title") or "") > 300:
+            rec["title"] = rec["title"][:300]
+        if len(rec.get("summary") or "") > 800:
+            rec["summary"] = rec["summary"][:800]
         rec["companies"] = assign_companies(rec)
         rec["priority"] = priority_info(rec)
         rec["id"] = hashlib.md5((rec["url"] + rec["title"]).encode("utf-8")).hexdigest()[:12]
+        if i % 200 == 0:
+            print(f"      加工进度 {i}/{len(records)}（{time.time() - _ROUND_T0:.0f}s）", flush=True)
 
     records.sort(key=lambda r: r["published"], reverse=True)
     boards = {}
     for key in ["domestic", "overseas", "bigtech"]:
         boards[key] = pick_board_records(records, key, max_items, per_source)
+    tick(f"公司/优先级/板块筛选（候选 {len(records)} 条）")
 
     for rec in records:
         rec.pop("source_id", None)
@@ -4022,7 +4037,6 @@ def run_round(args, cfg, daily=False):
 
     selected = [r for k in ["domestic", "overseas", "bigtech"] for r in boards[k]]
     print(f"      加工完成：候选 {len(records)} 条 → 板块入选 {len(selected)} 条", flush=True)
-    tick("公司/优先级/板块筛选")
     if do_translate:
         print(f"[2/4] 补全缺失摘要 + 翻译英文条目（{len([r for r in selected if r['lang'] == 'en'])} 条英文待翻译）...", flush=True)
         enrich_summaries(selected)
@@ -4220,6 +4234,9 @@ def main():
         return
 
     cfg = load_config()
+    # 卡住时每 2 分钟往日志打一次调用栈，便于定位到底停在哪一行
+    faulthandler.enable()
+    faulthandler.dump_traceback_later(120, repeat=True)
     if args.interval:
         cfg["interval_minutes"] = args.interval
         cfg["_interval_fixed"] = True
