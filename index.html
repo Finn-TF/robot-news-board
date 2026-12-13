@@ -170,7 +170,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--ink3);fo
 <main class="wrap">
   <section class="summary">
     <div class="card thesis">
-      <div class="kicker">本周核心观点 / KEY VIEW</div>
+      <div class="kicker">近三日新闻焦点 / NEWS FOCUS</div>
       <h2 id="mainlineTitle">—</h2>
       <p id="mainlineText">—</p>
       <div class="chips" id="summaryChips"></div>
@@ -348,7 +348,7 @@ function renderHeader(){
 }
 function renderSummary(){
   var r=CUR.report||{}, st=r.stats||{};
-  var main=(r.mainline||"暂无主线判断").replace(/「[^」]{0,120}(?:…|\.\.\.)[^」]*」/g,"「人形机器人新品与量产进展」");
+  var main=(r.mainline||"暂无焦点事件").replace(/「[^」]{0,120}(?:…|\.\.\.)[^」]*」/g,"「人形机器人新品与量产进展」");
   var parts=main.split("，");
   $("mainlineTitle").textContent = parts[0]||main;
   $("mainlineText").textContent = parts.slice(1).join("，")||main;

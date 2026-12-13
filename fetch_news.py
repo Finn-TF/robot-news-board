@@ -1004,6 +1004,21 @@ def clean_headline(title):
     return COLUMN_PREFIX.sub("", (title or "").strip()).strip()
 
 
+# 行情/盘面评论式措辞：这类内容是股价与盘面点评，不是新闻事件，
+# 既不能进「新闻焦点」，也不该占用重点新闻与观点位。
+MARKET_COMMENTARY_RE = re.compile(
+    r"走势稳健|走势强劲|走势疲弱|震荡|盘整|拉升|跳水|涨停|跌停|涨幅|跌幅|大涨|大跌|"
+    r"股价|市值|成交额|成交量|换手率|主力资金|北向资金|资金流入|资金流出|融资余额|"
+    r"机构调研|板块异动|盘中|收盘|开盘|早盘|尾盘|午评|收评|早评|复盘|龙虎榜|K线|均线|"
+    r"市场情绪|情绪回暖|情绪低迷|情绪修复|概念股|龙头股|题材股|估值修复|超跌反弹|"
+    r"技术性回调|行情回顾|行情展望|行情研判", re.I)
+
+
+def is_market_commentary(text):
+    """判断是否为行情评论式表述（用来把这类内容挡在「新闻焦点」之外）。"""
+    return bool(MARKET_COMMENTARY_RE.search(text or ""))
+
+
 def clean_source_name(name):
     """把「澎湃新闻 on MSN」这类聚合站后缀去掉，保留原始媒体名。"""
     name = (name or "").strip()
@@ -1729,6 +1744,9 @@ def build_candidates(selected, now, limit=CANDIDATE_MAX):
         text = (rep.get("title") or "").strip()
         if not text:
             continue
+        # 行情评论式标题（走势稳健/震荡/板块异动…）不是新闻事件，不进候选池
+        if is_market_commentary(text):
+            continue
         if any(title_sim(text, t) >= 0.28 for t in seen_reps):
             continue
         cos = sorted({c for r in items for c in (r.get("companies") or [])})
@@ -1830,39 +1848,39 @@ def rule_signals(candidates, top_ids, limit=5):
 
 
 def rule_mainline(candidates, judgement, now=None):
-    """规则式主线：只写结论与判断，不出现条数、通道、交叉印证等统计信息。"""
+    """规则式新闻焦点：用新闻视角说清近三日发生了什么、后续看什么。
+
+    不写「主线」「偏多/偏空」「走势」这类行情式或研究结论式措辞，
+    也不出现条数、通道、交叉印证等统计信息。
+    """
     if not candidates:
-        return "近三日未抓到可用条目，暂无明确信号；请查看页脚抓取状态或稍后重试。"
+        return "近三日未抓到可用条目，暂无焦点事件；请查看页脚抓取状态或稍后重试。"
     now = now or datetime.now(CST)
-    first = candidates[0]
+    # 焦点事件优先选真正的新闻事件，行情评论式标题不参与
+    first = next((c for c in candidates
+                  if not is_market_commentary(c["rep"].get("title") or "")),
+                 candidates[0])
     raw_title = clean_headline(first["rep"].get("title") or "")
-    # 主线里只取标题主干（逗号/括号前），不按冒号切，避免只留下「马斯克」这类发言人名
+    # 焦点里只取标题主干（逗号/括号前），不按冒号切，避免只留下「马斯克」这类发言人名
     title = re.split(r"[，,（(]", raw_title)[0].strip()
     title = shorten(title, 40)
-    summary = (judgement or {}).get("summary") or ""
     items = (judgement or {}).get("items") or []
-    if summary.startswith("整体偏利好"):
-        segs = [it.get("segment") for it in items
-                if it.get("direction") == "利好" and it.get("segment")][:2]
-    elif summary.startswith("整体偏利空"):
-        segs = [it.get("segment") for it in items
-                if it.get("direction") == "利空" and it.get("segment")][:2]
+    pos = [it.get("segment") for it in items
+           if it.get("direction") == "利好" and it.get("segment")][:2]
+    neg = [it.get("segment") for it in items
+           if it.get("direction") == "利空" and it.get("segment")][:2]
+    seg_txt = "、".join(pos or neg)
+    if pos and not neg:
+        tail = (f"{seg_txt}环节进展较集中，后续看量产、订单与交付落地。"
+                if seg_txt else "后续看量产、订单与交付落地。")
+    elif neg and not pos:
+        tail = (f"{seg_txt}环节出现承压信息，后续跟踪公司回应与订单变化。"
+                if seg_txt else "后续跟踪公司回应与订单变化。")
+    elif pos and neg:
+        tail = "进展与承压信息并存，方向待后续订单与量产数据确认。"
     else:
-        segs = [it.get("segment") for it in items if it.get("segment")][:2]
-    seg_txt = "、".join(segs)
-    if summary.startswith("整体偏利好"):
-        tail = (f"{seg_txt}环节进展较集中，后续看量产与订单兑现。"
-                if seg_txt else "后续看量产、订单与交付兑现。")
-        return f"近三日机器人板块主线在「{title}」，整体偏利好，{tail}"
-    if summary.startswith("整体偏利空"):
-        tail = (f"{seg_txt}环节相对承压，需跟踪后续订单与公司回应。"
-                if seg_txt else "需跟踪后续订单与公司回应。")
-        return f"近三日机器人板块主线在「{title}」，整体偏利空，{tail}"
-    if summary.startswith("多空交织"):
-        return (f"近三日机器人板块主线在「{title}」，多空交织、方向尚未明确，"
-                f"需等订单与量产数据进一步确认。")
-    return (f"近三日机器人板块主线在「{title}」，暂无明确方向性信号，"
-            f"建议结合原文与公司公告核对。")
+        tail = "暂未出现方向性变化，建议结合原文与公司公告核对。"
+    return f"近三日新闻焦点在「{title}」，{tail}"
 
 
 def build_key_changes(candidates, now, limit=5):
@@ -1990,9 +2008,9 @@ DEEPSEEK_SYSTEM_PROMPT = """你是国联民生证券研究所汽车行业研究�
 2. 不得编造数据、链接、引述，不得给出目标价、投资评级或收益承诺。
 3. 只输出一个 JSON 对象，不要 markdown 代码块，不要输出 JSON 之外的任何文字。
 4. JSON 结构必须严格为：
-{"mainline":"一句话概括近三日机器人板块核心变化（40-90 字）",
+{"mainline":"一句话概括近三日机器人行业的新闻焦点事件（40-90 字）",
  "key_changes":[{"candidate_id":1,"text":"一句话说清关键变化（不超过 70 字）"}],
- "judgement":{"summary":"整体方向判断（不超过 90 字）",
+ "judgement":{"summary":"整体影响判断（不超过 90 字）",
    "items":[{"direction":"利好|利空|中性","segment":"产业链环节","logic":"传导逻辑（不超过 160 字）"}]},
  "listed_companies":[{"code":"688017","name":"绿的谐波","segment":"减速器",
    "direction":"利好|利空","impact":"高|中|低","confidence":"高|中","reason":"受影响原因（不超过 90 字）"}],
@@ -2004,9 +2022,10 @@ DEEPSEEK_SYSTEM_PROMPT = """你是国联民生证券研究所汽车行业研究�
 8. top_news 输出 3-5 条，按 ①科技大厂 ②机器人本体 ③政策标准 ④其他的优先级从高到低排序，同类里官方发布优先；candidate_id 必须来自候选列表，且不能重复。
 9. signals 输出 0-4 条，聚焦量产节点、订单、融资、政策等前瞻信息；候选新闻里没有可用信号时输出空数组 []。
 10. 若某条新闻无法判断影响，impact 写「暂无明确信号」。
-11. mainline 不得罗列条目标题，要概括近三日主线。
+11. mainline 不得罗列条目标题，要用新闻视角概括近三日最值得关注的焦点事件（谁做了什么、进展到哪一步）。
 12. 日报正文（mainline、key_changes 的 text、judgement 的 summary/logic、top_news 的 event/impact、signals 的 text、listed_companies 的 reason）只写事实、结论与判断：禁止出现条数、多少条、覆盖多少信息、通道数、来源数、交叉印证数量、多家印证、覆盖率、窗口条数、抓取统计等任何过程性或统计性表述，也不要复述候选列表里「印证：多家印证（N 家独立站点）」这类标注。用户消息中的统计数字只用于你判断，不得写进正文。
-13. mainline 必须是一句完整的结论判断（说清主线在哪个事件/方向、整体偏多还是偏空、后续看什么），优先概括科技大厂、机器人大厂或政策标准的主线，不要写「本轮覆盖…」「共…条」这类统计句。"""
+13. mainline 写「近三日新闻焦点在哪个事件/哪条进展 + 后续看什么」，优先概括科技大厂、机器人大厂或政策标准的实质进展，不要写「本轮覆盖…」「共…条」这类统计句。
+14. mainline 禁止行情评论式措辞：不得出现「走势」「震荡」「盘面」「情绪」「涨跌/涨幅/跌幅」「主力资金」「板块异动」「概念股」「估值修复」「偏多/偏空」「多空交织」等字眼，也不要对股价或板块行情下判断，只陈述新闻事件与产业进展。"""
 
 
 def build_candidate_prompt(candidates, date_label, window=None):
@@ -2471,7 +2490,10 @@ def build_report(selected, now, cfg, counts=None, issue_no=1, verbose=True):
         return report
     try:
         out = deepseek_report(cfg, candidates, report["date_label"], window)
-        report["mainline"] = out["mainline"]
+        # 模型偶尔仍会写行情式措辞（走势/震荡/情绪…），命中就退回规则式新闻焦点
+        model_mainline = out["mainline"]
+        report["mainline"] = (model_mainline if not is_market_commentary(model_mainline)
+                              else rule_mainline(candidates, out.get("judgement") or judgement))
         report["key_changes"] = out.get("key_changes") or key_changes
         report["judgement"] = out.get("judgement") or judgement
         report["listed_companies"] = fill_listed_coverage(

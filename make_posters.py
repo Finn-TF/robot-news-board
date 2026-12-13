@@ -900,14 +900,14 @@ def weekly_cover(w):
         d = c.draw
         d.text((W - M, hy + ih - 4), "主视觉：宇树 H2-X（仓库真实素材）",
                font=font("sans", 13), fill=INK_R3, anchor="ra")
-    # 核心观点
+    # 新闻焦点
     yd = 1210
     diamond(d, M + 7, yd + 13, 6, GOLD_R)
-    d.text((M + 24, yd), "今日核心观点" if daily else "本周核心观点",
+    d.text((M + 24, yd), "今日新闻焦点" if daily else "本周新闻焦点",
            font=font("serif_bold", 30), fill=NAVY_R, anchor="la")
-    d.text((W - M, yd + 10), "CORE VIEW", font=font("sans", 13), fill=INK_R3, anchor="ra")
+    d.text((W - M, yd + 10), "NEWS FOCUS", font=font("sans", 13), fill=INK_R3, anchor="ra")
     gold_line(d, M, W - M, yd + 46, GOLD_RL, 2)
-    mainline = w["mains"][-1][1] if w["mains"] else ("当日暂无核心观点" if daily else "本周暂无核心观点")
+    mainline = w["mains"][-1][1] if w["mains"] else ("当日暂无焦点事件" if daily else "本周暂无焦点事件")
     mainline = _clean_mainline(mainline)
     body = wrap(d, mainline, font("sans", 25), W - M * 2 - 40, max_lines=3)
     bh = 40 + len(body) * 40 + 16
@@ -1142,13 +1142,13 @@ def _weekly_news_page(w, title, en, section_keys, seed, with_mainline=False):
     gold_line(d, M, W - M, y + 92, GOLD_RL, 2)
     y += 124
     if with_mainline:
-        mainline = w["mains"][-1][1] if w["mains"] else ("当日主线仍在演化，建议结合分类新闻持续跟踪。" if daily else "本周主线仍在演化，建议结合后续分类新闻持续跟踪。")
+        mainline = w["mains"][-1][1] if w["mains"] else ("当日焦点事件仍在演进，建议结合分类新闻持续跟踪。" if daily else "本周焦点事件仍在演进，建议结合后续分类新闻持续跟踪。")
         mainline = _clean_mainline(mainline)
         lines = wrap(d, _news_digest(mainline, 220), font("sans", 22), W - M * 2 - 56, max_lines=3)
         bh = 54 + len(lines) * 34 + 22
         rounded(d, (M, y, W - M, y + bh), 13, fill=WHITE_R, outline=GOLD_RL, width=2)
         d.rectangle((M, y + 14, M + 5, y + bh - 14), fill=ACCENT_R)
-        d.text((M + 26, y + 16), "当日主线" if daily else "本周主线", font=font("sans_bold", 18), fill=GOLD_R, anchor="la")
+        d.text((M + 26, y + 16), "当日新闻焦点" if daily else "本周新闻焦点", font=font("sans_bold", 18), fill=GOLD_R, anchor="la")
         draw_lines(d, (M + 26, y + 52), lines, font("sans", 22), INK_R, 34)
         y += bh + 34
     news = collect_week_news(w)
