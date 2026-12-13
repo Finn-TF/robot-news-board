@@ -3322,13 +3322,41 @@ def collect(verbose=True):
             continue
         try:
             entries = parse_feed(xml_text)
+            used_gnews = False
         except Exception as e:  # noqa: BLE001
-            status["status"] = "fail"
-            status["error"] = f"{type(e).__name__}: {str(e)[:160]}"
-            report.append(status)
-            if verbose:
-                print(f"  [FAIL] {src['name']:<26} {status['error']}")
-            continue
+            # Bing 近年会间歇性把 RSS 请求 302 到首页 HTML（限流/反爬），
+            # 用同关键词改走 Google News RSS 兜底，保留原通道编号与署名逻辑。
+            used_gnews = False
+            if kind in ("bing", "bing_site"):
+                if kind == "bing_site":
+                    gq = f"site:{src.get('domain', '')} {src.get('query') or '机器人'} when:7d"
+                else:
+                    q = urllib.parse.parse_qs(urllib.parse.urlparse(src["url"]).query).get("q", [""])[0]
+                    gq = q if re.search(r"\bwhen:\d", q or "") else f"{q} when:3d"
+                gurl = (gnews(gq, hl="en-US", gl="US", ceid="US:en") if src.get("lang") == "en"
+                        else gnews(gq, hl="zh-CN", gl="CN", ceid="CN:zh-Hans"))
+                try:
+                    entries = parse_feed(fetch(gurl, timeout=12, retries=0))
+                    used_gnews = True
+                    status["fallback"] = "gnews"
+                    status["note"] = f"Bing 返回非 RSS（{str(e)[:60]}），已用 Google News 兜底"
+                except Exception as e2:  # noqa: BLE001
+                    snippet = re.sub(r"\s+", " ", (xml_text or "")[:100])
+                    status["status"] = "fail"
+                    status["error"] = (f"{type(e).__name__}: {str(e)[:100]} | body:{snippet} | "
+                                       f"Google News 兜底失败: {type(e2).__name__}")
+                    report.append(status)
+                    if verbose:
+                        print(f"  [FAIL] {src['name']:<26} {status['error']}")
+                    continue
+            else:
+                snippet = re.sub(r"\s+", " ", (xml_text or "")[:100])
+                status["status"] = "fail"
+                status["error"] = f"{type(e).__name__}: {str(e)[:100]} | body:{snippet}"
+                report.append(status)
+                if verbose:
+                    print(f"  [FAIL] {src['name']:<26} {status['error']}")
+                continue
 
         status["raw"] = len(entries)
         for ent in entries:
@@ -3349,9 +3377,9 @@ def collect(verbose=True):
             if dt < horizon or dt > now + timedelta(hours=6):
                 continue
 
-            is_gnews = src["id"].startswith("gnews")
-            is_bing = src["id"].startswith("bing")
-            is_site = src.get("channel") == "bing_site"
+            is_gnews = src["id"].startswith("gnews") or used_gnews
+            is_bing = src["id"].startswith("bing") and not used_gnews
+            is_site = src.get("channel") == "bing_site" and not used_gnews
             media = clean_media(ent.get("media", ""))
             if is_gnews:
                 title = unwrap_gnews_title(title)
@@ -3433,7 +3461,8 @@ def collect(verbose=True):
                 src_kind, via = "bing", ("Bing" if media else "")
             elif is_gnews:
                 display_source = media or site_of(link)
-                src_kind, via = "gnews", (src["name"] if media else "")
+                src_kind = "gnews"
+                via = "Google News 兜底" if used_gnews else (src["name"] if media else "")
             else:
                 display_source = src["name"]
                 src_kind, via = "direct", ""
