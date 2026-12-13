@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T22:17:04.980526+08:00",
- "generated_label": "2026-12-13 22:17",
+ "generated_at": "2026-12-13T22:45:23.340973+08:00",
+ "generated_label": "2026-12-13 22:45",
  "boards": {
   "domestic": {
    "key": "domestic",
@@ -110,6 +110,55 @@
     },
     {
      "board": "domestic",
+     "title": "这场机器人山地“越野”赛上，看到了蚂蚁的AI“朋友圈”",
+     "title_original": "",
+     "summary": "12月12日，香港麦理浩径起点附近的一条山地环线，迎来了一批特殊的“观察者”。 香港中文大学副校长金国庆、香港中文大学卓敏机械与自动化工程学教授刘云辉与来自北京大学、复旦大学、上海交通大学、浙江大学、日本千叶工业大学等高校的多位人工智能及机器人领域学者齐聚现场。 蚂蚁集团董事长井贤栋、CEO韩歆毅、CTO何征宇也一同现身。 （图说：12月12日，第六届ATEC科技精英赛线下决赛在香港开幕） 如此高 ...",
+     "summary_original": "",
+     "source": "腾讯新闻",
+     "via_kind": "bing_site",
+     "via": "定向检索",
+     "url": "https://news.qq.com/rain/a/20261213A0BREJ00",
+     "published": "2026-12-13T05:49:00+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "channel": "Bing 定向检索（site:qq.com）",
+     "channel_detail": "site:qq.com 机器人",
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 1
+     },
+     "id": "e40c2ca5bb89",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261213A0BREJ00",
+        "published": "2026-12-13T05:49:00+08:00",
+        "host": "news.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
      "title_original": "",
      "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -199,6 +248,56 @@
         "url": "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ",
         "published": "2026-12-12T12:11:36+08:00",
         "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "人形机器人价格已降至10万以内！众擎创始人：未来将进入千家万户",
+     "title_original": "",
+     "summary": "快科技12月13日消息，据媒体报道，在近日举行的《财经》年会2027上，众擎机器人创始人兼CEO赵同阳表示，公司用了十年时间，将机器人此前四五千万元的成本降至如今10万元以内。 他认为，随着机器人技术不断成熟，未来人形机器人有望成为具有实际价值的生产力工具，逐步进入工业、养老和家庭等场景。 赵同阳介绍，众擎机器人希望打造与人类身高、体重相近，同时具备较强体能和智能水平的机器人，让其真正走进千家万户 ...",
+     "summary_original": "",
+     "source": "搜狐科技",
+     "via_kind": "bing_site",
+     "via": "定向检索",
+     "url": "https://www.sohu.com/a/1114191263_258768",
+     "published": "2026-12-13T14:39:00+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "落地应用与场景",
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：人形机器人、人形、机器人",
+       "标题点名机器人公司：众擎",
+       "产业相关：机器人、人形",
+       "环节：落地应用与场景"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "落地应用与场景"
+     },
+     "is_placeholder": false,
+     "channel": "Bing 定向检索（site:sohu.com）",
+     "channel_detail": "site:sohu.com 机器人",
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     },
+     "id": "8c212a81ed23",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "搜狐科技",
+        "url": "https://www.sohu.com/a/1114191263_258768",
+        "published": "2026-12-13T14:39:00+08:00",
+        "host": "sohu.com"
        }
       ]
      }
@@ -372,6 +471,55 @@
       }
      ],
      "related": 2
+    },
+    {
+     "board": "domestic",
+     "title": "深海机器人探索通用化：产业政策持续加码，通信与数据技术加速突破",
+     "title_original": "",
+     "summary": "①从产业实际需求来看，海洋机器人应用场景并不局限于深海资源勘探； ②深海机器人的智能化发展仍面临不少挑战。 财联社12月13日讯（记者 郭松峤）深海科技的政策热度正传导至产业一线。 哈尔滨工程大学深海机器人研究院近日正式成立，是国内首个深海机器人研究院。由世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。 此前，工业和信息化部等七部门印发的《关于推动未来产业创新发展的实 ...",
+     "summary_original": "",
+     "source": "财联社",
+     "via_kind": "bing_site",
+     "via": "定向检索",
+     "url": "https://www.cls.cn/detail/2560684",
+     "published": "2026-12-13T01:58:00+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "落地应用与场景",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：落地应用与场景"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "落地应用与场景"
+     },
+     "is_placeholder": false,
+     "channel": "Bing 定向检索（site:cls.cn）",
+     "channel_detail": "site:cls.cn 机器人",
+     "priority": {
+      "rank": 3,
+      "label": "政策标准",
+      "short": "政策",
+      "tier": 1
+     },
+     "id": "2ed25bf43d29",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "财联社",
+        "url": "https://www.cls.cn/detail/2560684",
+        "published": "2026-12-13T01:58:00+08:00",
+        "host": "cls.cn"
+       }
+      ]
+     }
     },
     {
      "board": "domestic",
@@ -752,66 +900,19 @@
     },
     {
      "board": "domestic",
-     "title": "别等ChatGPT时刻了！机器人进厂，你的饭碗还稳吗？",
+     "title": "不做硬件只造“大脑”？估值飙到千亿，机器人迎来“安卓时刻”",
      "title_original": "",
-     "summary": "仙工智能的叶杨笙在GEIA论坛上讲了一句跟眼下气氛不太合拍的话：别等什么“ChatGPT时刻”了，先把机器人扔进工厂和仓库里干活。 这话听着像泼冷水，其实是在戳一个被反复回避的问题：机器人能不能干活，从来不取决于模型在演示视频里有多聪明。wang兴兴之前给过一个挺具体的门槛——把一台机器人带进陌生场景，用语音或文字下指令，它能自己完成大约八成的日常任务，才算真正跨过去了。按这个标准看，通用大模型在 ...",
+     "summary": "资本不再追捧会后空翻的机器躯壳，转而重金押注看不见的机器人大脑。 12月，全球机器人一级市场风向出现明显转变。前两年资本还扎堆追捧人形机器人本体，看重硬件性能、运动能力，如今资金正从单纯做整机的项目中撤离。 硅谷有一家纯软件初创公司Physical Intelligence，不生产任何硬件零件，最新一轮融资谈判里估值达到200亿美元（约合人民币1400亿元），匹兹堡的Skild AI投后估值也突破 ...",
      "summary_original": "",
      "source": "搜狐科技",
      "via_kind": "bing_site",
      "via": "定向检索",
-     "url": "https://www.sohu.com/a/1114270865_122145528",
-     "published": "2026-12-13T06:18:00+08:00",
+     "url": "https://www.sohu.com/a/1114275604_122569964",
+     "published": "2026-12-13T06:33:00+08:00",
      "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:sohu.com）",
-     "channel_detail": "site:sohu.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "c141a73ec17c",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "搜狐科技",
-        "url": "https://www.sohu.com/a/1114270865_122145528",
-        "published": "2026-12-13T06:18:00+08:00",
-        "host": "sohu.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "2026世界机器人大赛——青少年机器人设计大赛云南省选拔赛暨盘龙区 ...",
-     "title_original": "",
-     "summary": "12月13日下午，2026世界机器人大赛——青少年机器人设计大赛云南省选拔赛暨盘龙区青少年科技创新大赛在盘龙区财大附中圆满结束。从编程挑战到机器人对抗，从脑科学竞技到科学实验，小选手们在赛场上沉着应战、默契配合，用一次次调试与尝试，为这场青少年科创盛会画上圆满句号。 本次大赛设置ICode太空探险挑战、ROBOG系列挑战、WHALESBOT、MakeX、NeuroMaster脑科学人工智能挑战、科 ...",
-     "summary_original": "",
-     "source": "搜狐科技",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.sohu.com/a/1114270343_121123704",
-     "published": "2026-12-13T06:09:00+08:00",
-     "lang": "zh",
-     "companies": [],
+     "companies": [
+      "Physical Intelligence"
+     ],
      "segment": "本体与整机",
      "relevance": {
       "score": 6,
@@ -834,15 +935,15 @@
       "short": "产业链",
       "tier": 1
      },
-     "id": "6a09991e72f8",
+     "id": "1b502aba686e",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
         "name": "搜狐科技",
-        "url": "https://www.sohu.com/a/1114270343_121123704",
-        "published": "2026-12-13T06:09:00+08:00",
+        "url": "https://www.sohu.com/a/1114275604_122569964",
+        "published": "2026-12-13T06:33:00+08:00",
         "host": "sohu.com"
        }
       ]
@@ -899,15 +1000,15 @@
     },
     {
      "board": "domestic",
-     "title": "筹划近5年、7次中止审核，海康威视终止分拆海康机器人创业板上市",
+     "title": "筹划近5年，海康威视拟终止分拆海康机器人上市，60亿元IPO募资计划 ...",
      "title_original": "",
-     "summary": "北京商报讯 （记者马换换李佳雪）12月12日， 海康威视 （002415）披露公告称，公司终止分拆所属控股子公司杭州海康 机器人 股份有限公司（以下简称“海康 机器人 ”）至深交所创业板上市并撤回相关上市申请文件。",
+     "summary": "海康威视筹谋海康机器人分拆上市已近5年，2021年12月30日，海康威视召开第五届董事会第七次会议，同意授权公司经营层启动分拆海康机器人至境内上市的前期筹备工作。彼时，海康威视表示，海康机器人分拆上市是为进一步拓宽公司创新业务融资渠道。",
      "summary_original": "",
-     "source": "新浪财经",
+     "source": "东方财富",
      "via_kind": "bing_site",
      "via": "定向检索",
-     "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcycfn4701803.shtml",
-     "published": "2026-12-13T00:00:00+08:00",
+     "url": "https://finance.eastmoney.com/a/202612133954334275.html",
+     "published": "2026-12-13T03:05:00+08:00",
      "lang": "zh",
      "companies": [],
      "segment": "融资与政策",
@@ -924,50 +1025,27 @@
       "segment": "融资与政策"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:finance.sina.com.cn）",
-     "channel_detail": "site:finance.sina.com.cn 机器人",
+     "channel": "Bing 定向检索（site:eastmoney.com）",
+     "channel_detail": "site:eastmoney.com 机器人",
      "priority": {
       "rank": 4,
       "label": "产业链/其他",
       "short": "产业链",
       "tier": 1
      },
-     "id": "9d667ea13eb3",
+     "id": "fdffab16aba0",
      "verify": {
-      "level": "cross",
-      "count": 2,
+      "level": "single",
+      "count": 1,
       "sources": [
        {
-        "name": "新浪财经",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcycfn4701803.shtml",
-        "published": "2026-12-13T10:10:00+08:00",
-        "host": "finance.sina.com.cn"
-       },
-       {
         "name": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612133954285771.html",
-        "published": "2026-12-13T00:00:00+08:00",
+        "url": "https://finance.eastmoney.com/a/202612133954334275.html",
+        "published": "2026-12-13T03:05:00+08:00",
         "host": "finance.eastmoney.com"
        }
       ]
-     },
-     "links": [
-      {
-       "title": "筹划近5年、7次中止审核，海康威视终止分拆海康机器人创业板上市",
-       "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcycfn4701803.shtml",
-       "source": "新浪财经",
-       "published": "2026-12-13T10:10:00+08:00",
-       "host": "finance.sina.com.cn"
-      },
-      {
-       "title": "海康威视终止分拆海康机器人创业板上市",
-       "url": "https://finance.eastmoney.com/a/202612133954285771.html",
-       "source": "东方财富",
-       "published": "2026-12-13T00:00:00+08:00",
-       "host": "finance.eastmoney.com"
-      }
-     ],
-     "related": 2
+     }
     },
     {
      "board": "domestic",
@@ -1690,55 +1768,6 @@
     },
     {
      "board": "domestic",
-     "title": "春秋电子：依托现有结构件产品拓展机器人领域应用，但目前规模较小",
-     "title_original": "",
-     "summary": "人民财讯12月11日电， 春秋电子 ( 10.940, -0.76, -6.50%) 在2026年第三季度业绩说明会上表示，结构件产品在 机器人 ( 12.940, -0.40, -3.00%) 领域应用广泛，作为未来重要的产业方向，公司也在积极关注。在结构件领域，公司具备塑胶、铝合金、镁合金等全产品线能力，正依托现有产品能力积极拓展机器人领域应用，但目前规模较小。",
-     "summary_original": "",
-     "source": "新浪财经",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctvir5014197.shtml",
-     "published": "2026-12-11T14:54:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "材料与结构件",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：材料与结构件"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "材料与结构件"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:finance.sina.com.cn）",
-     "channel_detail": "site:finance.sina.com.cn 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "5c9c1fe4da0c",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "新浪财经",
-        "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctvir5014197.shtml",
-        "published": "2026-12-11T14:54:00+08:00",
-        "host": "finance.sina.com.cn"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
      "title": "第26赛季Robotex世界机器人大赛全球总决赛，斯坦星球战队斩获14项 ...",
      "title_original": "",
      "summary": "近日，第 26 赛季 Robotex 世界 机器人 大赛全球总决赛在韩国仁川松岛会展中心圆满落幕。本届赛事汇聚全球 38 个国家和地区的科创少年同台竞技，斯坦星球战队代表中国出征国际赛场，凭借扎实的工程设计能力、出色的编程技术与团队协作表现，共斩获 14 项重磅国际奖项，在世界舞台展现了中国青少儿科创教育的成长成果。",
@@ -1837,51 +1866,55 @@
     },
     {
      "board": "domestic",
-     "title": "全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张",
+     "title": "具身智能“GPT时刻”基本接近临界点 机器人产业从主题预期迈向业绩 ...",
      "title_original": "",
-     "summary": "①Counterpoint报告显示，2026年第三季度人形机器人出货量为16000台，全年出货量将超过38000台； ②智元机器人在第三季度仍然是全球出货量最大的人形机器人供应商，其市场占有率达到28.8%； ③其中，机器人的服务部署贡献了大部分新增销量，但其仍未被广泛应用。 财联社12月11日讯（编辑 马兰）Counterpoint Research报告称，2026年第三季度人形机器人出货量将超 ...",
+     "summary": "方正证券 ( 6.850, -0.02, -0.29%) 研报认为， 人形机器人 产业正由技术演示和样机迭代逐步转向产线验证、供应链备货及制造能力爬坡，具备精密制造、规模化生产和客户协同开发能力的 汽车零部件 企业，有望将既有技术积累延伸至 机器人 产业链。建议重点关注丝杠、 减速器 、轴承、伺服电机、关节模组及灵巧手等环节，优先筛选已进入客户验证、获得明确订单或具备量产交付条件的供应商，把握 ...",
      "summary_original": "",
-     "source": "财联社",
+     "source": "新浪财经",
      "via_kind": "bing_site",
      "via": "定向检索",
-     "url": "https://www.cls.cn/detail/2559851",
-     "published": "2026-12-11T01:35:00+08:00",
+     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctktp3340729.shtml",
+     "published": "2026-12-11T07:54:00+08:00",
      "lang": "zh",
-     "companies": [
-      "智元 AgiBot"
-     ],
-     "segment": "本体与整机",
+     "companies": [],
+     "segment": "量产与供应链",
      "relevance": {
       "score": 6,
       "why": [
-       "标题命中：人形机器人、人形、机器人",
-       "产业相关：机器人、人形",
-       "环节：本体与整机"
+       "标题命中：具身智能、机器人",
+       "产业相关：机器人、具身",
+       "环节：量产与供应链"
       ],
       "flags": [
        "汽车/数据中心"
       ],
-      "segment": "本体与整机"
+      "segment": "量产与供应链"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:cls.cn）",
-     "channel_detail": "site:cls.cn 机器人",
+     "channel": "Bing 定向检索（site:finance.sina.com.cn）",
+     "channel_detail": "site:finance.sina.com.cn 机器人",
      "priority": {
       "rank": 4,
       "label": "产业链/其他",
       "short": "产业链",
       "tier": 1
      },
-     "id": "55ef6906ef46",
+     "id": "24055e5c8d4f",
      "verify": {
-      "level": "single",
-      "count": 1,
+      "level": "cross",
+      "count": 2,
       "sources": [
        {
-        "name": "财联社",
-        "url": "https://www.cls.cn/detail/2559851",
-        "published": "2026-12-11T01:35:00+08:00",
-        "host": "cls.cn"
+        "name": "新浪财经",
+        "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctktp3340729.shtml",
+        "published": "2026-12-11T07:54:00+08:00",
+        "host": "finance.sina.com.cn"
+       },
+       {
+        "name": "IT之家",
+        "url": "https://www.ithome.com/1/039/716.htm",
+        "published": "2026-12-10T12:04:00+08:00",
+        "host": "ithome.com"
        }
       ]
      }
@@ -1931,104 +1964,6 @@
         "url": "https://www.qbitai.com/2026/12/516244.html",
         "published": "2026-12-10T11:56:00+08:00",
         "host": "qbitai.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "教机械臂装主板、拧螺钉，Reflection Robotics发布精密操作机器人模型RM-1",
-     "title_original": "",
-     "summary": "机器人前瞻12月10日报道，今日，美国机器人公司Reflection Robotics（以下简称“Reflection”）发布面向精密制造领域的机器人基础模型RM-1。 这一模型使用数万小时数据进行预训练，操作员可以通过一次示教让RM-1学会执行新任务，无需编写代码，Reflection称，RM-1有 ...",
-     "summary_original": "",
-     "source": "智东西",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://zhidx.com/p/619106.html",
-     "published": "2026-12-10T08:09:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人、机械臂、robotics",
-       "产业相关：机器人、机械臂",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:zhidx.com）",
-     "channel_detail": "site:zhidx.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "67b3f936d4ea",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "智东西",
-        "url": "https://zhidx.com/p/619106.html",
-        "published": "2026-12-10T08:09:00+08:00",
-        "host": "zhidx.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "首个为物理智能体原生设计的世界动作模型，大晓机器人开源开悟 ...",
-     "title_original": "",
-     "summary": "登顶五榜！首个物理智能体原生世界动作模型，大晓机器人开源开悟世界模型 3.2 近日，大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2）。Kairos 3.2 是具身行业首个为物理智能体原生设计的世界动作基础模型，以任务为导向，作为双脑协同中的 System 1 在端侧 ...",
-     "summary_original": "",
-     "source": "极客公园",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.geekpark.net/news/375141",
-     "published": "2026-12-09T00:01:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "大模型与算法",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：大模型与算法"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "大模型与算法"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:geekpark.net）",
-     "channel_detail": "site:geekpark.net 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "e95a08e0b543",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "极客公园",
-        "url": "https://www.geekpark.net/news/375141",
-        "published": "2026-12-09T00:01:00+08:00",
-        "host": "geekpark.net"
        }
       ]
      }
@@ -2352,10 +2287,82 @@
        }
       ]
      }
+    },
+    {
+     "board": "domestic",
+     "title": "首个为物理智能体原生设计的世界动作模型，大晓机器人开源开悟 ...",
+     "title_original": "",
+     "summary": "近日，大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2）。Kairos 3.2 是具身行业首个为物理智能体原生设计的世界动作基础模型，以任务为导向，作为双脑协同中的 System 1 在端侧实时闭环运行，执行 System 2 多粒度指令，自主判断何时请求 System 2 介入，并在与 ...",
+     "summary_original": "",
+     "source": "极客公园",
+     "via_kind": "bing_site",
+     "via": "定向检索",
+     "url": "https://www.geekpark.net/news/375141",
+     "published": "2026-12-08T16:20:00+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "channel": "Bing 定向检索（site:geekpark.net）",
+     "channel_detail": "site:geekpark.net 机器人",
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "e95a08e0b543",
+     "verify": {
+      "level": "cross",
+      "count": 2,
+      "sources": [
+       {
+        "name": "极客公园",
+        "url": "https://www.geekpark.net/news/375141",
+        "published": "2026-12-09T00:01:00+08:00",
+        "host": "geekpark.net"
+       },
+       {
+        "name": "智东西",
+        "url": "https://zhidx.com/p/618978.html",
+        "published": "2026-12-08T16:20:00+08:00",
+        "host": "zhidx.com"
+       }
+      ]
+     },
+     "links": [
+      {
+       "title": "首个为物理智能体原生设计的世界动作模型，大晓机器人开源开悟 ...",
+       "url": "https://www.geekpark.net/news/375141",
+       "source": "极客公园",
+       "published": "2026-12-09T00:01:00+08:00",
+       "host": "geekpark.net"
+      },
+      {
+       "title": "大晓机器人开源开悟世界模型 3.2，首个为物理智能体原生设计的世界 ...",
+       "url": "https://zhidx.com/p/618978.html",
+       "source": "智东西",
+       "published": "2026-12-08T16:20:00+08:00",
+       "host": "zhidx.com"
+      }
+     ],
+     "related": 2
     }
    ],
-   "ok_sources": 79,
-   "failed_sources": 9
+   "ok_sources": 81,
+   "failed_sources": 7
   },
   "overseas": {
    "key": "overseas",
@@ -2364,10 +2371,10 @@
    "items": [
     {
      "board": "overseas",
-     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-     "title_original": "",
-     "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-     "summary_original": "",
+     "title": "Zoox联合创始人的最新项目是变形送货机器人",
+     "title_original": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+     "summary": "由蒂姆·肯特利·克莱 (Tim Kentley-Klay) 联合创立的 Hyprlabs 公司表示，它致力于建立一种为客户免除送货费的商业模式。",
+     "summary_original": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
      "source": "TechCrunch AI",
      "via_kind": "direct",
      "via": "",
@@ -2408,10 +2415,10 @@
     },
     {
      "board": "overseas",
-     "title": "The hidden data problem holding back physical AI",
-     "title_original": "",
-     "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "隐藏数据问题阻碍了物理人工智能的发展",
+     "title_original": "The hidden data problem holding back physical AI",
+     "summary": "机器人技术正被数据淹没。现在，为物理人工智能提供支持的基础设施必须不断发展，行业才能实现规模化。隐藏数据问题阻碍物理人工智能的帖子首先出现在机器人报告上。",
+     "summary_original": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2452,10 +2459,10 @@
     },
     {
      "board": "overseas",
-     "title": "Why cataract surgery is an eye-opening challenge for robots",
-     "title_original": "",
-     "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "为什么白内障手术对机器人来说是一个令人大开眼界的挑战",
+     "title_original": "Why cataract surgery is an eye-opening challenge for robots",
+     "summary": "眼睛手术比其他手术需要更高的精度，这使其成为技术引进的困难领域。为什么白内障手术对机器人来说是一个令人大开眼界的挑战，这篇文章首先出现在《机器人报告》上。",
+     "summary_original": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2496,10 +2503,10 @@
     },
     {
      "board": "overseas",
-     "title": "How Hai Robotics doubled its contracted robots in three months",
-     "title_original": "",
-     "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "海机器人如何在三个月内将合同机器人数量增加一倍",
+     "title_original": "How Hai Robotics doubled its contracted robots in three months",
+     "summary": "HaiPick Climb 是一种简化的 ASRS，它使用高大的移动机器人，可以在狭窄的过道中拾取高达 12 米（39.4 英尺）的垃圾箱。海机器人公司如何在三个月内将其合同机器人数量增加一倍的帖子首先出现在《机器人报告》上。",
+     "summary_original": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2540,10 +2547,104 @@
     },
     {
      "board": "overseas",
-     "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-     "title_original": "",
-     "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "黑森林实验室收购模仿机器人",
+     "title_original": "Black Forest Labs acquires mimic robotics",
+     "summary": "imit Robotics 将加入 Black Forest Labs，并作为该公司的专门机器人部门 Black Forest Labs Robotics 运营。黑森林实验室收购模仿机器人的消息首先出现在《机器人报告》上。",
+     "summary_original": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "published": "2026-12-11T05:46:09+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "材料与结构件",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：材料与结构件"
+      ],
+      "flags": [],
+      "segment": "材料与结构件"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     },
+     "id": "7409df412109",
+     "verify": {
+      "level": "cross",
+      "count": 2,
+      "sources": [
+       {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+        "published": "2026-12-11T05:46:09+08:00",
+        "host": "therobotreport.com"
+       },
+       {
+        "name": "SiliconANGLE AI",
+        "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+        "published": "2026-12-11T00:20:16+08:00",
+        "host": "siliconangle.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "问答：机器人——经过十年的行动，展望互动",
+     "title_original": "Q&A: Robotics—after a decade of action, looking ahead to interaction",
+     "summary": "领先的研究人员表示，操纵是机器人技术未来十年要解决的一个核心问题，但他们认为，仅靠控制方法来实现两足行走是不够的。",
+     "summary_original": "Manipulation is a core problem that the next decade of robotics is poised to solve, according to leading researchers, but they argue that the control approaches that enabled two-legged walking won't be enough on their own.",
+     "source": "TechXplore Robotics",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://techxplore.com/news/2026-12-qa-robotics-decade-action-interaction.html",
+     "published": "2026-12-11T05:00:04+08:00",
+     "lang": "en",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     },
+     "id": "97e4883b8905",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "TechXplore Robotics",
+        "url": "https://techxplore.com/news/2026-12-qa-robotics-decade-action-interaction.html",
+        "published": "2026-12-11T05:00:04+08:00",
+        "host": "techxplore.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "泰瑞达机器人公司就协作机器人专利起诉中国Dobot",
+     "title_original": "Teradyne Robotics sues China’s Dobot over cobot patents",
+     "summary": "该诉讼涉及深圳Dobot及其德国子公司Dobot Europe，以及分销商Diatom、LW Learningwellsw和Dobotnu。泰瑞达机器人公司就协作机器人专利起诉中国Dobot公司的帖子首先出现在《机器人报告》上。",
+     "summary_original": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2584,77 +2685,10 @@
     },
     {
      "board": "overseas",
-     "title": "Black Forest Labs acquires mimic robotics",
-     "title_original": "",
-     "summary": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it has acquired Mimic Robotics AG, a Zurich-based robotic learning company. The companies did not reveal the value of the acquisition, other than stating it was a “nine-figure deal.” The deal marks the largest acquisition […] The post Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems a…",
-     "summary_original": "",
-     "source": "The Robot Report",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-     "published": "2026-12-11T00:20:16+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "材料与结构件",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robotics",
-       "环节：材料与结构件"
-      ],
-      "flags": [],
-      "segment": "材料与结构件"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "7409df412109",
-     "verify": {
-      "level": "cross",
-      "count": 2,
-      "sources": [
-       {
-        "name": "The Robot Report",
-        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-        "published": "2026-12-11T05:46:09+08:00",
-        "host": "therobotreport.com"
-       },
-       {
-        "name": "SiliconANGLE AI",
-        "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
-        "published": "2026-12-11T00:20:16+08:00",
-        "host": "siliconangle.com"
-       }
-      ]
-     },
-     "links": [
-      {
-       "title": "Black Forest Labs acquires mimic robotics",
-       "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-       "source": "The Robot Report",
-       "published": "2026-12-11T05:46:09+08:00",
-       "host": "therobotreport.com"
-      },
-      {
-       "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
-       "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
-       "source": "SiliconANGLE AI",
-       "published": "2026-12-11T00:20:16+08:00",
-       "host": "siliconangle.com"
-      }
-     ],
-     "related": 2
-    },
-    {
-     "board": "overseas",
-     "title": "No GPS? No problem: Rover pinpoints its location within about 2 meters without GPS",
-     "title_original": "",
-     "summary": "On a recent fall morning, a briefcase-sized rover roamed around MIT, equipped only with an aerial image of the campus and an onboard camera. The rover was working to pinpoint its location based on what it saw at ground level. As it meandered along a sidewalk and doubled back around, it correctly locked in on its coordinates—all without the help of GPS.",
-     "summary_original": "",
+     "title": "没有GPS？没问题：Rover 无需 GPS 即可在约 2 米范围内精确定位其位置",
+     "title_original": "No GPS? No problem: Rover pinpoints its location within about 2 meters without GPS",
+     "summary": "最近一个秋天的早晨，一辆公文包大小的漫游车在麻省理工学院周围漫游，只配备了校园的航拍图像和机载摄像头。火星车正在根据在地面上看到的情况来确定其位置。当它沿着人行道蜿蜒行驶并折返时，它正确锁定了坐标——这一切都不需要 GPS 的帮助。",
+     "summary_original": "On a recent fall morning, a briefcase-sized rover roamed around MIT, equipped only with an aerial image of the campus and an onboard camera. The rover was working to pinpoint its location based on what it saw at ground level. As it meandered along a sidewalk and doubled back around, it correctly locked in on its coordinates—all without the help of GPS.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -2681,30 +2715,24 @@
      },
      "id": "9657e7e43339",
      "verify": {
-      "level": "cross",
-      "count": 2,
+      "level": "single",
+      "count": 1,
       "sources": [
        {
         "name": "TechXplore Robotics",
         "url": "https://techxplore.com/news/2026-12-gps-problem-rover-meters.html",
         "published": "2026-12-10T22:20:04+08:00",
         "host": "techxplore.com"
-       },
-       {
-        "name": "MIT News Robotics",
-        "url": "https://news.mit.edu/2026/no-gps-no-problem-1210",
-        "published": "2026-12-10T13:00:00+08:00",
-        "host": "news.mit.edu"
        }
       ]
      }
     },
     {
      "board": "overseas",
-     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-     "title_original": "",
-     "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-     "summary_original": "",
+     "title": "一家人工智能初创公司正在招募机器人来打破中国对制造业的控制",
+     "title_original": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+     "summary": "黑森林实验室因构建生成图像的人工智能模型而闻名。它押注它可以利用这项技术为机器人提供动力，并使欧洲恢复昔日的工业辉煌。",
+     "summary_original": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
      "source": "WIRED AI",
      "via_kind": "direct",
      "via": "",
@@ -2748,10 +2776,10 @@
     },
     {
      "board": "overseas",
-     "title": "No GPS? No problem.",
-     "title_original": "",
-     "summary": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
-     "summary_original": "",
+     "title": "没有GPS？没问题。",
+     "title_original": "No GPS? No problem.",
+     "summary": "新的“Meridian”导航系统通过将航空图像与地面图像进行匹配，帮助机器人锁定其位置。",
+     "summary_original": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
      "source": "MIT News Robotics",
      "via_kind": "direct",
      "via": "",
@@ -2778,30 +2806,24 @@
      },
      "id": "323f7dcb5cae",
      "verify": {
-      "level": "cross",
-      "count": 2,
+      "level": "single",
+      "count": 1,
       "sources": [
        {
         "name": "MIT News Robotics",
         "url": "https://news.mit.edu/2026/no-gps-no-problem-1210",
         "published": "2026-12-10T13:00:00+08:00",
         "host": "news.mit.edu"
-       },
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-gps-problem-rover-meters.html",
-        "published": "2026-12-10T22:20:04+08:00",
-        "host": "techxplore.com"
        }
       ]
      }
     },
     {
      "board": "overseas",
-     "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-     "title_original": "",
-     "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "ARLOG 将 AutoStore 端口转变为 24/7 自动拣选站",
+     "title_original": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+     "summary": "ARLOG 推出了人工智能视觉机器人分拣系统，可将 AutoStore 端口变成各种仓库货物的连续自动化站。 ARLOG 将 AutoStore 端口转变为 24/7 自动拣选站的帖子首先出现在《机器人报告》上。",
+     "summary_original": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2842,10 +2864,10 @@
     },
     {
      "board": "overseas",
-     "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-     "title_original": "",
-     "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-     "summary_original": "",
+     "title": "World Mechanics 斥资 3000 万美元启动，深入探究为机器人提供动力的人工智能",
+     "title_original": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+     "summary": "Neolab 表示，它将深入神经网络，了解生成式人工智能如何理解物理世界。",
+     "summary_original": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -2886,10 +2908,10 @@
     },
     {
      "board": "overseas",
-     "title": "Inside Neuralink’s brain-controlled robot arm",
-     "title_original": "",
-     "summary": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "Neuralink 脑控机器人手臂内部",
+     "title_original": "Inside Neuralink’s brain-controlled robot arm",
+     "summary": "感恩节期间，Neuralink 用户能够使用该公司的技术独立控制机械臂。 《Neuralink 脑控机器人手臂内部》一文首先出现在《机器人报告》上。",
+     "summary_original": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2930,10 +2952,10 @@
     },
     {
      "board": "overseas",
-     "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-     "title_original": "",
-     "summary": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&J’s Monarch robot for kidney stones appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "外科医生对强生 Monarch 肾结石机器人的看法",
+     "title_original": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+     "summary": "“这真是令人难以置信的兴奋。病人不仅恢复得很好，而且很快就出院了，并且没有结石。”外科医生对强生 Monarch 肾结石机器人的看法首先出现在《机器人报告》上。",
+     "summary_original": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&J’s Monarch robot for kidney stones appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -2974,10 +2996,10 @@
     },
     {
      "board": "overseas",
-     "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-     "title_original": "",
-     "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in humanoid training appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "为什么在人形训练中生物力学准确性比真实感更重要",
+     "title_original": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+     "summary": "1HMX 的 Nexus 将小批量生物力学精确的人体演示转化为人形机器人的可扩展、多模式训练数据。为什么在人形训练中生物力学准确性比真实感更重要，这篇文章首先出现在机器人报告上。",
+     "summary_original": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in humanoid training appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3018,10 +3040,10 @@
     },
     {
      "board": "overseas",
-     "title": "Burro’s mobile robots finding new fields of work",
-     "title_original": "",
-     "summary": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments. The post Burro’s mobile robots finding new fields of work appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "Burro 的移动机器人寻找新的工作领域",
+     "title_original": "Burro’s mobile robots finding new fields of work",
+     "summary": "Burro 正在将其机器人投入铁路站和汽车停车场工作，同时继续为种植者提供服务。它正在投资模拟，以帮助在更广泛的环境中测试其机器人。布罗的移动机器人寻找新工作领域的帖子首先出现在《机器人报告》上。",
+     "summary_original": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments. The post Burro’s mobile robots finding new fields of work appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3062,10 +3084,10 @@
     },
     {
      "board": "overseas",
-     "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
-     "title_original": "",
-     "summary": "With propeller-like legs and record-setting speed, whirligig beetles look like something out of a Dr. Seuss illustration. They not only are the fastest-swimming insects on Earth—able to swim up to 100 body lengths per second—but they can also dive beneath the water to evade predators in under one-tenth of a second.",
-     "summary_original": "",
+     "title": "快速潜水的甲虫激发了可以在水面下滑行的机器人",
+     "title_original": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
+     "summary": "旋转甲虫拥有螺旋桨般的腿和创纪录的速度，看起来就像苏斯博士插图中的东西。它们不仅是地球上游得最快的昆虫（每秒可游 100 倍身体长度），而且还可以在十分之一秒内潜入水下躲避捕食者。",
+     "summary_original": "With propeller-like legs and record-setting speed, whirligig beetles look like something out of a Dr. Seuss illustration. They not only are the fastest-swimming insects on Earth—able to swim up to 100 body lengths per second—but they can also dive beneath the water to evade predators in under one-tenth of a second.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3106,10 +3128,10 @@
     },
     {
      "board": "overseas",
-     "title": "AI helps cyborg cockroaches navigate without camera tracking",
-     "title_original": "",
-     "summary": "When a building collapses, narrow gaps and unstable debris can make searching for survivors dangerous for people and conventional robots. Researchers at The University of Osaka and Diponegoro University in Indonesia have developed an AI-guided system that helps cyborg cockroaches, living insects fitted with small electronics, navigate obstacles without relying on external cameras.",
-     "summary_original": "",
+     "title": "人工智能帮助机器人蟑螂在没有相机跟踪的情况下导航",
+     "title_original": "AI helps cyborg cockroaches navigate without camera tracking",
+     "summary": "当建筑物倒塌时，狭窄的间隙和不稳定的碎片可能会给寻找幸存者的人和传统机器人带来危险。大阪大学和印度尼西亚迪博内哥罗大学的研究人员开发了一种人工智能引导系统，可以帮助机器人蟑螂（一种装有小型电子设备的活昆虫）在不依赖外部摄像头的情况下穿越障碍物。",
+     "summary_original": "When a building collapses, narrow gaps and unstable debris can make searching for survivors dangerous for people and conventional robots. Researchers at The University of Osaka and Diponegoro University in Indonesia have developed an AI-guided system that helps cyborg cockroaches, living insects fitted with small electronics, navigate obstacles without relying on external cameras.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3151,10 +3173,10 @@
     },
     {
      "board": "overseas",
-     "title": "How to train your robot",
-     "title_original": "",
-     "summary": "As industries and businesses deploy robots to automate processes, Sandia National Laboratories is developing technology to take robotic work to the next level. Deploying robots for repetitive tasks, such as assembly-line work or walking up and down steps, is much less complicated than having them navigate spaces such as nuclear facilities and perform tasks that require greater autonomy.",
-     "summary_original": "",
+     "title": "如何训练你的机器人",
+     "title_original": "How to train your robot",
+     "summary": "随着工业和企业部署机器人来实现流程自动化，桑迪亚国家实验室正在开发技术，将机器人工作提升到一个新的水平。部署机器人执行重复性任务（例如装配线工作或上下楼梯）比让机器人在核设施等空间中导航并执行需要更大自主性的任务要简单得多。",
+     "summary_original": "As industries and businesses deploy robots to automate processes, Sandia National Laboratories is developing technology to take robotic work to the next level. Deploying robots for repetitive tasks, such as assembly-line work or walking up and down steps, is much less complicated than having them navigate spaces such as nuclear facilities and perform tasks that require greater autonomy.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3195,10 +3217,10 @@
     },
     {
      "board": "overseas",
-     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
-     "title_original": "",
-     "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks .",
-     "summary_original": "",
+     "title": "俄罗斯希望保护其数据中心免受无人机攻击",
+     "title_original": "Russia Wants to Protect Its Data Centers From Drone Attacks",
+     "summary": "10 月，一波乌克兰无人机袭击袭击了俄罗斯五个地区的五个数据中心，中断了运营，并迫使互联网巨头 Yandex 的两个设施离线。据报道，现在俄罗斯正在开展一项对其数据中心进行无人机防护的活动。根据新规定，所有数据中心运营商都有长达一年的时间要么进入地下，要么建造加固结构，以保护其电力和冷却基础设施免受无人机攻击。",
+     "summary_original": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks .",
      "source": "IEEE Spectrum Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3239,10 +3261,10 @@
     },
     {
      "board": "overseas",
-     "title": "AMD acquires robotics simulation developer Robotec.ai",
-     "title_original": "",
-     "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "AMD 收购机器人仿真开发商 Robotec.ai",
+     "title_original": "AMD acquires robotics simulation developer Robotec.ai",
+     "summary": "该交易是在 AMD 以约 82 亿美元收购李飞飞世界实验室三周后达成的。 AMD 收购机器人模拟开发商 Robotec.ai 的消息首先出现在 The Robot Report 上。",
+     "summary_original": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3283,10 +3305,10 @@
     },
     {
      "board": "overseas",
-     "title": "Inside Motional’s road to driverless robotaxis with Uber",
-     "title_original": "",
-     "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "Motional 与 Uber 合作打造无人驾驶机器人出租车之路",
+     "title_original": "Inside Motional’s road to driverless robotaxis with Uber",
+     "summary": "Motional 首席执行官 Laura Major 解释了该公司为何暂停商业部署、重新设计自动驾驶软件，并在没有安全驾驶员的情况下返回拉斯维加斯大道。 《Inside Motional 与 Uber 合作打造无人驾驶机器人出租车之路》一文首先出现在《机器人报告》上。",
+     "summary_original": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3327,10 +3349,10 @@
     },
     {
      "board": "overseas",
-     "title": "How to choose the right perception for mobile robots",
-     "title_original": "",
-     "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "如何为移动机器人选择正确的感知",
+     "title_original": "How to choose the right perception for mobile robots",
+     "summary": "Orbbec 的工程副总裁分享了 3D 激光雷达、深度摄像头或组合可以为移动机器人提供最大实用价值的地方。 《如何为移动机器人选择正确的感知》一文首先出现在《机器人报告》上。",
+     "summary_original": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3371,10 +3393,10 @@
     },
     {
      "board": "overseas",
-     "title": "The Ups and Downs of Robot Sounds",
-     "title_original": "",
-     "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness).",
-     "summary_original": "",
+     "title": "机器人声音的起伏",
+     "title_original": "The Ups and Downs of Robot Sounds",
+     "summary": "一些最受欢迎的科幻小说机器人并不使用语音进行交流。相反，像 R2-D2、WALL-E 和钢铁巨人这样的机器人依赖于功能性声音（嘟嘟声、呼呼声）、变形性声音（其他声音的改变版本）和情感性声音（表示幸福或悲伤等感觉的旋律模式）。",
+     "summary_original": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness).",
      "source": "IEEE Spectrum Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3415,10 +3437,10 @@
     },
     {
      "board": "overseas",
-     "title": "Digital twin could help robots blast rock more safely and precisely",
-     "title_original": "",
-     "summary": "Researchers have developed a digital-twin framework that could make robotic tunnel blasting safer, more precise and less reliant on human expertise, advancing the automation of underground construction.",
-     "summary_original": "",
+     "title": "数字孪生可以帮助机器人更安全、更精确地爆破岩石",
+     "title_original": "Digital twin could help robots blast rock more safely and precisely",
+     "summary": "研究人员开发了一种数字孪生框架，可以使机器人隧道爆破更安全、更精确，减少对人类专业知识的依赖，从而推进地下施工的自动化。",
+     "summary_original": "Researchers have developed a digital-twin framework that could make robotic tunnel blasting safer, more precise and less reliant on human expertise, advancing the automation of underground construction.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3459,10 +3481,10 @@
     },
     {
      "board": "overseas",
-     "title": "Put the right intelligence in the right place",
-     "title_original": "",
-     "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "将正确的情报放在正确的地方",
+     "title_original": "Put the right intelligence in the right place",
+     "summary": "本周的嘉宾 Nagesh Puppala 是英特尔公司物理人工智能和机器人部门的总经理，负责战略和执行。 《将正确的情报放在正确的地方》一文首先出现在《机器人报告》上。",
+     "summary_original": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3503,10 +3525,10 @@
     },
     {
      "board": "overseas",
-     "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-     "title_original": "",
-     "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
-     "summary_original": "",
+     "title": "Inbolt 3D 视觉在优傲机器人的 Gen 7 控制器上运行",
+     "title_original": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+     "summary": "UR 客户可以使用 Inbolt 的技术来完成从螺丝拧紧和机器维护到机架装载和卸垛等任务。在优傲机器人第 7 代控制器上运行的后 Inbolt 3D 视觉首先出现在《机器人报告》上。",
+     "summary_original": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
      "source": "The Robot Report",
      "via_kind": "direct",
      "via": "",
@@ -3547,10 +3569,10 @@
     },
     {
      "board": "overseas",
-     "title": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes",
-     "title_original": "",
-     "summary": "Microrobots have great potential in biomedicine. They could be used for targeted drug delivery and minimally invasive interventional treatment, but only if they can navigate precisely through intricate vascular networks. Manual operation is not intuitive, and the microrobots are easily lost during navigation, so stable and reliable autonomous navigation in clinical settings is crucial.",
-     "summary_original": "",
+     "title": "AI 训练微型机器人在 10 分钟内导航模拟血管",
+     "title_original": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes",
+     "summary": "微型机器人在生物医学领域具有巨大的潜力。它们可用于靶向药物输送和微创介入治疗，但前提是它们能够精确地穿过复杂的血管网络。手动操作不直观，且微型机器人在导航过程中容易丢失，因此临床环境中稳定可靠的自主导航至关重要。",
+     "summary_original": "Microrobots have great potential in biomedicine. They could be used for targeted drug delivery and minimally invasive interventional treatment, but only if they can navigate precisely through intricate vascular networks. Manual operation is not intuitive, and the microrobots are easily lost during navigation, so stable and reliable autonomous navigation in clinical settings is crucial.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3591,10 +3613,10 @@
     },
     {
      "board": "overseas",
-     "title": "Video Friday: The Robot You’ll Want to Hug",
-     "title_original": "",
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense…",
-     "summary_original": "",
+     "title": "周五视频：你想要拥抱的机器人",
+     "title_original": "Video Friday: The Robot You’ll Want to Hug",
+     "summary": "Video Friday 是您每周精选的精彩机器人视频，由您在 IEEE Spectrum 机器人领域的朋友收集。我们还发布了未来几个月即将举行的机器人活动的每周日历。请将您的活动发送给我们以供收录。 Humanoids 2026：2026 年 12 月 6-9 日，加利福尼亚州圣克拉拉 欣赏今天的视频！ Verne Robotics 推出了 Ardan，这是一款通用机器人，旨在使自动化在日常业务中实用化，而无需花费……",
+     "summary_original": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense…",
      "source": "IEEE Spectrum Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3638,10 +3660,10 @@
     },
     {
      "board": "overseas",
-     "title": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
-     "title_original": "",
-     "summary": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape.",
-     "summary_original": "",
+     "title": "不规则的蜘蛛网形状激发了高灵敏度机器人传感器的设计",
+     "title_original": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
+     "summary": "由瑞士洛桑联邦理工学院 (EPFL) 领导的研究人员与英国布里斯托大学合作，证明蜘蛛网不仅具有弹性，而且因其形状而可以成为强大的信息传输器。",
+     "summary_original": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3682,10 +3704,10 @@
     },
     {
      "board": "overseas",
-     "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
-     "title_original": "",
-     "summary": "A humanoid, AI-powered robot turned heads and raised eyebrows when it strode down New York's packed Fifth Avenue on Thursday.",
-     "summary_original": "",
+     "title": "人形人工智能机器人试图赢得持怀疑态度的纽约人的支持",
+     "title_original": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+     "summary": "周四，一个由人工智能驱动的人形机器人在纽约拥挤的第五大道上大步走来时，引起了人们的回头率和眉毛。",
+     "summary_original": "A humanoid, AI-powered robot turned heads and raised eyebrows when it strode down New York's packed Fifth Avenue on Thursday.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3726,10 +3748,10 @@
     },
     {
      "board": "overseas",
-     "title": "Remotely operated water-driven robotic hand combines strength and flexibility",
-     "title_original": "",
-     "summary": "A research team has developed a human-sized robotic hand operated remotely through long, narrow water-filled tubes. The hand combines firm grasping with an adjustable response to external movement, without sensors or active electronics on the hand itself. The study has been accepted for presentation at the 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint server.",
-     "summary_original": "",
+     "title": "远程操作的水驱动机器人手结合了力量和灵活性",
+     "title_original": "Remotely operated water-driven robotic hand combines strength and flexibility",
+     "summary": "一个研究小组开发了一种人类大小的机械手，可以通过又长又窄的充满水的管子进行远程操作。该手将牢固的抓握与对外部运动的可调节响应结合起来，手本身没有传感器或有源电子设备。该研究已被接受在 2026 年 IEEE-RAS 第 25 届人形机器人国际会议（Humanoids 2026）上发表，并发布在 arXiv 预印本服务器上。",
+     "summary_original": "A research team has developed a human-sized robotic hand operated remotely through long, narrow water-filled tubes. The hand combines firm grasping with an adjustable response to external movement, without sensors or active electronics on the hand itself. The study has been accepted for presentation at the 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint server.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3770,10 +3792,10 @@
     },
     {
      "board": "overseas",
-     "title": "Doc2DT: AI that turns robot drawings into digital twins",
-     "title_original": "",
-     "summary": "A research team led by professor Sang Won Lee of the School of Mechanical Engineering at Sungkyunkwan University, with doctoral candidate Yongho Lee as the study's first author, has published \"Doc2DT,\" an artificial intelligence framework that autonomously builds precise digital twins, or virtual models, of industrial robots using only engineering drawings and manuals in document form, in the journal Advanced Engineering Informatics.",
-     "summary_original": "",
+     "title": "Doc2DT：将机器人绘图转化为数字孪生的人工智能",
+     "title_original": "Doc2DT: AI that turns robot drawings into digital twins",
+     "summary": "由成均馆大学机械工程学院教授 Sang Won Lee 领导的研究小组，博士研究生 Yongho Lee 是该研究的第一作者，在《高级工程信息学》杂志上发表了“Doc2DT”，这是一种人工智能框架，仅使用工程图纸和文档形式的手册即可自主构建工业机器人的精确数字双胞胎或虚拟模型。",
+     "summary_original": "A research team led by professor Sang Won Lee of the School of Mechanical Engineering at Sungkyunkwan University, with doctoral candidate Yongho Lee as the study's first author, has published \"Doc2DT,\" an artificial intelligence framework that autonomously builds precise digital twins, or virtual models, of industrial robots using only engineering drawings and manuals in document form, in the journal Advanced Engineering Informatics.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3814,10 +3836,10 @@
     },
     {
      "board": "overseas",
-     "title": "AI teaches robots to hand over construction tools the safe way",
-     "title_original": "",
-     "summary": "On a busy construction site, a missing tool costs more than time. Workers on ladders or scaffolds climb down to fetch a screwdriver or wrench, and a tool dropped from height is a serious hazard. Others bend over toolboxes again and again, which strains the body over time. A robot assistant that brings tools to workers could help, but only if it hands them over safely.",
-     "summary_original": "",
+     "title": "人工智能教机器人以安全的方式移交施工工具",
+     "title_original": "AI teaches robots to hand over construction tools the safe way",
+     "summary": "在繁忙的建筑工地上，缺少工具所花费的成本比时间还要高。梯子或脚手架上的工人爬下来取螺丝刀或扳手，从高处掉落的工具会造成严重危险。其他人则一次又一次地弯腰操作工具箱，随着时间的推移，这会给身体带来压力。为工人带来工具的机器人助手可以提供帮助，但前提是它能够安全地交付工具。",
+     "summary_original": "On a busy construction site, a missing tool costs more than time. Workers on ladders or scaffolds climb down to fetch a screwdriver or wrench, and a tool dropped from height is a serious hazard. Others bend over toolboxes again and again, which strains the body over time. A robot assistant that brings tools to workers could help, but only if it hands them over safely.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3858,10 +3880,10 @@
     },
     {
      "board": "overseas",
-     "title": "Why people in an experiment followed flawed robots into mortal danger",
-     "title_original": "",
-     "summary": "Nearly three out of five participants in a virtual reality study followed an AI robot into mortal danger even after watching the machine lose its way and admit mistakes.",
-     "summary_original": "",
+     "title": "为什么实验中的人们会跟随有缺陷的机器人陷入致命危险",
+     "title_original": "Why people in an experiment followed flawed robots into mortal danger",
+     "summary": "在虚拟现实研究中，近五分之三的参与者跟随人工智能机器人陷入致命危险，即使是在看到机器迷路并承认错误后。",
+     "summary_original": "Nearly three out of five participants in a virtual reality study followed an AI robot into mortal danger even after watching the machine lose its way and admit mistakes.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3902,10 +3924,10 @@
     },
     {
      "board": "overseas",
-     "title": "Chemical cocktail grows stronger living muscles for robots",
-     "title_original": "",
-     "summary": "A neat new muscle-building cocktail gives biohybrid robots a boost, making them stronger than before. Researchers at the University of Tokyo mixed up a variety of chemical concoctions based on ingredients known to improve cell growth in the lab. The result is a cocktail they've called NODA (Neural-medium Optimized Differentiation Additives), which creates more mature and stronger muscle tissues from immortal muscle cells (a type of lab-made cell that can r…",
-     "summary_original": "",
+     "title": "化学鸡尾酒为机器人增强活体肌肉",
+     "title_original": "Chemical cocktail grows stronger living muscles for robots",
+     "summary": "一种巧妙的新型增肌鸡尾酒为生物混合机器人提供了动力，使它们比以前更强壮。东京大学的研究人员在实验室中混合了多种基于已知可促进细胞生长的成分的化学混合物。他们的成果是一种名为 NODA（神经介质优化分化添加剂）的鸡尾酒，它可以利用不朽的肌肉细胞（一种实验室制造的细胞，可以...",
+     "summary_original": "A neat new muscle-building cocktail gives biohybrid robots a boost, making them stronger than before. Researchers at the University of Tokyo mixed up a variety of chemical concoctions based on ingredients known to improve cell growth in the lab. The result is a cocktail they've called NODA (Neural-medium Optimized Differentiation Additives), which creates more mature and stronger muscle tissues from immortal muscle cells (a type of lab-made cell that can r…",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3946,10 +3968,10 @@
     },
     {
      "board": "overseas",
-     "title": "Walking biohybrid robots combine embedded electronics with organic muscles",
-     "title_original": "",
-     "summary": "Using lab-grown living muscle and custom conductive fibers for wiring, Northwestern University engineers have developed a new biohybrid robot that moves with sensory feedback. Nearly the size of a sugar cube, the robot comprises two parallel bundles of organic muscle that, when supplied with electricity through custom bioelectronic threads, can translate muscle contraction into crawling or walking.",
-     "summary_original": "",
+     "title": "行走生物混合机器人将嵌入式电子设备与有机肌肉相结合",
+     "title_original": "Walking biohybrid robots combine embedded electronics with organic muscles",
+     "summary": "西北大学的工程师利用实验室培养的活体肌肉和定制的导电纤维进行布线，开发出了一种新型生物混合机器人，可以通过感觉反馈移动。该机器人的大小接近方糖，由两束平行的有机肌肉组成，当通过定制的生物电子线供电时，可以将肌肉收缩转化为爬行或行走。",
+     "summary_original": "Using lab-grown living muscle and custom conductive fibers for wiring, Northwestern University engineers have developed a new biohybrid robot that moves with sensory feedback. Nearly the size of a sugar cube, the robot comprises two parallel bundles of organic muscle that, when supplied with electricity through custom bioelectronic threads, can translate muscle contraction into crawling or walking.",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -3990,10 +4012,10 @@
     },
     {
      "board": "overseas",
-     "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop",
-     "title_original": "",
-     "summary": "Robots are designed to perform specific tasks. In manufacturing, they're good at rapid, repeated, exacting movements. But are they adept at actions requiring the fine dexterity of a human hand?",
-     "summary_original": "",
+     "title": "开源、可 3D 打印的机器人手倒酒时不会洒出一滴",
+     "title_original": "Open-source, 3D-printable robotic hand pours wine without spilling a drop",
+     "summary": "机器人被设计用来执行特定任务。在制造业中，他们擅长快速、重复、精确的动作。但它们是否擅长执行需要人手般灵巧的动作呢？",
+     "summary_original": "Robots are designed to perform specific tasks. In manufacturing, they're good at rapid, repeated, exacting movements. But are they adept at actions requiring the fine dexterity of a human hand?",
      "source": "TechXplore Robotics",
      "via_kind": "direct",
      "via": "",
@@ -4034,54 +4056,10 @@
     },
     {
      "board": "overseas",
-     "title": "Robots in customer service? Many find them creepy—unless they're buying something embarrassing",
-     "title_original": "",
-     "summary": "The use of humanlike robots for customer service is growing rapidly and expected to become more widespread. A new study indicates that the robots come with a significant drawback: People find them creepy and off-putting.",
-     "summary_original": "",
-     "source": "TechXplore Robotics",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://techxplore.com/news/2026-12-robots-customer-creepy-theyre-buying.html",
-     "published": "2026-12-02T23:20:07+08:00",
-     "lang": "en",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：robots",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "5978cd57f22f",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "TechXplore Robotics",
-        "url": "https://techxplore.com/news/2026-12-robots-customer-creepy-theyre-buying.html",
-        "published": "2026-12-02T23:20:07+08:00",
-        "host": "techxplore.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "overseas",
-     "title": "A new form of memory helps robots learn complex skills",
-     "title_original": "",
-     "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-     "summary_original": "",
+     "title": "一种新的记忆形式可以帮助机器人学习复杂的技能",
+     "title_original": "A new form of memory helps robots learn complex skills",
+     "summary": "该方法使用大型视觉语言模型来教导较小的模型如何记住机器人周围环境的关键细节，从而使机器更具反应性和足智多谋。",
+     "summary_original": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
      "source": "MIT News Robotics",
      "via_kind": "direct",
      "via": "",
@@ -4122,10 +4100,10 @@
     },
     {
      "board": "overseas",
-     "title": "There’s a lot of open-source robotics data all of a sudden",
-     "title_original": "",
-     "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-     "summary_original": "",
+     "title": "突然出现大量开源机器人数据",
+     "title_original": "There’s a lot of open-source robotics data all of a sudden",
+     "summary": "Hugging Face 半年度开源状况报告中的一个重要数据是：共享机器人数据的人数大幅增加。",
+     "summary_original": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -4166,10 +4144,10 @@
     },
     {
      "board": "overseas",
-     "title": "4 things you need to know before buying a drone",
-     "title_original": "",
-     "summary": "Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly.",
-     "summary_original": "",
+     "title": "购买无人机前你需要了解的 4 件事",
+     "title_original": "4 things you need to know before buying a drone",
+     "summary": "购买无人机？了解 250 克注册规则、远程 ID、第 107 部分和 FCC 限制如何影响您可以购买和飞行的物品。",
+     "summary_original": "Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly.",
      "source": "Engadget",
      "via_kind": "direct",
      "via": "",
@@ -4210,10 +4188,10 @@
     },
     {
      "board": "overseas",
-     "title": "Comau advances industrial AI in battery manufacturing and intralogistics",
-     "title_original": "",
-     "summary": "Comau is applying industrial artificial intelligence to battery manufacturing and intralogistics through two European research projects, euroFMX and GRAIL. The projects are intended to test how generative AI and robotics can support industrial processes under real operating conditions, with Comau contributing expertise and validation facilities. In euroFMX, the company is working on a pilot to […]",
-     "summary_original": "",
+     "title": "柯马在电池制造和内部物流领域推进工业人工智能",
+     "title_original": "Comau advances industrial AI in battery manufacturing and intralogistics",
+     "summary": "柯马正在通过两个欧洲研究项目 euroFMX 和 GRAIL 将工业人工智能应用于电池制造和内部物流。这些项目旨在测试生成式人工智能和机器人技术如何在实际操作条件下支持工业流程，柯马将提供专业知识和验证设施。在 euroFMX，该公司正在开展试点工作 [...]",
+     "summary_original": "Comau is applying industrial artificial intelligence to battery manufacturing and intralogistics through two European research projects, euroFMX and GRAIL. The projects are intended to test how generative AI and robotics can support industrial processes under real operating conditions, with Comau contributing expertise and validation facilities. In euroFMX, the company is working on a pilot to […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4258,10 +4236,10 @@
     },
     {
      "board": "overseas",
-     "title": "GITEX 2026 highlights physical AI in cities, transport and factories",
-     "title_original": "",
-     "summary": "GITEX Global 2026 concluded in Dubai with demonstrations of physical AI spanning urban infrastructure, autonomous mobility and industrial robotics. The event ran at Dubai Exhibition Centre in Expo City Dubai from December 8 to 11, following the GITEX Summit on December 7. Its programme examined how AI-enabled systems might connect city services, operate in factories […]",
-     "summary_original": "",
+     "title": "GITEX 2026 强调城市、交通和工厂中的物理人工智能",
+     "title_original": "GITEX 2026 highlights physical AI in cities, transport and factories",
+     "summary": "GITEX Global 2026 在迪拜闭幕，展示了涵盖城市基础设施、自主移动和工业机器人的物理人工智能。继 12 月 7 日举行的 GITEX 峰会之后，该活动于 12 月 8 日至 11 日在迪拜世博城的迪拜展览中心举行。其项目探讨了人工智能系统如何连接城市服务、在工厂中运行 […]",
+     "summary_original": "GITEX Global 2026 concluded in Dubai with demonstrations of physical AI spanning urban infrastructure, autonomous mobility and industrial robotics. The event ran at Dubai Exhibition Centre in Expo City Dubai from December 8 to 11, following the GITEX Summit on December 7. Its programme examined how AI-enabled systems might connect city services, operate in factories […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4305,10 +4283,10 @@
     },
     {
      "board": "overseas",
-     "title": "Interview with Aseon Labs engineer: Robotic pit stops for robotaxis",
-     "title_original": "",
-     "summary": "Aseon Labs is developing robotic pit stops intended to handle recurring charging, cleaning and inspection work for autonomous vehicle fleets. In a written interview with Robotics & Automation News, founding robotics engineer Archana Kashikar describes the company’s plan to place service pods close to passenger demand, so vehicles spend less time travelling back to depots […]",
-     "summary_original": "",
+     "title": "专访 Aseon Labs 工程师：机器人轴的机器人进站",
+     "title_original": "Interview with Aseon Labs engineer: Robotic pit stops for robotaxis",
+     "summary": "Aseon Labs 正在开发机器人维修站，旨在处理自动驾驶车队的重复充电、清洁和检查工作。在《机器人与自动化新闻》的书面采访中，创始机器人工程师 Archana Kashikar 描述了该公司计划将服务舱放置在靠近乘客需求的位置，以便车辆花更少的时间返回停车场 [...]",
+     "summary_original": "Aseon Labs is developing robotic pit stops intended to handle recurring charging, cleaning and inspection work for autonomous vehicle fleets. In a written interview with Robotics & Automation News, founding robotics engineer Archana Kashikar describes the company’s plan to place service pods close to passenger demand, so vehicles spend less time travelling back to depots […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4349,10 +4327,10 @@
     },
     {
      "board": "overseas",
-     "title": "FMC³ Robotics wins both RoboSynChallenge stages",
-     "title_original": "",
-     "summary": "FMC³ Robotics ranked first in both the simulation evaluation and real-robot final of RoboSynChallenge, a NeurIPS 2026 Competition Track event that tested how robots could learn two-arm manipulation tasks from limited demonstrations and simulated training data. The team said it began with 60 real demonstrations per task, aligned its simulator with the physical setup and […]",
-     "summary_original": "",
+     "title": "FMC³ Robotics 赢得 RoboSynChallenge 两个赛段",
+     "title_original": "FMC³ Robotics wins both RoboSynChallenge stages",
+     "summary": "FMC³ Robotics 在 RoboSynChallenge 的模拟评估和真实机器人决赛中均排名第一，RoboSynChallenge 是一项 NeurIPS 2026 竞赛赛道活动，旨在测试机器人如何从有限的演示和模拟训练数据中学习双臂操纵任务。该团队表示，它从每个任务 60 次真实演示开始，将模拟器与物理设置保持一致，并且 [...]",
+     "summary_original": "FMC³ Robotics ranked first in both the simulation evaluation and real-robot final of RoboSynChallenge, a NeurIPS 2026 Competition Track event that tested how robots could learn two-arm manipulation tasks from limited demonstrations and simulated training data. The team said it began with 60 real demonstrations per task, aligned its simulator with the physical setup and […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4393,10 +4371,10 @@
     },
     {
      "board": "overseas",
-     "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
-     "title_original": "",
-     "summary": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company’s Kyro robot combines wheels and legs to address the different terrain encountered during industrial inspection and security patrols. Its NovaArm system (main picture), […]",
-     "summary_original": "",
+     "title": "采访 AMC Robotics 首席执行官：“我们更愿意通过部署而不是演示来衡量”",
+     "title_original": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
+     "summary": "AMC Robotics 正准备在拉斯维加斯举行的 CES 2027 上展示其自主四足机器人和人工智能驱动的机械臂，该公司致力于扩大其商业机器人业务。该公司的 Kyro 机器人结合了轮子和腿，可以应对工业检查和安全巡逻过程中遇到的不同地形。其 NovaArm 系统（主图），[...]",
+     "summary_original": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company’s Kyro robot combines wheels and legs to address the different terrain encountered during industrial inspection and security patrols. Its NovaArm system (main picture), […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4437,10 +4415,10 @@
     },
     {
      "board": "overseas",
-     "title": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
-     "title_original": "",
-     "summary": "As physical AI attracts increasing attention, the technologies that enable robots to operate are becoming an important focus for investors, according to a new report from Wells Fargo. The report, Physical AI and Robotics: Where Capital Is Going and Returns Are Emerging, examines the commercial evidence behind automation and the changing distribution of capital across […]",
-     "summary_original": "",
+     "title": "采访富国银行的约翰·胡贝尔：“我们需要区分技术进步和商业准备度”",
+     "title_original": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
+     "summary": "富国银行的一份新报告显示，随着物理人工智能越来越受到关注，使机器人能够操作的技术正成为投资者的重要关注点。该报告《物理人工智能和机器人：资本流向和回报正在出现》研究了自动化背后的商业证据以及资本分布的变化[...]",
+     "summary_original": "As physical AI attracts increasing attention, the technologies that enable robots to operate are becoming an important focus for investors, according to a new report from Wells Fargo. The report, Physical AI and Robotics: Where Capital Is Going and Returns Are Emerging, examines the commercial evidence behind automation and the changing distribution of capital across […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4481,10 +4459,10 @@
     },
     {
      "board": "overseas",
-     "title": "Researchers develop approach to keep language models from controlling robots directly",
-     "title_original": "",
-     "summary": "Researchers at Rensselaer Polytechnic Institute are developing a robotic decision-making architecture that separates language processing from decisions about physical actions. The approach, called HARMONIC, uses a reasoning agent known as OntoAgent to assess whether it has sufficient knowledge to act, rather than relying on a large language model to determine a robot’s next move. For […]",
-     "summary_original": "",
+     "title": "研究人员开发出阻止语言模型直接控制机器人的方法",
+     "title_original": "Researchers develop approach to keep language models from controlling robots directly",
+     "summary": "伦斯勒理工学院的研究人员正在开发一种机器人决策架构，将语言处理与身体动作决策分开。这种名为 HARMONIC 的方法使用名为 OntoAgent 的推理代理来评估它是否拥有足够的知识来采取行动，而不是依赖大型语言模型来确定机器人的下一步行动。为了 […]",
+     "summary_original": "Researchers at Rensselaer Polytechnic Institute are developing a robotic decision-making architecture that separates language processing from decisions about physical actions. The approach, called HARMONIC, uses a reasoning agent known as OntoAgent to assess whether it has sufficient knowledge to act, rather than relying on a large language model to determine a robot’s next move. For […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4525,10 +4503,10 @@
     },
     {
      "board": "overseas",
-     "title": "DHL, Oxa and Applied EV advance autonomous baggage handling at Heathrow",
-     "title_original": "",
-     "summary": "DHL Supply Chain, Oxa and Applied EV have announced the next phase of an autonomous logistics program at Heathrow Airport. The companies will validate electric robots from Applied EV, powered by Oxa’s autonomous driving technology, in live airside conditions. The program builds on a 2024 trial in which DHL and Oxa completed 1,300 km of […]",
-     "summary_original": "",
+     "title": "DHL、Oxa 和 Applied EV 在希思罗机场推进自动行李处理",
+     "title_original": "DHL, Oxa and Applied EV advance autonomous baggage handling at Heathrow",
+     "summary": "DHL Supply Chain、Oxa 和 Applied EV 宣布在希思罗机场实施下一阶段的自主物流计划。两家公司将在现场空侧条件下验证 Applied EV 的电动机器人，该机器人由 Oxa 的自动驾驶技术提供支持。该计划以 2024 年的一项试验为基础，其中 DHL 和 Oxa 完成了 1,300 公里的[…]",
+     "summary_original": "DHL Supply Chain, Oxa and Applied EV have announced the next phase of an autonomous logistics program at Heathrow Airport. The companies will validate electric robots from Applied EV, powered by Oxa’s autonomous driving technology, in live airside conditions. The program builds on a 2024 trial in which DHL and Oxa completed 1,300 km of […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4569,10 +4547,10 @@
     },
     {
      "board": "overseas",
-     "title": "Augmentus introduces free trial of AI-powered robot programming software",
-     "title_original": "",
-     "summary": "Augmentus has introduced a seven-day free trial of AutoPath, its browser-based robot programming software for industrial manufacturing. Users can upload a CAD or STEP file and describe the manufacturing task, allowing the software to generate a robot path. The trial includes AI path planning, simulation and the ability to export native robot code. Augmentus is […]",
-     "summary_original": "",
+     "title": "Augmentus 推出人工智能机器人编程软件免费试用版",
+     "title_original": "Augmentus introduces free trial of AI-powered robot programming software",
+     "summary": "Augmentus 推出了 AutoPath 7 天免费试用版，这是其基于浏览器的工业制造机器人编程软件。用户可以上传 CAD 或 STEP 文件并描述制造任务，从而使软件生成机器人路径。该试验包括人工智能路径规划、模拟和导出本机机器人代码的能力。奥格门图斯是[…]",
+     "summary_original": "Augmentus has introduced a seven-day free trial of AutoPath, its browser-based robot programming software for industrial manufacturing. Users can upload a CAD or STEP file and describe the manufacturing task, allowing the software to generate a robot path. The trial includes AI path planning, simulation and the ability to export native robot code. Augmentus is […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4613,10 +4591,10 @@
     },
     {
      "board": "overseas",
-     "title": "Wing and Walmart launch drone delivery across Greater Tampa",
-     "title_original": "",
-     "summary": "Wing and Walmart have started drone delivery services across Greater Tampa, Florida, offering deliveries from multiple Walmart Supercenters in as little as 30 minutes. The service began on December 9 and extends the companies’ existing Florida delivery network to tens of thousands of local households, businesses and vacation rentals, according to Wing. Customers can order […]",
-     "summary_original": "",
+     "title": "Wing 和沃尔玛在大坦帕地区推出无人机送货服务",
+     "title_original": "Wing and Walmart launch drone delivery across Greater Tampa",
+     "summary": "Wing 和沃尔玛已在佛罗里达州大坦帕地区启动无人机送货服务，可在短短 30 分钟内从多个沃尔玛超级中心提供送货服务。 Wing 表示，这项服务于 12 月 9 日开始，将公司现有的佛罗里达州送货网络扩展到数以万计的当地家庭、企业和度假屋。客户可以订购[...]",
+     "summary_original": "Wing and Walmart have started drone delivery services across Greater Tampa, Florida, offering deliveries from multiple Walmart Supercenters in as little as 30 minutes. The service began on December 9 and extends the companies’ existing Florida delivery network to tens of thousands of local households, businesses and vacation rentals, according to Wing. Customers can order […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4657,10 +4635,10 @@
     },
     {
      "board": "overseas",
-     "title": "Si-Ware introduces material sensing technology for physical AI",
-     "title_original": "",
-     "summary": "Si-Ware Systems has launched Hyperception, a sensing platform designed to help robots and other intelligent devices identify the materials they encounter. The technology combines a compact sensor with AI trained for specific applications, allowing machines to distinguish materials, estimate their composition and detect changes. Si-Ware says the technology is intended to complement cameras and other […]",
-     "summary_original": "",
+     "title": "Si-Ware 推出用于物理 AI 的材料传感技术",
+     "title_original": "Si-Ware introduces material sensing technology for physical AI",
+     "summary": "Si-Ware Systems 推出了 Hyperception，这是一个传感平台，旨在帮助机器人和其他智能设备识别它们遇到的材料。该技术将紧凑型传感器与针对特定应用训练的人工智能相结合，使机器能够区分材料、估计其成分并检测变化。 Si-Ware 表示，该技术旨在补充相机和其他[...]",
+     "summary_original": "Si-Ware Systems has launched Hyperception, a sensing platform designed to help robots and other intelligent devices identify the materials they encounter. The technology combines a compact sensor with AI trained for specific applications, allowing machines to distinguish materials, estimate their composition and detect changes. Si-Ware says the technology is intended to complement cameras and other […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4701,10 +4679,10 @@
     },
     {
      "board": "overseas",
-     "title": "Humanoid CEO outlines predictions for humanoid robotics in 2027",
-     "title_original": "",
-     "summary": "Artem Sokolov, founder and CEO of London-based robotics company Humanoid, expects wheeled humanoids to lead early industrial adoption in 2027. Sokolov identifies five trends that he believes will shape the industry over the coming year, with commercial requirements increasingly influencing robot design and development. He expects companies developing their own hardware, AI and software to […]",
-     "summary_original": "",
+     "title": "Humanoid CEO 概述了 2027 年人形机器人的预测",
+     "title_original": "Humanoid CEO outlines predictions for humanoid robotics in 2027",
+     "summary": "总部位于伦敦的机器人公司 Humanoid 的创始人兼首席执行官 Artem Sokolov 预计轮式类人机器人将在 2027 年引领早期工业应用。Sokolov 指出了他认为将在未来一年塑造行业的五种趋势，商业需求日益影响机器人的设计和开发。他希望开发自己的硬件、人工智能和软件的公司能够[...]",
+     "summary_original": "Artem Sokolov, founder and CEO of London-based robotics company Humanoid, expects wheeled humanoids to lead early industrial adoption in 2027. Sokolov identifies five trends that he believes will shape the industry over the coming year, with commercial requirements increasingly influencing robot design and development. He expects companies developing their own hardware, AI and software to […]",
      "source": "Robotics & Automation News",
      "via_kind": "direct",
      "via": "",
@@ -4745,10 +4723,10 @@
     },
     {
      "board": "overseas",
-     "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
-     "title_original": "",
-     "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-robot coordination to enable resilient, energy-aware autonomy across underwater, surface, and aerial systems. Her work advances […]",
-     "summary_original": "",
+     "title": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian",
+     "title_original": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
+     "summary": "克莱尔与普渡大学的尼娜·马哈茂迪安 (Nina Mahmoudian) 讨论了如何增强机器人执行长期任务的弹性和耐力。尼娜·马哈茂迪安 (Nina Mahmoudian) 是普渡大学机械工程系教授。她的研究整合了机器学习、自适应控制、任务规划和多机器人协调，以实现水下、水面和空中系统的弹性、能量感知自主。她的工作取得了进展 […]",
+     "summary_original": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-robot coordination to enable resilient, energy-aware autonomy across underwater, surface, and aerial systems. Her work advances […]",
      "source": "Robohub",
      "via_kind": "direct",
      "via": "",
@@ -4789,10 +4767,62 @@
     },
     {
      "board": "overseas",
-     "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
-     "title_original": "",
-     "summary": "Seattle-based robotics startup Reflection Robotics Inc. launched today, unveiling a precision manufacturing robot foundation model that can learn new workflows in a day rather than months. The company also announced it closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, to fuel development.",
-     "summary_original": "",
+     "title": "黑森林收购前沿机器人实验室 Mimic 以构建下一代学习系统",
+     "title_original": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+     "summary": "Black Forest Labs Inc. 以其用于图像和视频生成的 FLUX 开源人工智能模型而闻名，今天宣布它已收购 Mimic Robotics AG，​​这是一家总部位于苏黎世的机器人学习公司。两家公司没有透露此次收购的价值，只是表示这是一笔“九位数的交易”。这笔交易标志着最大的收购 [...] 黑森林收购前沿机器人实验室 Mimic 以构建下一代学习系统和...",
+     "summary_original": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it has acquired Mimic Robotics AG, a Zurich-based robotic learning company. The companies did not reveal the value of the acquisition, other than stating it was a “nine-figure deal.” The deal marks the largest acquisition […] The post Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems a…",
+     "source": "SiliconANGLE AI",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+     "published": "2026-12-11T00:20:16+08:00",
+     "lang": "en",
+     "companies": [
+      "Figure"
+     ],
+     "segment": "材料与结构件",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：robotics",
+       "环节：材料与结构件"
+      ],
+      "flags": [],
+      "segment": "材料与结构件"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "2dce81b930e4",
+     "verify": {
+      "level": "cross",
+      "count": 2,
+      "sources": [
+       {
+        "name": "SiliconANGLE AI",
+        "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+        "published": "2026-12-11T00:20:16+08:00",
+        "host": "siliconangle.com"
+       },
+       {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+        "published": "2026-12-11T05:46:09+08:00",
+        "host": "therobotreport.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "overseas",
+     "title": "Reflection Robotics 推出新模型，彻底改变电子制造",
+     "title_original": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
+     "summary": "这是物理人工智能大肆宣传的季节，但 Reflection Robotics 采取了更为安静的方式。该团队于 7 月份完成了由 Cota Capital 和 Fusion Fund 共同领投的 1200 万美元种子轮融资，计划训练一个深度学习模型，可以快速教会如何执行精确任务。 “我们告诉他保持隐秘[...]",
+     "summary_original": "Seattle-based robotics startup Reflection Robotics Inc. launched today, unveiling a precision manufacturing robot foundation model that can learn new workflows in a day rather than months. The company also announced it closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, to fuel development.",
      "source": "SiliconANGLE AI",
      "via_kind": "direct",
      "via": "",
@@ -4841,14 +4871,14 @@
      },
      "links": [
       {
-       "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
+       "title": "Reflection Robotics 推出新模型，彻底改变电子制造",
        "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
        "source": "SiliconANGLE AI",
        "published": "2026-12-10T01:40:23+08:00",
        "host": "siliconangle.com"
       },
       {
-       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+       "title": "Reflection Robotics的新模型旨在一次性电子制造",
        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
        "source": "TechCrunch Robotics",
        "published": "2026-12-09T20:00:00+08:00",
@@ -4859,10 +4889,10 @@
     },
     {
      "board": "overseas",
-     "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
-     "title_original": "",
-     "summary": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the extra hand you need? This is […]",
-     "summary_original": "",
+     "title": "你能帮我一下吗？研究人员正在开发可穿戴机器人肢体",
+     "title_original": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+     "summary": "图片取自剑桥大学 YouTube 视频。作者：Alessia Noccaro，纽卡斯尔大学 您有多少次在提着东西时要求别人帮您开门，或者在您满怀购物的时候摸索前门钥匙？如果您能为自己提供所需的额外帮助，那不是很好吗？这是 […]",
+     "summary_original": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the extra hand you need? This is […]",
      "source": "Robohub",
      "via_kind": "direct",
      "via": "",
@@ -4903,10 +4933,10 @@
     },
     {
      "board": "overseas",
-     "title": "IROS 2026 – Robots, read the room",
-     "title_original": "",
-     "summary": "This year, the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) took place in Pittsburgh. Set against a backdrop of yellow steel bridges and leafy streets, the city felt like steelworks being slowly overtaken by forest. As an old industrial powerhouse, it was an apt place to usher in a new generation of industrial […]",
-     "summary_original": "",
+     "title": "IROS 2026 – 机器人，阅读房间",
+     "title_original": "IROS 2026 – Robots, read the room",
+     "summary": "今年，IEEE/RSJ 智能机器人与系统国际会议 (IROS) 在匹兹堡举行。以黄色钢桥和绿树成荫的街道为背景，这座城市感觉就像钢铁厂正在慢慢被森林取代。作为一个古老的工业强国，它是迎来新一代工业的合适场所[…]",
+     "summary_original": "This year, the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) took place in Pittsburgh. Set against a backdrop of yellow steel bridges and leafy streets, the city felt like steelworks being slowly overtaken by forest. As an old industrial powerhouse, it was an apt place to usher in a new generation of industrial […]",
      "source": "Robohub",
      "via_kind": "direct",
      "via": "",
@@ -4947,10 +4977,10 @@
     },
     {
      "board": "overseas",
-     "title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
-     "title_original": "",
-     "summary": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms. David Garzón Ramos is Assistant Professor and Ad Astra Fellow at University College Dublin. His research is at the intersection of artificial intelligence, collective intelligence and robotics. He investigates how to engineer self-organising robot teams […]",
-     "summary_original": "",
+     "title": "机器人谈话第 173 集 – 自组织机器人团队，与 David Garzón Ramos",
+     "title_original": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
+     "summary": "克莱尔（Claire）与都柏林大学学院的大卫·加尔松·拉莫斯（David Garzón Ramos）讨论了优化个体机器人行为以制造有用的机器人群的问题。 David Garzón Ramos 是都柏林大学学院助理教授和 Ad Astra 研究员。他的研究涉及人工智能、集体智能和机器人技术的交叉领域。他研究了如何设计自组织机器人团队[...]",
+     "summary_original": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms. David Garzón Ramos is Assistant Professor and Ad Astra Fellow at University College Dublin. His research is at the intersection of artificial intelligence, collective intelligence and robotics. He investigates how to engineer self-organising robot teams […]",
      "source": "Robohub",
      "via_kind": "direct",
      "via": "",
@@ -4990,8 +5020,8 @@
      }
     }
    ],
-   "ok_sources": 41,
-   "failed_sources": 3
+   "ok_sources": 42,
+   "failed_sources": 2
   },
   "bigtech": {
    "key": "bigtech",
@@ -5000,10 +5030,10 @@
    "items": [
     {
      "board": "bigtech",
-     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-     "title_original": "",
-     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-     "summary_original": "",
+     "title": "NVIDIA 的 Rev Lebaredian：美国工厂的复兴将人类与机器配对",
+     "title_original": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+     "summary": "最近几次技术浪潮是数字化的。 NVIDIA 物理 AI 模拟副总裁 Rev Lebaredian 周二在华盛顿特区 GTC 上表示，下一个是物理模型，他在会上宣布了用于人形机器人和导航的新开放模型、经过安全认证的机器人芯片以及使用 Agile Robots 构建的研究人形机器人。 “我们实际上必须[...]",
+     "summary_original": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
      "source": "NVIDIA Blog",
      "via_kind": "direct",
      "via": "",
@@ -5051,10 +5081,10 @@
     },
     {
      "board": "bigtech",
-     "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-     "title_original": "",
-     "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-     "summary_original": "",
+     "title": "Gemini Robotics 2.5 加速现实世界的通用灵活性",
+     "title_original": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+     "summary": "我们最强大的视觉-语言-动作模型增强了机器人的灵活性、可靠性和安全性",
+     "summary_original": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
      "source": "Google DeepMind Blog",
      "via_kind": "direct",
      "via": "",
@@ -5259,7 +5289,7 @@
      "source": "中国工控网",
      "via_kind": "bing_site",
      "via": "定向检索",
-     "url": "https://www.gongkong.com/II/",
+     "url": "https://www.gongkong.com/II/index.html",
      "published": "2026-12-11T00:00:00+08:00",
      "lang": "zh",
      "companies": [
@@ -5288,14 +5318,14 @@
       "short": "大厂",
       "tier": 1
      },
-     "id": "da4044025f8d",
+     "id": "319cf271c2df",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
         "name": "中国工控网",
-        "url": "https://www.gongkong.com/II/",
+        "url": "https://www.gongkong.com/II/index.html",
         "published": "2026-12-11T00:00:00+08:00",
         "host": "gongkong.com"
        }
@@ -5304,62 +5334,10 @@
     },
     {
      "board": "bigtech",
-     "title": "让机器人在现场「拿主意」：北航出身、前谷歌工程师与慧启动元的 ...",
-     "title_original": "",
-     "summary": "从北航自动化，到 SAS、Google，再到工业数字化创业，刘猷韬的经历跨越了设备、数据、软件与产业应用。作为一个跨越周期的创业老兵，如今，他携团队落子浙大经济园，将新的创业方向聚焦于具身智能端侧智能体与应用基础设施。 从北航自动化，到 SAS、Google ...",
-     "summary_original": "",
-     "source": "极客公园",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.geekpark.net/news/375128",
-     "published": "2026-12-09T00:01:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "谷歌 DeepMind"
-     ],
-     "segment": "大模型与算法",
-     "relevance": {
-      "score": 7,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：大模型与算法"
-      ],
-      "flags": [
-       "大厂背景",
-       "汽车/数据中心"
-      ],
-      "segment": "大模型与算法"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:geekpark.net）",
-     "channel_detail": "site:geekpark.net 机器人",
-     "priority": {
-      "rank": 1,
-      "label": "科技大厂",
-      "short": "大厂",
-      "tier": 1
-     },
-     "id": "63531e6439cd",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "极客公园",
-        "url": "https://www.geekpark.net/news/375128",
-        "published": "2026-12-09T00:01:00+08:00",
-        "host": "geekpark.net"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "Tesla starts Optimus robot production in California as profit falls 43%",
-     "title_original": "",
-     "summary": "Tesla's revenue was flat and its expenses skyrocketed as it pressed the accelerator on its Optimus robots, AI, and autonomous driving.",
-     "summary_original": "",
+     "title": "特斯拉在加州开始生产 Optimus 机器人 利润下降 43%",
+     "title_original": "Tesla starts Optimus robot production in California as profit falls 43%",
+     "summary": "特斯拉的收入持平，但随着其擎天柱机器人、人工智能和自动驾驶的加速，其费用却飙升。",
+     "summary_original": "Tesla's revenue was flat and its expenses skyrocketed as it pressed the accelerator on its Optimus robots, AI, and autonomous driving.",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -5404,32 +5382,30 @@
     },
     {
      "board": "bigtech",
-     "title": "DeepInfer开源、OpenAI估值飙升、具身智能投资：2026年AI行业三大风向标",
-     "title_original": "",
+     "title": "Lucid 底盘项目负责人离职，转而打造特斯拉 Optimus 执行器",
+     "title_original": "Lucid's Chassis Program Lead Leaves to Build Tesla Optimus Actuators",
      "summary": "",
      "summary_original": "",
-     "source": "CSDN",
+     "source": "evxl.co",
      "via_kind": "gnews",
-     "via": "Google News · 具身智能",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByLWJGWTB2Y090NnhfcXYtdnlYdU1oMWJVQXBybkgtWl8xUDA2Y001ZGFjdEs1UGpVbmpBVFF5MFg0LTlLdWtuTE1IMkVCSEJLeno5V0pqMHhIeVpiYkNR?oc=5",
-     "published": "2026-12-13T12:49:23+08:00",
-     "lang": "zh",
+     "via": "Google News · Tesla/Figure",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlYwY2U1dXpiNFN3cE1NVDllS1pxdk5xT2NTLWR5SnM2WFNrRFZaUlA4OUlBbmlpdnVCa2FlQ1U2Z2RzOXRhTnNaUTYtUFQwazIyMHAzeXdmM0ZyV3J4am4wdzJveDZCYmlDRmwzS3VkMG9sYjBmUFNMbEJvNWxpTjlndFJCdVBnWktJMC1ldVUyOFprRVE?oc=5",
+     "published": "2026-12-13T22:25:00+08:00",
+     "lang": "en",
      "companies": [
-      "OpenAI"
+      "特斯拉"
      ],
-     "segment": "大模型与算法",
+     "segment": "执行器与关节",
      "relevance": {
       "score": 7,
       "why": [
-       "标题命中：具身智能",
-       "产业相关：具身",
-       "环节：大模型与算法"
+       "标题命中：optimus",
+       "环节：执行器与关节"
       ],
       "flags": [
-       "大厂背景",
-       "汽车/数据中心"
+       "大厂背景"
       ],
-      "segment": "大模型与算法"
+      "segment": "执行器与关节"
      },
      "is_placeholder": false,
      "priority": {
@@ -5438,15 +5414,15 @@
       "short": "大厂",
       "tier": 2
      },
-     "id": "cd03befea849",
+     "id": "15301f804e86",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "CSDN",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByLWJGWTB2Y090NnhfcXYtdnlYdU1oMWJVQXBybkgtWl8xUDA2Y001ZGFjdEs1UGpVbmpBVFF5MFg0LTlLdWtuTE1IMkVCSEJLeno5V0pqMHhIeVpiYkNR?oc=5",
-        "published": "2026-12-13T12:49:23+08:00",
+        "name": "evxl.co",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlYwY2U1dXpiNFN3cE1NVDllS1pxdk5xT2NTLWR5SnM2WFNrRFZaUlA4OUlBbmlpdnVCa2FlQ1U2Z2RzOXRhTnNaUTYtUFQwazIyMHAzeXdmM0ZyV3J4am4wdzJveDZCYmlDRmwzS3VkMG9sYjBmUFNMbEJvNWxpTjlndFJCdVBnWktJMC1ldVUyOFprRVE?oc=5",
+        "published": "2026-12-13T22:25:00+08:00",
         "host": "news.google.com"
        }
       ]
@@ -5454,8 +5430,8 @@
     },
     {
      "board": "bigtech",
-     "title": "Tesla Plans to Raise Optimus Robot Output to 2,000-2,500 Units a Week in December",
-     "title_original": "",
+     "title": "特斯拉计划 12 月将 Optimus 机器人产量提高至每周 2,000-2,500 台",
+     "title_original": "Tesla Plans to Raise Optimus Robot Output to 2,000-2,500 Units a Week in December",
      "summary": "",
      "summary_original": "",
      "source": "Wisevoter",
@@ -5495,54 +5471,6 @@
         "name": "Wisevoter",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0FyUjVzQTZHVEY1ZnNPUjQ1RGs5VTl2eWJZVnNKcUJEWmxfNE92WHRHU1NhN2cxSko1NmxoWndSWHpxUndMTEJYYk1yZG5LZ2Q4QmNES3BmY0xKQW5pMEpYMGd1TEVaeEFMalhwckFfdGRMTEZLTXoyaU9CeERhaEpJLWRlWDJKZlNIXzJWaw?oc=5",
         "published": "2026-12-13T07:17:00+08:00",
-        "host": "news.google.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "Elon Musk Predicts Tesla's Optimus Humanoid Robots Could Eventually Generate 80% of Company Revenue",
-     "title_original": "",
-     "summary": "",
-     "summary_original": "",
-     "source": "Engineerine",
-     "via_kind": "gnews",
-     "via": "Google News · Tesla/Figure",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXl1dTIwOWptbG01bHAzMUl6bmN1eU9YZ291S3oyTFlsT2pMdFAxZTk3am1OVjk2NFVMdlNfVjZfSUhicElhd3JYV3RtNHVCcFVuRjNjajJKMTQ1MjRwVWNaTVpKQWVkWUVUdjEtSDc4SUVNWUFiLW84NEpEMDBuWTJn?oc=5",
-     "published": "2026-12-12T08:08:51+08:00",
-     "lang": "en",
-     "companies": [
-      "特斯拉"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 7,
-      "why": [
-       "标题命中：optimus、humanoid、robots",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "大厂背景"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 1,
-      "label": "科技大厂",
-      "short": "大厂",
-      "tier": 2
-     },
-     "id": "968a46ebff08",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "Engineerine",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXl1dTIwOWptbG01bHAzMUl6bmN1eU9YZ291S3oyTFlsT2pMdFAxZTk3am1OVjk2NFVMdlNfVjZfSUhicElhd3JYV3RtNHVCcFVuRjNjajJKMTQ1MjRwVWNaTVpKQWVkWUVUdjEtSDc4SUVNWUFiLW84NEpEMDBuWTJn?oc=5",
-        "published": "2026-12-12T08:08:51+08:00",
         "host": "news.google.com"
        }
       ]
@@ -5600,32 +5528,28 @@
     },
     {
      "board": "bigtech",
-     "title": "【国内动态】一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills ...",
+     "title": "智元精灵G2产线方案获联合国工发组织「可部署解决方案奖」",
      "title_original": "",
-     "summary": "根据开源项目介绍，Unitree RobotSkills 是宇树官方开源的机器人技能库。只要你有一台宇树机器人，把技能接入 Codex、Claude Code 等 Agent，机器人就能完成绘画、下棋、整理桌面等任务， 不需要采集数据，也不需要训练模型 。",
+     "summary": "「可部署解决方案奖」主要面向已具备在新区域开展试点部署条件的方案进行评审。智元获奖方案已应用于龙旗科技南昌制造中心，多台精灵G2接入平板电脑量产线，在测试工位自主完成上下料，并按检测结果分拣产品。",
      "summary_original": "",
-     "source": "新浪财经",
+     "source": "36氪",
      "via_kind": "bing",
      "via": "Bing",
-     "url": "https://finance.sina.com.cn/wm/2026-12-13/doc-inkcxwxv5300024.shtml",
-     "published": "2026-12-13T08:00:00+08:00",
+     "url": "https://36kr.com/p/4093553573151493",
+     "published": "2026-12-13T08:15:00+08:00",
      "lang": "zh",
      "companies": [
-      "宇树 Unitree"
+      "智元 AgiBot"
      ],
-     "segment": "本体与整机",
+     "segment": "量产与供应链",
      "relevance": {
-      "score": 10,
+      "score": 4,
       "why": [
-       "标题命中：机器人",
-       "标题点名机器人公司：宇树",
-       "产业相关：机器人",
-       "环节：本体与整机"
+       "标题点名机器人公司：智元",
+       "环节：量产与供应链"
       ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
+      "flags": [],
+      "segment": "量产与供应链"
      },
      "is_placeholder": false,
      "priority": {
@@ -5634,16 +5558,16 @@
       "short": "本体",
       "tier": 1
      },
-     "id": "0615ddfe171b",
+     "id": "8e9372520ad5",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "新浪财经",
-        "url": "https://finance.sina.com.cn/wm/2026-12-13/doc-inkcxwxv5300024.shtml",
-        "published": "2026-12-13T08:00:00+08:00",
-        "host": "finance.sina.com.cn"
+        "name": "36氪",
+        "url": "https://36kr.com/p/4093553573151493",
+        "published": "2026-12-13T08:15:00+08:00",
+        "host": "36kr.com"
        }
       ]
      }
@@ -5698,13 +5622,13 @@
      "board": "bigtech",
      "title": "19:29:27【宇树开源机器人技能框架Unitree RobotSkills】",
      "title_original": "",
-     "summary": "",
+     "summary": "每经AI快讯，12月11日，宇树科技宣布开源机器人技能框架Unitree RobotSkills，支持R1-A7-D等机器人在开放、复杂的现实环境中完全自主完成多种任务，并进行自我提升。现在，简单编写一个技能，就能让机器人完成一项新任务。",
      "summary_original": "",
      "source": "财联社",
      "via_kind": "gnews",
      "via": "Google News · 财联社定向",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tdUtUSm5oWVZXbEJ2ekFuVVpiMnB5R1FwNVdhd0p0ZkdFSC11ZDhBZmxjYVRYSjYyWTJ1Wk15ZHZvVU83MTFHTQ?oc=5",
-     "published": "2026-12-11T19:29:27+08:00",
+     "published": "2026-12-11T18:59:00+08:00",
      "lang": "zh",
      "companies": [
       "宇树 Unitree"
@@ -5732,17 +5656,40 @@
      },
      "id": "bb741e6042b6",
      "verify": {
-      "level": "single",
-      "count": 1,
+      "level": "cross",
+      "count": 2,
       "sources": [
        {
         "name": "财联社",
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tdUtUSm5oWVZXbEJ2ekFuVVpiMnB5R1FwNVdhd0p0ZkdFSC11ZDhBZmxjYVRYSjYyWTJ1Wk15ZHZvVU83MTFHTQ?oc=5",
         "published": "2026-12-11T19:29:27+08:00",
         "host": "news.google.com"
+       },
+       {
+        "name": "每日经济新闻",
+        "url": "https://m.nbd.com.cn/articles/2026-12-11/4676039.html",
+        "published": "2026-12-11T18:59:00+08:00",
+        "host": "m.nbd.com.cn"
        }
       ]
-     }
+     },
+     "links": [
+      {
+       "title": "19:29:27【宇树开源机器人技能框架Unitree RobotSkills】",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tdUtUSm5oWVZXbEJ2ekFuVVpiMnB5R1FwNVdhd0p0ZkdFSC11ZDhBZmxjYVRYSjYyWTJ1Wk15ZHZvVU83MTFHTQ?oc=5",
+       "source": "财联社",
+       "published": "2026-12-11T19:29:27+08:00",
+       "host": "news.google.com"
+      },
+      {
+       "title": "宇树开源机器人技能框架Unitree RobotSkills",
+       "url": "https://m.nbd.com.cn/articles/2026-12-11/4676039.html",
+       "source": "每日经济新闻",
+       "published": "2026-12-11T18:59:00+08:00",
+       "host": "m.nbd.com.cn"
+      }
+     ],
+     "related": 2
     },
     {
      "board": "bigtech",
@@ -5950,10 +5897,10 @@
         "host": "ithome.com"
        },
        {
-        "name": "https://www.mrjjxw.com/",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ndFNBc1BwUEl4VlZ3VV9pTE9XcWx4Wmw4ejc3WDdoRlJtSjhVdFdfX2p1TXF6dHZOcE1lNHhKRTh5TzFBWEQyQTRoblBEZlpyREl4Zmd2UzlWUFBCWFFYakJqWlEwUQ?oc=5",
-        "published": "2026-12-11T07:00:03+08:00",
-        "host": "news.google.com"
+        "name": "新浪财经",
+        "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctktp3340729.shtml",
+        "published": "2026-12-11T07:54:00+08:00",
+        "host": "finance.sina.com.cn"
        }
       ]
      }
@@ -6012,10 +5959,10 @@
     },
     {
      "board": "bigtech",
-     "title": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
-     "title_original": "",
-     "summary": "Agility arrives on the Nasdaq today as the first publicly traded pure-play humanoid robotics company.",
-     "summary_original": "",
+     "title": "Agility是第一家上市的纯人形机器人公司。你买吗？",
+     "title_original": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
+     "summary": "Agility 今天登陆纳斯达克，成为第一家公开交易的纯人形机器人公司。",
+     "summary_original": "Agility arrives on the Nasdaq today as the first publicly traded pure-play humanoid robotics company.",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -6108,8 +6055,108 @@
     },
     {
      "board": "bigtech",
-     "title": "GITEX Launches Dubai Robotics Show With AGIBOT And Unitree As Launch Partners",
+     "title": "小智一周要闻 | 智元机器人进领益工厂“干活”了；它石智航完成股改",
      "title_original": "",
+     "summary": "",
+     "summary_original": "",
+     "source": "盖世汽车社区",
+     "via_kind": "gnews",
+     "via": "Google News · 具身智能",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNM1lraVdyZVdURXUydllJb051TlFFUUFVejFhTklFcHlHNHp2SjlaM080MXlwYzZOMTlYaV9qekNiM19aLVJfQjVyUUZTSEtfVEJpbGtqY04xODNRTkFmQXlNRjFUdWQ5OUk2SktydWFvZy1vLTRWaVpJd0t6TlBoVXJ0d3dMeDBneTMxYnZ1UGtWUUtIYzhpRC1mM2wyTHowWjNUTU1QWkIybmowMkREejJ2Z0xvMDFVMndDR0ZibmswMHhYY0E1QXl4am9fMnJsYW9CRE5NaUd3RjRMSWRqYnpYYTNDZTZQNTFHWmN3X3AwWmI2UjZuRWhRQW56N0stZFRXWWlrc0NLS2k0QVJjOUJOTFp5Snh4TTEyTGlkRVBBZE81RnlJdVJqZFRiejVoNzVEcDRuaUVqQ255NjA4?oc=5",
+     "published": "2026-12-13T08:39:25+08:00",
+     "lang": "zh",
+     "companies": [
+      "智元 AgiBot"
+     ],
+     "segment": "落地应用与场景",
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：机器人",
+       "标题点名机器人公司：智元",
+       "产业相关：机器人、工厂",
+       "环节：落地应用与场景"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "落地应用与场景"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 2
+     },
+     "id": "089d1131fe95",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "盖世汽车社区",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNM1lraVdyZVdURXUydllJb051TlFFUUFVejFhTklFcHlHNHp2SjlaM080MXlwYzZOMTlYaV9qekNiM19aLVJfQjVyUUZTSEtfVEJpbGtqY04xODNRTkFmQXlNRjFUdWQ5OUk2SktydWFvZy1vLTRWaVpJd0t6TlBoVXJ0d3dMeDBneTMxYnZ1UGtWUUtIYzhpRC1mM2wyTHowWjNUTU1QWkIybmowMkREejJ2Z0xvMDFVMndDR0ZibmswMHhYY0E1QXl4am9fMnJsYW9CRE5NaUd3RjRMSWRqYnpYYTNDZTZQNTFHWmN3X3AwWmI2UjZuRWhRQW56N0stZFRXWWlrc0NLS2k0QVJjOUJOTFp5Snh4TTEyTGlkRVBBZE81RnlJdVJqZFRiejVoNzVEcDRuaUVqQ255NjA4?oc=5",
+        "published": "2026-12-13T08:39:25+08:00",
+        "host": "news.google.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "【国内动态】一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills ...",
+     "title_original": "",
+     "summary": "12 月 11 日消息，宇树科技今日宣布开源机器人技能框架 Unitree RobotSkills，支持 R1-A7-D 等机器人在开放、复杂的现实环境中完全自主完成多种任务，并进行自我提升。 现在，简单编写一个技能，就能让机器人完成一项新任务，加快机器人走向物理世界。更多技能将持续更新。 根据开源项目介绍，Unitree RobotSkills 是宇树官方开源的机器人技能库。只要你有一台宇树机器 ...",
+     "summary_original": "",
+     "source": "sohu.com",
+     "via_kind": "bing",
+     "via": "",
+     "url": "https://www.sohu.com/a/1114076167_122014422",
+     "published": "2026-12-13T08:31:00+08:00",
+     "lang": "zh",
+     "companies": [
+      "宇树 Unitree"
+     ],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：机器人",
+       "标题点名机器人公司：宇树",
+       "产业相关：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 2
+     },
+     "id": "c67a0930e6b0",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "sohu.com",
+        "url": "https://www.sohu.com/a/1114076167_122014422",
+        "published": "2026-12-13T08:31:00+08:00",
+        "host": "sohu.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "GITEX 推出迪拜机器人展，AGIBOT 和 Unitree 作为启动合作伙伴",
+     "title_original": "GITEX Launches Dubai Robotics Show With AGIBOT And Unitree As Launch Partners",
      "summary": "",
      "summary_original": "",
      "source": "SMBtech",
@@ -6156,10 +6203,10 @@
     },
     {
      "board": "bigtech",
-     "title": "Watch Boston Dynamics showcase its electric Atlas humanoid robot",
-     "title_original": "",
-     "summary": "Robotics news spans the transition from hydraulic Atlas to a new electric model alongside developments in field and home automation. Featured projects include agricultural tasks with Spot, Mente's ...",
-     "summary_original": "",
+     "title": "观看波士顿动力公司展示其电动 Atlas 人形机器人",
+     "title_original": "Watch Boston Dynamics showcase its electric Atlas humanoid robot",
+     "summary": "机器人新闻涵盖了从液压 Atlas 到新电动模型的转变以及现场和家庭自动化的发展。特色项目包括 Spot、Mente 的农业任务......",
+     "summary_original": "Robotics news spans the transition from hydraulic Atlas to a new electric model alongside developments in field and home automation. Featured projects include agricultural tasks with Spot, Mente's ...",
      "source": "Creative Inventions on MSN",
      "via_kind": "bing",
      "via": "Bing",
@@ -6203,8 +6250,8 @@
     },
     {
      "board": "bigtech",
-     "title": "Agility Robotics, Inc. (AGLT) Stock Price, News, Quote & History",
-     "title_original": "",
+     "title": "Agility Robotics, Inc. (AGLT) 股票价格、新闻、报价和历史",
+     "title_original": "Agility Robotics, Inc. (AGLT) Stock Price, News, Quote & History",
      "summary": "",
      "summary_original": "",
      "source": "Yahoo! Finance Canada",
@@ -6300,8 +6347,8 @@
     },
     {
      "board": "bigtech",
-     "title": "Unitree Open-Sources RobotSkills Library for Agent-Driven Robot Tasks",
-     "title_original": "",
+     "title": "Unitree 开源 RobotSkills 库，用于代理驱动的机器人任务",
+     "title_original": "Unitree Open-Sources RobotSkills Library for Agent-Driven Robot Tasks",
      "summary": "",
      "summary_original": "",
      "source": "Pandaily",
@@ -6347,13 +6394,13 @@
     },
     {
      "board": "bigtech",
-     "title": "Boston Dynamics’ Robot Arrives at Gary Rome Hyundai",
-     "title_original": "",
+     "title": "波士顿动力公司的机器人抵达加里罗马现代公司",
+     "title_original": "Boston Dynamics’ Robot Arrives at Gary Rome Hyundai",
      "summary": "",
      "summary_original": "",
      "source": "BusinessWest",
      "via_kind": "gnews",
-     "via": "Google News · BD/NVIDIA/DeepMind",
+     "via": "Google News · Boston Dynamics/Hyundai/SoftBank/Toyota",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0hJdUtHOXhvRVBFc2lNckk3RmhVS1BUMEMtMzBYdU9Tdi1qVFF2OHBrdHFvNFgtazNYcFVRZlo2NDh3LUNDbXJScDNCOVdXQTBzVzZuSmlZLVpWX2lnamhRV0kxeGQxRFRVT2R0aTNzU2NmWTlERlJ2M2lrS3FyT2FlV3JvQTFp?oc=5",
      "published": "2026-12-12T05:13:17+08:00",
      "lang": "en",
@@ -6388,56 +6435,6 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0hJdUtHOXhvRVBFc2lNckk3RmhVS1BUMEMtMzBYdU9Tdi1qVFF2OHBrdHFvNFgtazNYcFVRZlo2NDh3LUNDbXJScDNCOVdXQTBzVzZuSmlZLVpWX2lnamhRV0kxeGQxRFRVT2R0aTNzU2NmWTlERlJ2M2lrS3FyT2FlV3JvQTFp?oc=5",
         "published": "2026-12-12T05:13:17+08:00",
         "host": "news.google.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "小鹏也进中东人形机器人ETF前十，和优必选差在哪？",
-     "title_original": "",
-     "summary": "同样跻身中东首只人形机器人ETF前十，优必选和小鹏的权重只差0.04个百分点，背后的入选逻辑其实差得挺多。 先看最直观的数字：截至2026年12月8日，优必选在这只由Lunate推出、跟踪VettaFi指数的ETF中权重为3.26%，小鹏汽车为3.22%，两家挨得很近，都排在Alphabet、德州仪器、现代汽车等跨国巨头前面。但如果翻一下指数编制规则就会发现，这个排名不是按市值排的，是按产业相关度 ...",
-     "summary_original": "",
-     "source": "cj.sina.com.cn",
-     "via_kind": "bing",
-     "via": "",
-     "url": "https://cj.sina.com.cn/articles/view/8369366625/1f2da666107201sh7e",
-     "published": "2026-12-12T00:42:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "优必选 UBTECH"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 10,
-      "why": [
-       "标题命中：人形机器人、人形、机器人",
-       "标题点名机器人公司：优必选",
-       "产业相关：机器人、人形",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 2,
-      "label": "机器人本体",
-      "short": "本体",
-      "tier": 2
-     },
-     "id": "7b93c8c5fcf5",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "cj.sina.com.cn",
-        "url": "https://cj.sina.com.cn/articles/view/8369366625/1f2da666107201sh7e",
-        "published": "2026-12-12T00:42:00+08:00",
-        "host": "cj.sina.com.cn"
        }
       ]
      }
@@ -6480,30 +6477,24 @@
      },
      "id": "78cc13968fe8",
      "verify": {
-      "level": "cross",
-      "count": 2,
+      "level": "single",
+      "count": 1,
       "sources": [
        {
         "name": "https://www.mrjjxw.com/",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ndFNBc1BwUEl4VlZ3VV9pTE9XcWx4Wmw4ejc3WDdoRlJtSjhVdFdfX2p1TXF6dHZOcE1lNHhKRTh5TzFBWEQyQTRoblBEZlpyREl4Zmd2UzlWUFBCWFFYakJqWlEwUQ?oc=5",
         "published": "2026-12-11T07:00:03+08:00",
         "host": "news.google.com"
-       },
-       {
-        "name": "IT之家",
-        "url": "https://www.ithome.com/1/039/716.htm",
-        "published": "2026-12-10T12:04:00+08:00",
-        "host": "ithome.com"
        }
       ]
      }
     },
     {
      "board": "bigtech",
-     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-     "title_original": "",
-     "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
-     "summary_original": "",
+     "title": "NVIDIA 供应商表示，美国制造业需要您",
+     "title_original": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+     "summary": "从许多方面来看，正在进行的新工业革命似乎是遥远未来的事情。详细的模拟展示了如何在第一把建筑铲落地之前建造和运营工厂。机器人与工厂车间的人们一起工作，使从汽车到超级计算机的一切事物尽可能安全、高效。但 […]",
+     "summary_original": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
      "source": "NVIDIA Blog",
      "via_kind": "direct",
      "via": "",
@@ -6551,10 +6542,10 @@
     },
     {
      "board": "bigtech",
-     "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-     "title_original": "",
-     "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-     "summary_original": "",
+     "title": "将灯光切换至调光器：NVIDIA 的 Vladimir Troy 和 Warren Barkley 谈与电网配合使用的数据中心",
+     "title_original": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+     "summary": "电网是为高峰时段而建的。 NVIDIA 超级智能 (SI) 工厂副总裁 Warren Barkley 表示，传统数据中心的工作原理就像电灯开关：开或关。下一代可以更像调光器一样工作，在电网紧张时缓解需求，并在更多电力可用时增加计算活动[...]",
+     "summary_original": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
      "source": "NVIDIA Blog",
      "via_kind": "direct",
      "via": "",
@@ -6601,10 +6592,10 @@
     },
     {
      "board": "bigtech",
-     "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
-     "title_original": "",
-     "summary": "Wearing cameras and sensor gloves, the startup’s human chemists will train robots to perform various lab tasks.",
-     "summary_original": "",
+     "title": "前 OpenAI 科学负责人推出 Warp Science，利用机器人实现湿实验室自动化",
+     "title_original": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
+     "summary": "该初创公司的人类化学家将戴着摄像头和传感器手套，训练机器人执行各种实验室任务。",
+     "summary_original": "Wearing cameras and sensor gloves, the startup’s human chemists will train robots to perform various lab tasks.",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -6649,10 +6640,10 @@
     },
     {
      "board": "bigtech",
-     "title": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
-     "title_original": "",
-     "summary": "It’s the moment everyone is waiting for — the ChatGPT moment for robotics, Amulya Vishwanath explained to TechCrunch’s Equity.",
-     "summary_original": "",
+     "title": "前 Nvidia 出身的风险投资人 Amulya Vishwanath：“物理 AI 正处于乐高时代”",
+     "title_original": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
+     "summary": "这是每个人都在等待的时刻——机器人技术的 ChatGPT 时刻，Amulya Vishwanath 向 TechCrunch 的 Equity 解释道。",
+     "summary_original": "It’s the moment everyone is waiting for — the ChatGPT moment for robotics, Amulya Vishwanath explained to TechCrunch’s Equity.",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -6697,10 +6688,10 @@
     },
     {
      "board": "bigtech",
-     "title": "An Nvidia insider-turned-VC on why robotics hasn’t hit its ChatGPT moment, yet",
-     "title_original": "",
-     "summary": "Amulya Vishwanath, who spent seven years leading product marketing for NVIDIA’s robotics platforms, says robotics is currently in its “Lego era,” with the basic building blocks like actuators, robotic hands, software, and safety standards still being rebuilt. This view runs counter to those who believe that robotics, powered by a general foundation model, is about to have […]",
-     "summary_original": "",
+     "title": "一位 Nvidia 内部人士转型为风险投资家，探讨机器人技术尚未达到 ChatGPT 时刻的原因",
+     "title_original": "An Nvidia insider-turned-VC on why robotics hasn’t hit its ChatGPT moment, yet",
+     "summary": "Amulya Vishwanath 花了七年时间领导 NVIDIA 机器人平台的产品营销，他表示机器人技术目前正处于“乐高时代”，执行器、机器人手、软件和安全标准等基本构建模块仍在重建中。这种观点与那些相信由通用基础模型驱动的机器人技术即将拥有[...]的人背道而驰。",
+     "summary_original": "Amulya Vishwanath, who spent seven years leading product marketing for NVIDIA’s robotics platforms, says robotics is currently in its “Lego era,” with the basic building blocks like actuators, robotic hands, software, and safety standards still being rebuilt. This view runs counter to those who believe that robotics, powered by a general foundation model, is about to have […]",
      "source": "TechCrunch Robotics",
      "via_kind": "direct",
      "via": "",
@@ -6745,8 +6736,8 @@
     },
     {
      "board": "bigtech",
-     "title": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
-     "title_original": "",
+     "title": "看看特斯拉如何拆除 Model S 工厂来生产机器人",
+     "title_original": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
      "summary": "",
      "summary_original": "",
      "source": "InsideEVs",
@@ -6795,8 +6786,8 @@
     },
     {
      "board": "bigtech",
-     "title": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo",
-     "title_original": "",
+     "title": "前 Nvidia 和 Meta 研究人员为人工智能筹集了 1200 万美元，让工厂机器人从一个演示中学习这项工作",
+     "title_original": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo",
      "summary": "",
      "summary_original": "",
      "source": "GeekWire",
@@ -6944,8 +6935,8 @@
      }
     }
    ],
-   "ok_sources": 39,
-   "failed_sources": 2
+   "ok_sources": 38,
+   "failed_sources": 3
   },
   "jokes": {
    "key": "jokes",
@@ -7008,7 +6999,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 9,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -7019,7 +7010,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E9%93%BE&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -7052,7 +7043,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%9E%8D%E8%B5%84&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -7074,7 +7065,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%A4%96%E9%AA%A8%E9%AA%BC%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 4,
    "raw": 12,
    "error": ""
   },
@@ -7118,7 +7109,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=humanoid%20robot&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -7129,8 +7120,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Figure%20AI%20humanoid%20robot&format=rss",
    "status": "ok",
-   "count": 7,
-   "raw": 11,
+   "count": 6,
+   "raw": 10,
    "error": ""
   },
   {
@@ -7140,7 +7131,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Boston%20Dynamics%20robot&format=rss",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "raw": 11,
    "error": ""
   },
@@ -7162,7 +7153,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=robotics%20industry%20humanoid%20deployment&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -7173,7 +7164,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Atlas%20robot%20Boston%20Dynamics&format=rss",
    "status": "ok",
-   "count": 4,
+   "count": 2,
    "raw": 10,
    "error": ""
   },
@@ -7228,7 +7219,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 6,
    "raw": 12,
    "error": ""
   },
@@ -7239,7 +7230,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 8,
    "raw": 11,
    "error": ""
   },
@@ -7250,8 +7241,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20robotics&format=rss",
    "status": "ok",
-   "count": 1,
-   "raw": 12,
+   "count": 2,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7261,7 +7252,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 10,
    "raw": 11,
    "error": ""
   },
@@ -7294,8 +7285,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Meta%20robotics%20embodied%20AI&format=rss",
    "status": "ok",
-   "count": 4,
-   "raw": 10,
+   "count": 3,
+   "raw": 9,
    "error": ""
   },
   {
@@ -7305,7 +7296,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20Figure%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 6,
    "raw": 12,
    "error": ""
   },
@@ -7327,7 +7318,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20Unitree&format=rss",
    "status": "ok",
-   "count": 9,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -7338,7 +7329,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%BC%98%E5%BF%85%E9%80%89%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 6,
    "raw": 12,
    "error": ""
   },
@@ -7349,7 +7340,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%20AgiBot&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -7371,7 +7362,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Boston%20Dynamics%20Atlas&format=rss",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "raw": 11,
    "error": ""
   },
@@ -7393,7 +7384,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=1X%20Technologies%20humanoid%20NEO&format=rss",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "raw": 10,
    "error": ""
   },
@@ -7404,7 +7395,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Physical%20Intelligence%20robot&format=rss",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "raw": 8,
    "error": ""
   },
@@ -7515,7 +7506,7 @@
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E6%94%BF%E7%AD%96&format=rss",
    "status": "ok",
    "count": 4,
-   "raw": 11,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7525,7 +7516,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E9%87%8F%E4%BA%A7&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -7536,7 +7527,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%AE%A2%E5%8D%95%20%E4%BA%A4%E4%BB%98&format=rss",
    "status": "ok",
-   "count": 9,
+   "count": 10,
    "raw": 12,
    "error": ""
   },
@@ -7547,7 +7538,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%A1%8C%E4%B8%9A%20%E7%A0%94%E6%8A%A5&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -7558,7 +7549,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8&format=rss",
    "status": "ok",
-   "count": 9,
+   "count": 10,
    "raw": 12,
    "error": ""
   },
@@ -7569,8 +7560,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E8%81%94%E7%9B%9F&format=rss",
    "status": "ok",
-   "count": 7,
-   "raw": 12,
+   "count": 6,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7580,7 +7571,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20%E8%9E%8D%E8%B5%84&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 8,
    "raw": 11,
    "error": ""
   },
@@ -7668,8 +7659,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=humanoid%20robot%20funding%20deployment&format=rss",
    "status": "ok",
-   "count": 0,
-   "raw": 0,
+   "count": 6,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7690,7 +7681,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=warehouse%20robotics%20automation%20orders&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 5,
    "raw": 12,
    "error": ""
   },
@@ -7767,7 +7758,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%E4%B8%8A%E5%B8%82&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 4,
    "raw": 12,
    "error": ""
   },
@@ -7778,8 +7769,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E9%87%8F%E4%BA%A7&format=rss",
    "status": "ok",
-   "count": 3,
-   "raw": 8,
+   "count": 4,
+   "raw": 9,
    "error": ""
   },
   {
@@ -7789,7 +7780,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E7%89%B9%E6%96%AF%E6%8B%89%20Optimus%20%E9%87%8F%E4%BA%A7&format=rss",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "raw": 7,
    "error": ""
   },
@@ -7822,7 +7813,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Acls.cn%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -7855,7 +7846,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Anbd.com.cn%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -7911,7 +7902,7 @@
    "url": "https://www.bing.com/news/search?q=site%3Aqbitai.com%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
    "count": 6,
-   "raw": 10,
+   "raw": 9,
    "error": ""
   },
   {
@@ -7921,7 +7912,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Ajiemian.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -7943,8 +7934,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Atmtpost.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 9,
-   "raw": 12,
+   "count": 8,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7954,7 +7945,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Azhidx.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 11,
    "raw": 12,
    "error": ""
   },
@@ -7976,8 +7967,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aleiphone.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
-   "raw": 12,
+   "count": 8,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7998,8 +7989,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aifanr.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 8,
-   "raw": 12,
+   "count": 4,
+   "raw": 10,
    "error": ""
   },
   {
@@ -8020,7 +8011,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Afinance.sina.com.cn%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -8031,7 +8022,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aeastmoney.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 4,
+   "count": 6,
    "raw": 12,
    "error": ""
   },
@@ -8042,7 +8033,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3A163.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 6,
    "raw": 8,
    "error": ""
   },
@@ -8053,7 +8044,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aqq.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 9,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -8064,7 +8055,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Asohu.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "raw": 12,
    "error": ""
   },
@@ -8108,7 +8099,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 5,
    "raw": 12,
    "error": ""
   },
@@ -8119,8 +8110,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E9%AB%98%E5%B7%A5%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
-   "raw": 12,
+   "count": 4,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8185,7 +8176,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=embodied%20AI%20robot%20foundation%20model&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 6,
    "raw": 10,
    "error": ""
   },
@@ -8394,7 +8385,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 75,
+   "count": 73,
    "raw": 100,
    "error": ""
   },
@@ -8405,8 +8396,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E5%AE%87%E6%A0%91%20OR%20%E6%99%BA%E5%85%83%20OR%20%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%20OR%20%E4%BC%98%E5%BF%85%E9%80%89%20OR%20%E5%82%85%E5%88%A9%E5%8F%B6%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 25,
-   "raw": 54,
+   "count": 24,
+   "raw": 52,
    "error": ""
   },
   {
@@ -8427,8 +8418,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%28%E9%87%8F%E4%BA%A7%20OR%20%E8%9E%8D%E8%B5%84%20OR%20%E8%AE%A2%E5%8D%95%20OR%20%E4%BA%A4%E4%BB%98%20OR%20%E4%B8%8A%E5%B8%82%29%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 25,
-   "raw": 57,
+   "count": 24,
+   "raw": 56,
    "error": ""
   },
   {
@@ -8438,7 +8429,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=site%3Acls.cn%20%28%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%29%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 13,
+   "count": 16,
    "raw": 100,
    "error": ""
   },
@@ -8471,8 +8462,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%22embodied%20AI%22%20OR%20%22dexterous%20hand%22%20robot%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 24,
-   "raw": 43,
+   "count": 25,
+   "raw": 44,
    "error": ""
   },
   {
@@ -8482,8 +8473,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Tesla%20Optimus%22%20OR%20%22Figure%20AI%22%20OR%20%221X%20NEO%22%29%20robot%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 6,
-   "raw": 9,
+   "count": 7,
+   "raw": 10,
    "error": ""
   },
   {
@@ -8492,10 +8483,10 @@
    "board": "bigtech",
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Boston%20Dynamics%22%20OR%20%22NVIDIA%20Isaac%22%20OR%20%22GR00T%22%20OR%20%22DeepMind%22%29%20robot%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
-   "status": "ok",
-   "count": 17,
-   "raw": 40,
-   "error": ""
+   "status": "fail",
+   "count": 0,
+   "raw": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-cn-ggrobot",
@@ -8503,10 +8494,10 @@
    "board": "domestic",
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E9%AB%98%E5%B7%A5%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%A4%A7%E8%AE%B2%E5%A0%82%22%20OR%20%22%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%BD%91%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-   "status": "fail",
-   "count": 0,
-   "raw": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "count": 5,
+   "raw": 10,
+   "error": ""
   },
   {
    "id": "gnews-cn-ai-media",
@@ -8515,7 +8506,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E9%87%8F%E5%AD%90%E4%BD%8D%22%20OR%20%22%E6%9C%BA%E5%99%A8%E4%B9%8B%E5%BF%83%22%20OR%20%22%E6%99%BA%E4%B8%9C%E8%A5%BF%22%20OR%20%22%E9%9B%B7%E5%B3%B0%E7%BD%91%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E7%81%B5%E5%B7%A7%E6%89%8B%20OR%20%E5%AE%87%E6%A0%91%20OR%20%E6%99%BA%E5%85%83%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "raw": 11,
    "error": ""
   },
@@ -8526,8 +8517,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E8%B4%A2%E8%81%94%E7%A4%BE%22%20OR%20%22%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F%22%20OR%20%22%E8%AF%81%E5%88%B8%E6%97%B6%E6%8A%A5%22%20OR%20%22%E6%AF%8F%E6%97%A5%E7%BB%8F%E6%B5%8E%E6%96%B0%E9%97%BB%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%87%8F%E4%BA%A7%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%A2%E5%8D%95%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 10,
-   "raw": 27,
+   "count": 12,
+   "raw": 28,
    "error": ""
   },
   {
@@ -8537,7 +8528,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%22%20OR%20%22%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E4%BC%98%E5%BF%85%E9%80%89%22%20OR%20%22%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%22%20OR%20%22%E5%82%85%E5%88%A9%E5%8F%B6%22%20OR%20%22%E4%BC%97%E6%93%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83%22%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 56,
+   "count": 53,
    "raw": 100,
    "error": ""
   },
@@ -8570,8 +8561,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E5%85%AD%E7%BB%B4%E5%8A%9B%E4%BC%A0%E6%84%9F%E5%99%A8%20OR%20%E8%A7%A6%E8%A7%89%E4%BC%A0%E6%84%9F%E5%99%A8%20OR%20%E7%94%B5%E5%AD%90%E7%9A%AE%E8%82%A4%20OR%20%E6%9F%AF%E5%8A%9B%E4%BC%A0%E6%84%9F%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%8A%AF%E7%89%87%20OR%20%E6%BF%80%E5%85%89%E9%9B%B7%E8%BE%BE%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 21,
-   "raw": 44,
+   "count": 22,
+   "raw": 45,
    "error": ""
   },
   {
@@ -8593,7 +8584,7 @@
    "url": "https://news.google.com/rss/search?q=%28%E9%80%90%E9%99%85%E5%8A%A8%E5%8A%9B%20OR%20%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20OR%20%E5%AE%83%E7%9F%B3%E6%99%BA%E8%88%AA%20OR%20%E6%9D%BE%E5%BB%B6%E5%8A%A8%E5%8A%9B%20OR%20%E7%81%B5%E5%BF%83%E5%B7%A7%E6%89%8B%20OR%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E6%99%BA%E5%B9%B3%E6%96%B9%20OR%20%E5%8A%A0%E9%80%9F%E8%BF%9B%E5%8C%96%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 19,
-   "raw": 40,
+   "raw": 39,
    "error": ""
   },
   {
@@ -8614,8 +8605,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28VLA%20%E6%A8%A1%E5%9E%8B%20OR%20%E5%85%B7%E8%BA%AB%E5%A4%A7%E6%A8%A1%E5%9E%8B%20OR%20%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%20OR%20%E7%A9%BA%E9%97%B4%E6%99%BA%E8%83%BD%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 10,
-   "raw": 22,
+   "count": 11,
+   "raw": 19,
    "error": ""
   },
   {
@@ -8625,8 +8616,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%BF%9B%E5%8E%82%20OR%20%E4%BA%A7%E7%BA%BF%20%E9%83%A8%E7%BD%B2%20OR%20%E6%89%B9%E9%87%8F%E4%BA%A4%E4%BB%98%20OR%20%E4%B8%87%E5%8F%B0%E9%87%8F%E4%BA%A7%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 17,
-   "raw": 26,
+   "count": 16,
+   "raw": 28,
    "error": ""
   },
   {
@@ -8647,7 +8638,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Tesla%20Optimus%22%20OR%20%22Optimus%20humanoid%22%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 18,
+   "count": 19,
    "raw": 39,
    "error": ""
   },
@@ -8658,8 +8649,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Figure%20AI%22%20OR%20%221X%20Technologies%22%20OR%20%22Agility%20Robotics%22%20OR%20%22Apptronik%22%20OR%20%22Sanctuary%20AI%22%29%20humanoid%20robot%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 14,
-   "raw": 16,
+   "count": 13,
+   "raw": 17,
    "error": ""
   },
   {
@@ -8669,7 +8660,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Physical%20Intelligence%22%20OR%20%22Skild%20AI%22%20OR%20%22NVIDIA%20GR00T%22%20OR%20%22Gemini%20Robotics%22%29%20robot%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "raw": 16,
    "error": ""
   },
@@ -8679,10 +8670,10 @@
    "board": "overseas",
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28robotics%20startup%20raises%20OR%20humanoid%20robot%20funding%20OR%20robotics%20acquisition%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "status": "fail",
-   "count": 0,
-   "raw": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "count": 40,
+   "raw": 60,
+   "error": ""
   },
   {
    "id": "gnews-en-dexterous",
@@ -8714,7 +8705,7 @@
    "url": "https://news.google.com/rss/search?q=%28%22%E5%9B%BD%E8%81%94%E6%B0%91%E7%94%9F%22%20OR%20%22%E5%9B%BD%E8%81%94%E6%B0%91%E7%94%9F%E8%AF%81%E5%88%B8%22%20OR%20%22%E6%B1%BD%E8%BD%A6%E7%90%B0%E7%A9%B6%22%29%20%28%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E7%81%B5%E5%B7%A7%E6%89%8B%20OR%20%E4%B8%9D%E6%9D%A0%29%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 3,
-   "raw": 12,
+   "raw": 13,
    "error": ""
   },
   {
@@ -8723,10 +8714,10 @@
    "board": "domestic",
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%87%8F%E4%BA%A7%29%20%28%E5%8F%91%E5%B8%83%20OR%20%E7%AD%BE%E7%BA%A6%20OR%20%E8%9E%8D%E8%B5%84%20OR%20%E4%B8%AD%E6%A0%87%20OR%20%E5%AE%9A%E7%82%B9%20OR%20%E9%80%81%E6%A0%B7%29%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-   "status": "fail",
-   "count": 0,
-   "raw": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "count": 7,
+   "raw": 37,
+   "error": ""
   },
   {
    "id": "gnews-cn-fast-media",
@@ -8736,7 +8727,7 @@
    "url": "https://news.google.com/rss/search?q=%28%22%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB%22%20OR%20%22%E7%95%8C%E9%9D%A2%E6%96%B0%E9%97%BB%22%20OR%20%22%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB%22%20OR%20%22%E9%92%9B%E5%AA%92%E4%BD%93%22%20OR%20%22%E6%99%9A%E7%82%B9LatePost%22%20OR%20%22%E8%99%8E%E5%97%85%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 17,
-   "raw": 30,
+   "raw": 31,
    "error": ""
   },
   {
@@ -8757,8 +8748,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E5%B7%A5%E4%BF%A1%E9%83%A8%20OR%20%E5%8F%91%E6%94%B9%E5%A7%94%20OR%20%E5%8C%97%E4%BA%AC%20OR%20%E4%B8%8A%E6%B5%B7%20OR%20%E6%B7%B1%E5%9C%B3%20OR%20%E6%B5%99%E6%B1%9F%20OR%20%E6%B1%9F%E8%8B%8F%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%29%20%28%E6%94%BF%E7%AD%96%20OR%20%E8%A1%A5%E8%B4%B4%20OR%20%E5%9F%BA%E9%87%91%20OR%20%E4%BA%A7%E4%B8%9A%E5%9B%AD%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 19,
-   "raw": 37,
+   "count": 18,
+   "raw": 38,
    "error": ""
   },
   {
@@ -8768,8 +8759,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22humanoid%20robot%22%20OR%20%22embodied%20AI%22%20OR%20%22physical%20AI%22%29%20%28launch%20OR%20funding%20OR%20partnership%20OR%20production%20OR%20factory%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 17,
-   "raw": 62,
+   "count": 15,
+   "raw": 63,
    "error": ""
   },
   {
@@ -8779,8 +8770,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22NVIDIA%22%20OR%20%22Google%20DeepMind%22%20OR%20%22OpenAI%22%20OR%20%22Meta%22%20OR%20%22Apple%22%29%20%28%22humanoid%20robot%22%20OR%20%22robotics%22%20OR%20%22embodied%20AI%22%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 32,
-   "raw": 56,
+   "count": 30,
+   "raw": 55,
    "error": ""
   },
   {
@@ -8790,7 +8781,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Boston%20Dynamics%22%20OR%20%22Hyundai%22%20OR%20%22SoftBank%20Robotics%22%20OR%20%22Toyota%20Research%22%20OR%20%22Honda%22%29%20%28humanoid%20OR%20robotics%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 25,
+   "count": 27,
    "raw": 60,
    "error": ""
   },
@@ -8801,7 +8792,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22ABB%20Robotics%22%20OR%20%22FANUC%22%20OR%20%22KUKA%22%20OR%20%22Yaskawa%22%20OR%20%22Universal%20Robots%22%29%20%28AI%20OR%20humanoid%20OR%20embodied%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 17,
+   "count": 15,
    "raw": 42,
    "error": ""
   },
@@ -10053,8 +10044,8 @@
   "max_items": 7,
   "total_found": 23,
   "rejected": [],
-  "last_attempt": "2026-12-13T22:17:04.980526+08:00",
-  "last_success": "2026-12-13T22:17:04.980526+08:00",
+  "last_attempt": "2026-12-13T22:45:23.340973+08:00",
+  "last_success": "2026-12-13T22:45:23.340973+08:00",
   "auto_discover": {
    "enabled": true,
    "status": "ok",
@@ -10546,12 +10537,12 @@
  },
  "meta": {
   "total_items": 145,
-  "translated": 0,
+  "translated": 78,
   "bigtech_filter": {
-   "bt_raw": 787,
-   "bt_dropped": 381,
-   "bt_demoted": 126,
-   "rel_dropped": 54
+   "bt_raw": 749,
+   "bt_dropped": 368,
+   "bt_demoted": 110,
+   "rel_dropped": 57
   },
   "verify": {
    "cross": 12,
@@ -10559,18 +10550,18 @@
   },
   "note": "数据来自公开 RSS、按站点限定的定向检索与公众号白名单；每条含来源与原文链接。日报统计窗口为近 3 天，当日条目置顶。抓取失败的源见 source_report。",
   "timing": {
-   "通道并发抓取（173 个）": 29.2,
+   "通道并发抓取（173 个）": 49.6,
    "Bing 非RSS检测 + GoogleNews 兜底（0 个）": 0.0,
-   "解析 + 相关性闸门": 3.0,
-   "公众号白名单（62 个）": 11.0,
-   "公众号文章栏（汽车琰究）": 26.1,
+   "解析 + 相关性闸门": 4.0,
+   "公众号白名单（62 个）": 12.6,
+   "公众号文章栏（汽车琰究）": 29.4,
    "自定义直链文章": 0.0,
-   "公司/优先级/板块筛选（候选 1326 条）": 0.4,
-   "补全缺失摘要": 2.3,
-   "翻译英文条目": 4.2,
-   "翻译后去重 + 信息核对": 0.2,
+   "公司/优先级/板块筛选（候选 1372 条）": 0.5,
+   "补全缺失摘要": 2.4,
+   "翻译英文条目": 14.0,
+   "翻译后去重 + 信息核对": 0.3,
    "同事件合并": 0.1,
-   "日报生成（规则式/沿用）": 6.5
+   "日报生成（规则式/沿用）": 0.2
   }
  }
 }
