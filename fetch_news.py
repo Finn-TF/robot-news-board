@@ -232,6 +232,23 @@ def bsite(domain, query="机器人"):
     return bing(f"site:{domain} {query}")
 
 
+def looks_like_xml(text):
+    """粗判响应是不是 RSS/Atom；Bing 被限流时会 302 到首页 HTML。"""
+    return bool(re.match(r"\s*(<\?xml|<rss|<feed|<!DOCTYPE\s+rss)", text or "", re.I))
+
+
+def bing_gnews_url(src):
+    """把 Bing 通道的查询原样翻译成 Google News RSS 地址（失败时兜底用）。"""
+    if src.get("channel") == "bing_site":
+        gq = f"site:{src.get('domain', '')} {src.get('query') or '机器人'} when:7d"
+    else:
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(src["url"]).query).get("q", [""])[0]
+        gq = q if re.search(r"\bwhen:\d", q or "") else f"{q} when:3d"
+    if src.get("lang") == "en":
+        return gnews(gq, hl="en-US", gl="US", ceid="US:en")
+    return gnews(gq, hl="zh-CN", gl="CN", ceid="CN:zh-Hans")
+
+
 def site_channel(sid, origin, domain, query="机器人", board="domestic", lang="zh",
                  filt="zh_title"):
     """定向检索通道：展示署名仍用原站名，取数通道在 source_report / 条目里单独标注。"""
@@ -2498,13 +2515,13 @@ def translate(text, cache):
 
 
 # ---------------------------------------------------------------- 主流程 ----
-def fetch_sources(sources, workers=10):
+def fetch_sources(sources, workers=10, timeout=18):
     """并发拉取所有通道；单个通道失败只记录原因，不影响其他通道。"""
     results = {}
 
     def one(src):
         try:
-            return src["id"], fetch(src["url"], timeout=18), ""
+            return src["id"], fetch(src["url"], timeout=timeout), ""
         except Exception as e:  # noqa: BLE001
             return src["id"], None, f"{type(e).__name__}: {str(e)[:160]}"
 
@@ -3305,6 +3322,30 @@ def collect(verbose=True):
         print(f"      并发拉取 {len(all_sources)} 个通道（含自定义 {len(custom_channels)} 个）...", flush=True)
     fetched = fetch_sources(all_sources)
 
+    # Bing 会间歇性把 RSS 请求 302 到首页 HTML；先并发识别非 XML 响应，
+    # 再用同关键词的 Google News RSS 批量兜底，避免在逐条解析时串行重试。
+    fb_map = {}
+    for src in all_sources:
+        kind = src.get("channel") or ("bing" if src["id"].startswith("bing") else "direct")
+        body, err = fetched.get(src["id"], (None, ""))
+        if err or not body or kind not in ("bing", "bing_site"):
+            continue
+        if not looks_like_xml(body):
+            fb_map[src["id"]] = {"id": src["id"], "url": bing_gnews_url(src)}
+            src["_bing_payload"] = body
+    if fb_map:
+        fb = fetch_sources(list(fb_map.values()), workers=8, timeout=10)
+        src_by_id = {s["id"]: s for s in all_sources}
+        recovered = 0
+        for sid in fb_map:
+            body, err = fb.get(sid, (None, ""))
+            if body and not err and looks_like_xml(body):
+                fetched[sid] = (body, "")
+                src_by_id[sid]["_gnews_fallback"] = True
+                recovered += 1
+        if verbose:
+            print(f"      Bing 非 RSS {len(fb_map)} 个，Google News 兜底恢复 {recovered} 个", flush=True)
+
     for src in all_sources:
         kind = src.get("channel") or ("bing" if src["id"].startswith("bing") else "direct")
         if src.get("reprint"):
@@ -3312,6 +3353,10 @@ def collect(verbose=True):
         status = {"id": src["id"], "name": src["name"], "board": src["board"],
                   "kind": kind, "url": src["url"], "status": "ok",
                   "count": 0, "raw": 0, "error": ""}
+        used_gnews = bool(src.get("_gnews_fallback"))
+        if used_gnews:
+            status["fallback"] = "gnews"
+            status["note"] = "Bing 返回非 RSS，已用 Google News 兜底"
         xml_text, err = fetched.get(src["id"], (None, "未抓取"))
         if xml_text is None or err:
             status["status"] = "fail"
@@ -3322,41 +3367,15 @@ def collect(verbose=True):
             continue
         try:
             entries = parse_feed(xml_text)
-            used_gnews = False
         except Exception as e:  # noqa: BLE001
-            # Bing 近年会间歇性把 RSS 请求 302 到首页 HTML（限流/反爬），
-            # 用同关键词改走 Google News RSS 兜底，保留原通道编号与署名逻辑。
-            used_gnews = False
-            if kind in ("bing", "bing_site"):
-                if kind == "bing_site":
-                    gq = f"site:{src.get('domain', '')} {src.get('query') or '机器人'} when:7d"
-                else:
-                    q = urllib.parse.parse_qs(urllib.parse.urlparse(src["url"]).query).get("q", [""])[0]
-                    gq = q if re.search(r"\bwhen:\d", q or "") else f"{q} when:3d"
-                gurl = (gnews(gq, hl="en-US", gl="US", ceid="US:en") if src.get("lang") == "en"
-                        else gnews(gq, hl="zh-CN", gl="CN", ceid="CN:zh-Hans"))
-                try:
-                    entries = parse_feed(fetch(gurl, timeout=12, retries=0))
-                    used_gnews = True
-                    status["fallback"] = "gnews"
-                    status["note"] = f"Bing 返回非 RSS（{str(e)[:60]}），已用 Google News 兜底"
-                except Exception as e2:  # noqa: BLE001
-                    snippet = re.sub(r"\s+", " ", (xml_text or "")[:100])
-                    status["status"] = "fail"
-                    status["error"] = (f"{type(e).__name__}: {str(e)[:100]} | body:{snippet} | "
-                                       f"Google News 兜底失败: {type(e2).__name__}")
-                    report.append(status)
-                    if verbose:
-                        print(f"  [FAIL] {src['name']:<26} {status['error']}")
-                    continue
-            else:
-                snippet = re.sub(r"\s+", " ", (xml_text or "")[:100])
-                status["status"] = "fail"
-                status["error"] = f"{type(e).__name__}: {str(e)[:100]} | body:{snippet}"
-                report.append(status)
-                if verbose:
-                    print(f"  [FAIL] {src['name']:<26} {status['error']}")
-                continue
+            snippet = re.sub(r"\s+", " ", (xml_text or "")[:100])
+            status["status"] = "fail"
+            status["error"] = (f"{type(e).__name__}: {str(e)[:100]} | body:{snippet}"
+                               + (" | Google News 兜底响应仍非 RSS" if used_gnews else ""))
+            report.append(status)
+            if verbose:
+                print(f"  [FAIL] {src['name']:<26} {status['error']}")
+            continue
 
         status["raw"] = len(entries)
         for ent in entries:
