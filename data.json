@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T23:37:57.284542+08:00",
- "generated_label": "2026-12-10 23:37",
+ "generated_at": "2026-12-13T16:19:00.813334+08:00",
+ "generated_label": "2026-12-13 16:19",
  "boards": {
   "domestic": {
    "key": "domestic",
@@ -5695,44 +5695,22 @@
   ]
  },
  "report": {
-  "issue_no": 11,
-  "date": "2026-12-10",
-  "date_label": "2026年12月10日 周四",
+  "issue_no": 12,
+  "date": "2026-12-13",
+  "date_label": "2026年12月13日 周日",
   "team": "国联民生证券研究所 · 汽车组",
   "mode": "rule",
-  "generated_at": "2026-12-10T23:37:57.284542+08:00",
-  "generated_label": "2026-12-10 23:37",
+  "generated_at": "2026-12-13T16:19:00.813334+08:00",
+  "generated_label": "2026-12-13 16:19",
   "window": {
    "days": 3,
-   "from": "2026-12-07 23:37",
-   "to": "2026-12-10 23:37",
-   "count": 37,
-   "today": 11
+   "from": "2026-12-10 16:19",
+   "to": "2026-12-13 16:19",
+   "count": 21,
+   "today": 0
   },
-  "mainline": "近三日机器人板块主线在「苹果的「台灯」机器人明年想进你家」，整体偏利好，软件/具身智能、应用场景环节进展较集中，后续看量产与订单兑现。",
+  "mainline": "近三日机器人板块主线在「硬核专家逐帧拆透特斯拉Optimus V3结构」，整体偏利好，软件/具身智能、应用场景环节进展较集中，后续看量产与订单兑现。",
   "key_changes": [
-   {
-    "date": "2026-12-09",
-    "text": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-    "level": "single",
-    "count": 1,
-    "companies": [],
-    "priority": {
-     "rank": 1,
-     "label": "科技大厂",
-     "short": "大厂",
-     "tier": 1
-    },
-    "links": [
-     {
-      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-      "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "published": "2026-12-09T18:00:03+08:00",
-      "host": "ifanr.com"
-     }
-    ]
-   },
    {
     "date": "2026-12-12",
     "text": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
@@ -5825,6 +5803,28 @@
       "source": "IT之家",
       "published": "2026-12-10T21:10:15+08:00",
       "host": "ithome.com"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+    "level": "single",
+    "count": 1,
+    "companies": [],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 2
+    },
+    "links": [
+     {
+      "title": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+      "url": "https://mp.weixin.qq.com/s/znVMM6fUe37ZriYwdyJ2wQ",
+      "source": "公众号·优必选科技",
+      "published": "2026-12-12T23:54:58+08:00",
+      "host": "mp.weixin.qq.com"
      }
     ]
    }
@@ -5958,32 +5958,6 @@
   ],
   "top_news": [
    {
-    "event": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-    "impact": "产业动态更新，暂未形成明确业绩或订单信号。",
-    "impact_mode": "rule",
-    "level": "single",
-    "count": 1,
-    "companies": [],
-    "priority": {
-     "rank": 1,
-     "label": "科技大厂",
-     "short": "大厂",
-     "tier": 1
-    },
-    "board": "domestic",
-    "published": "2026-12-09T18:00:03+08:00",
-    "detail": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "links": [
-     {
-      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-      "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "published": "2026-12-09T18:00:03+08:00",
-      "host": "ifanr.com"
-     }
-    ]
-   },
-   {
     "event": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
     "impact": "量产/交付信号直接影响产业链订单预期，重点跟踪产能爬坡与实际出货节奏。",
     "impact_mode": "rule",
@@ -6093,18 +6067,35 @@
       "host": "ithome.com"
      }
     ]
+   },
+   {
+    "event": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+    "impact": "资本化进程推进，短期影响板块关注度，后续跟踪募资用途与业绩披露。",
+    "impact_mode": "rule",
+    "level": "single",
+    "count": 1,
+    "companies": [],
+    "priority": {
+     "rank": 2,
+     "label": "机器人本体",
+     "short": "本体",
+     "tier": 2
+    },
+    "board": "domestic",
+    "published": "2026-12-12T23:54:58+08:00",
+    "detail": "12 月 8 日，由阿布扎比资管机构 Lunate 推出的中东首只人形机器人 ETF（代码：ROBOTS）在阿布扎比证券交易所挂牌上市，共纳入 41 家全球产业链标的， “人形机器人第一股”优必选（9880.HK）入选前十大成份股，权重 3.26%，位居中国成份股之首。",
+    "links": [
+     {
+      "title": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+      "url": "https://mp.weixin.qq.com/s/znVMM6fUe37ZriYwdyJ2wQ",
+      "source": "公众号·优必选科技",
+      "published": "2026-12-12T23:54:58+08:00",
+      "host": "mp.weixin.qq.com"
+     }
+    ]
    }
   ],
   "signals": [
-   {
-    "tag": "上市/资本化",
-    "text": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-    "level": "single",
-    "count": 1,
-    "published": "2026-12-12T23:54:58+08:00",
-    "source": "公众号·优必选科技",
-    "url": "https://mp.weixin.qq.com/s/znVMM6fUe37ZriYwdyJ2wQ"
-   },
    {
     "tag": "政策",
     "text": "2026第二届青岛具身智能发展前沿大会",
@@ -6143,12 +6134,12 @@
    }
   ],
   "stats": {
-   "items": 37,
-   "cross": 1,
-   "single": 36,
-   "clusters": 37,
+   "items": 21,
+   "cross": 0,
+   "single": 21,
+   "clusters": 21,
    "candidates": 16,
-   "today": 11,
+   "today": 0,
    "window_days": 3
   },
   "llm": {

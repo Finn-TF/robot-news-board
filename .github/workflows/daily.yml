@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     # 公众号白名单 5 分钟 + 文章栏 4 分钟都是硬上限，再叠加补摘要与翻译；
     # 境外机房偶发整体变慢，25 分钟容易在完成前被取消，留出 35 分钟余量。
-    timeout-minutes: 35
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
 

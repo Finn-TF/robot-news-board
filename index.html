@@ -386,7 +386,10 @@ function renderNews(){
     var key=it.id||it.url||it.title;
     var open=!!state.open[key];
     var v=it.verify||{}, lvl=v.level==="cross"?"ok":"single";
-    var lvlText=v.level==="cross"?"已多方印证":"单一来源";
+    var vNames=((v.sources||[]).map(function(s){return s&&s.name;}).filter(Boolean));
+    var lvlText=(v.level==="cross"&&vNames.length>1)
+      ? ('多方：'+vNames.slice(0,3).join('、')+(vNames.length>3?' 等 '+vNames.length+' 家':''))
+      : '';
     var link=it.url||"#";
     return '<article class="news '+(open?"open":"")+'" data-key="'+esc(key)+'">'+
       '<div class="news-row" data-toggle="'+esc(key)+'">'+
@@ -394,7 +397,7 @@ function renderNews(){
         '<div class="m"><span>'+esc(it.source||"")+'</span><span>'+esc(fmt(it.published))+'</span>'+
         (it.priority?'<span class="prio p'+(it.priority.rank||4)+'">'+esc(it.priority.short||"")+'</span>':'')+
         (it.segment?'<span class="seg">'+esc(it.segment)+'</span>':'')+
-        '<span class="'+lvl+'">'+lvlText+'</span></div></div>'+
+        (lvlText?'<span class="'+lvl+'">'+esc(lvlText)+'</span>':'')+'</div></div>'+
         '<span class="arrow">'+(open?"收起 −":"详情 +")+'</span>'+
       '</div>'+
       '<div class="news-detail">'+esc((it.summary||"暂无摘要").replace(/建议结合原文核对细节[。.]?/g,""))+

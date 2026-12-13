@@ -3597,11 +3597,15 @@ def enrich_summaries(records, verbose=True, limit=40):
     return filled
 
 
-def translate_records(records, verbose=True):
+def translate_records(records, verbose=True, budget=420):
     cache = load_cache()
     total = [r for r in records if r["lang"] == "en"]
     done, fails = 0, 0
+    started = time.time()
     for rec in total:
+        if time.time() - started > budget:
+            print(f"      翻译超过 {budget}s 预算，剩余 {len(total) - done} 条保留英文原文", flush=True)
+            break
         zh_title = translate(rec["title"], cache)
         zh_sum = translate(rec["summary"], cache) if rec["summary"] else ""
         if zh_title:
@@ -3909,6 +3913,7 @@ def run_round(args, cfg, daily=False):
         rec.pop("source_kind", None)
 
     selected = [r for k in ["domestic", "overseas", "bigtech"] for r in boards[k]]
+    print(f"      加工完成：候选 {len(records)} 条 → 板块入选 {len(selected)} 条", flush=True)
     if do_translate:
         print(f"[2/4] 补全缺失摘要 + 翻译英文条目（{len([r for r in selected if r['lang'] == 'en'])} 条英文待翻译）...", flush=True)
         enrich_summaries(selected)
@@ -3931,7 +3936,7 @@ def run_round(args, cfg, daily=False):
 
     attach_verification(selected)
     cross = len([r for r in selected if r["verify"]["level"] == "cross"])
-    print(f"      信息核对：已交叉印证 {cross} 条，单一来源 {len(selected) - cross} 条")
+    print(f"      信息核对：已交叉印证 {cross} 条，单一来源 {len(selected) - cross} 条", flush=True)
 
     # 同一板块内同一事件的零碎报道合并为一条，多个原文链接挂在同一条下
     raw_total = len(selected)
