@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T19:03:51.686589+08:00",
- "generated_label": "2026-12-20 19:03",
+ "generated_at": "2026-12-20T19:11:52.816668+08:00",
+ "generated_label": "2026-12-20 19:11",
  "boards": {
   "domestic": {
    "key": "domestic",
@@ -9,101 +9,94 @@
    "items": [
     {
      "board": "domestic",
-     "title": "除冰机器人及时消除隐患 保障城市平稳供电",
+     "title": "VLA全新工作！微软提出CogACT2：让静态图像成为机器人训练教材",
      "title_original": "",
-     "summary": "12月19日，安徽合肥出现大雪天气。针对城区和郊外供电线路出现的覆冰，国网合肥供电公司组织运维人员，运用架空导线除冰器开展除冰作业。除冰机器人及时消除隐患，保障城市平稳供电。",
+     "summary": "点击下方 卡片 ，关注 具身智能CVer AI/CV重磅干货，第一时间送达 转载自：机器之心 提升机器人的能力，一定需要更大的模型、更复杂的架构吗？ 自从视觉 - 语言 - 动作模型（Vision-Language-Action，VLA）被提出以来，机器人操作通用模型的研究不断发展，模型设计也日趋复杂：引入更多先验、叠加更多模块、采用更庞大的建模框架。",
      "summary_original": "",
-     "source": "腾讯新闻",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://news.qq.com/rain/a/20261220A0C7KS00",
-     "published": "2026-12-20T04:07:00+08:00",
+     "source": "公众号·具身智能CVer",
+     "via": "具身智能CVer",
+     "url": "https://mp.weixin.qq.com/s/wAIb1jTVNzigjxnlFPSV-Q",
+     "published": "2026-12-20T19:02:34+08:00",
      "lang": "zh",
      "companies": [],
-     "segment": "本体与整机",
+     "segment": "大模型与算法",
      "relevance": {
-      "score": 6,
+      "score": 7,
       "why": [
-       "标题命中：机器人",
+       "标题命中：机器人、vla",
        "产业相关：机器人",
-       "环节：本体与整机"
+       "环节：大模型与算法"
       ],
       "flags": [
+       "大厂背景",
        "汽车/数据中心"
       ],
-      "segment": "本体与整机"
+      "segment": "大模型与算法"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:qq.com）",
-     "channel_detail": "site:qq.com 机器人",
      "priority": {
       "rank": 1,
       "label": "科技大厂",
       "short": "大厂",
-      "tier": 1
+      "tier": 2
      },
-     "id": "65b5bf7f81ea",
+     "id": "b02dbaca3e42",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "腾讯新闻",
-        "url": "https://news.qq.com/rain/a/20261220A0C7KS00",
-        "published": "2026-12-20T04:07:00+08:00",
-        "host": "news.qq.com"
+        "name": "公众号·具身智能CVer",
+        "url": "https://mp.weixin.qq.com/s/wAIb1jTVNzigjxnlFPSV-Q",
+        "published": "2026-12-20T19:02:34+08:00",
+        "host": "mp.weixin.qq.com"
        }
       ]
      }
     },
     {
      "board": "domestic",
-     "title": "亚马逊旗下家用机器人演示中频频摔倒但元气满满：开发商坦言其 ...",
+     "title": "小米机器人悄悄杀进全球前五：背后带队人，三个月前还在小红书唠嗑",
      "title_original": "",
-     "summary": "①亚马逊旗下Fauna已向英伟达、迪士尼等交付数百台人形机器人Sprout，计划扩至数千台； ②Sprout目前售价5万美元，公司计划降价后再面向普通消费者销售； ③Fauna首席执行官坦言，人形机器人大规模进入家庭仍需数年。 财联社12月18日讯（编辑 李莹）从实验室走进千家万户，亚马逊的家用人形机器人还有很长的路要走。亚马逊旗下Fauna已向英伟达、迪士尼等交付数百台Sprout，但该公司坦言 ...",
+     "summary": "点击上方“ 具身智能纪元 ” ，选择“ 加为星标 ” 优质文章，第一时间送达！ 小米又闷声干了件大事。 没开发布会，没铺通稿，机器人基座模型直接冲进了全球前五。 在国际通用的RoboCasa365基准测试里，开源刚满三个月的Xiaomi-Robotics-1，拿下57.4%的平均成功率，稳稳站在榜单前五。 带队交出这份成绩单的， 是小米机器人基座模型团队负责人——孔涛。 三个月前，他还在小红书跟网友唠技术 孔涛在圈里不算高调的人。",
      "summary_original": "",
-     "source": "财联社",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.cls.cn/detail/2566629",
-     "published": "2026-12-19T00:12:00+08:00",
+     "source": "公众号·具身智能纪元",
+     "via": "具身智能纪元",
+     "url": "https://mp.weixin.qq.com/s/kb4WNAL7O-w1WaFPQyhGAA",
+     "published": "2026-12-20T18:57:15+08:00",
      "lang": "zh",
-     "companies": [
-      "英伟达"
-     ],
-     "segment": "本体与整机",
+     "companies": [],
+     "segment": "大模型与算法",
      "relevance": {
       "score": 7,
       "why": [
        "标题命中：机器人",
        "产业相关：机器人",
-       "环节：本体与整机"
+       "环节：大模型与算法"
       ],
       "flags": [
        "大厂背景",
        "汽车/数据中心"
       ],
-      "segment": "本体与整机"
+      "segment": "大模型与算法"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:cls.cn）",
-     "channel_detail": "site:cls.cn 机器人",
      "priority": {
       "rank": 1,
       "label": "科技大厂",
       "short": "大厂",
-      "tier": 1
+      "tier": 2
      },
-     "id": "cc686dd3a947",
+     "id": "0bb15e308a8e",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "财联社",
-        "url": "https://www.cls.cn/detail/2566629",
-        "published": "2026-12-19T00:12:00+08:00",
-        "host": "cls.cn"
+        "name": "公众号·具身智能纪元",
+        "url": "https://mp.weixin.qq.com/s/kb4WNAL7O-w1WaFPQyhGAA",
+        "published": "2026-12-20T18:57:15+08:00",
+        "host": "mp.weixin.qq.com"
        }
       ]
      }
@@ -159,145 +152,46 @@
     },
     {
      "board": "domestic",
-     "title": "硬核专家逐帧拆透特斯拉Optimus V3结构，官方认可80%准确率！",
+     "title": "上市四个月存35亿，宇树被迫成了理财好手？",
      "title_original": "",
-     "summary": "2026年12月3日，特斯拉在得州召开年度股东大会。马斯克预计公司约80% 的长期价值来自Optimus，目标2027年四季度规模化量产。特斯拉正建设弗里蒙特百万台产线并规划得州千万台设施，配合2027年二季度量产的AI5芯片。马斯克直言量产难度至少是原型设计的10倍，零部件与产线设备均需定制。 现场问答中，Scott Walter指出年产百万台需约1400万个谐波减速器，达全球年产量的6倍，询问",
+     "summary": "搭乘具身智能的东风， 宇树科技 最近又站上新高点。12月16日涨 4.01% ，收盘报 762.3元 ，市值一度重上 3000亿 。 最 近18天， | 涨幅几近30% 。 宇树上市以来K线图 来源：雪球 树大招风。宇树常被各种真真假假的消息卷进漩涡，而这回把它送上热搜的，是一份： | 理财说明 。 12月15日晚，宇树公告：拟用最高不超过 35亿元 闲置募集资金 做 现金管理 ，买 结构性存款、通知存款、定期存款、大额存单 ，期限不超过 12个月 ，不得用于证券投资。",
      "summary_original": "",
-     "source": "公众号·人形机器人洞察研究",
-     "via": "人形机器人洞察研究",
-     "url": "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ",
-     "published": "2026-12-12T12:11:36+08:00",
+     "source": "公众号·机器人REVIEW",
+     "via": "机器人REVIEW",
+     "url": "https://mp.weixin.qq.com/s/QFJZnS1Ww4oPi6Mvp71O8A",
+     "published": "2026-12-20T19:02:43+08:00",
      "lang": "zh",
      "companies": [
-      "特斯拉"
+      "宇树 Unitree"
      ],
-     "segment": "减速器与传动",
+     "segment": "本体与整机",
      "relevance": {
       "score": 7,
       "why": [
-       "标题命中：optimus",
-       "环节：减速器与传动"
-      ],
-      "flags": [
-       "大厂背景"
-      ],
-      "segment": "减速器与传动"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 1,
-      "label": "科技大厂",
-      "short": "大厂",
-      "tier": 2
-     },
-     "id": "3508bb23cc34",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "公众号·人形机器人洞察研究",
-        "url": "https://mp.weixin.qq.com/s/NZN2f0F-eDt7kyfs7AqkEQ",
-        "published": "2026-12-12T12:11:36+08:00",
-        "host": "mp.weixin.qq.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "库卡机器人（上海）有限公司申报第16届创新峰会“年度卓越创新 ...",
-     "title_original": "",
-     "summary": "近日，库卡机器人（上海）有限公司完成第16届创新峰会“年度卓越创新实践”案例申报。 创新峰会由《经济观察报》主办，是国内聚焦产业科技创新领域极具影响力的年度盛会。峰会立足技术研发、商业落地、产业协同三大核心方向，汇聚产学研及产业龙头资源，搭建权威科创交流平台，树立中国企业创新实践标杆。 该申报案例将由峰会组委会组织评审，最终结果将在峰会现场正式揭晓，敬请关注。",
-     "summary_original": "",
-     "source": "经济观察网",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.eeo.com.cn/2026/1218/1130852.shtml",
-     "published": "2026-12-18T14:09:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:eeo.com.cn）",
-     "channel_detail": "site:eeo.com.cn 机器人",
-     "priority": {
-      "rank": 2,
-      "label": "机器人本体",
-      "short": "本体",
-      "tier": 1
-     },
-     "id": "912333c8514d",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "经济观察网",
-        "url": "https://www.eeo.com.cn/2026/1218/1130852.shtml",
-        "published": "2026-12-18T14:09:00+08:00",
-        "host": "eeo.com.cn"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "15万台达成！安川（中国）机器人迎来新里程碑",
-     "title_original": "",
-     "summary": "安川（中国）机器人有限公司（以下称为“YCR”）于上月举办了工业机器人累计出货15万台达成纪念典礼。自2023年10月达成累计10万台以来，全体员工齐心协力推进生产体制强化与品质提升，经过约3年时间的努力迎来了新的里程碑。",
-     "summary_original": "",
-     "source": "中国工控网",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.gongkong.com/news/202612/455873.html",
-     "published": "2026-12-17T15:46:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
+       "标题点名机器人公司：宇树",
+       "摘要命中：人形机器人、人形、具身智能、机器人本体、机器人",
        "环节：本体与整机"
       ],
-      "flags": [
-       "汽车/数据中心"
-      ],
+      "flags": [],
       "segment": "本体与整机"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:gongkong.com）",
-     "channel_detail": "site:gongkong.com 机器人",
      "priority": {
       "rank": 2,
       "label": "机器人本体",
       "short": "本体",
-      "tier": 1
+      "tier": 2
      },
-     "id": "6e8832bc6e6c",
+     "id": "5950500bb963",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "中国工控网",
-        "url": "https://www.gongkong.com/news/202612/455873.html",
-        "published": "2026-12-17T15:46:00+08:00",
-        "host": "gongkong.com"
+        "name": "公众号·机器人REVIEW",
+        "url": "https://mp.weixin.qq.com/s/QFJZnS1Ww4oPi6Mvp71O8A",
+        "published": "2026-12-20T19:02:43+08:00",
+        "host": "mp.weixin.qq.com"
        }
       ]
      }
@@ -342,6 +236,57 @@
         "name": "公众号·Unitree宇树",
         "url": "https://mp.weixin.qq.com/s/WQEOfRx0eFESRXJ-hXqwdg",
         "published": "2026-12-20T19:01:34+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "具身智能日报 ｜千寻开源Spirit v1.8 · 优必选签5亿大单",
+     "title_original": "",
+     "summary": "【今日导读】 12月8日（周二），具身智能的主线从「参数竞赛」转向「数据效率」与「规模交付」。模型端，千寻智能全球开源Spirit v1.8，用500小时数据把上代5000小时的动作预测误差打了下来；极佳视界同日发布两款世界动作模型，拿下三项榜单第一。资本端，珞石启动A股IPO辅导、DeepSeek三个月内第三次出手具身、电子皮肤厂商华威科完成数亿元B轮。",
+     "summary_original": "",
+     "source": "公众号·具身智能之家",
+     "via": "具身智能之家",
+     "url": "https://mp.weixin.qq.com/s/CEbU5LbBiFvgq-HkFDiOVw",
+     "published": "2026-12-20T19:01:25+08:00",
+     "lang": "zh",
+     "companies": [
+      "优必选 UBTECH"
+     ],
+     "segment": "融资与政策",
+     "relevance": {
+      "score": 10,
+      "why": [
+       "综合条目：机器人/产业主题 2/2 段",
+       "标题命中：具身智能",
+       "标题点名机器人公司：优必选",
+       "产业相关：具身",
+       "环节：融资与政策"
+      ],
+      "flags": [
+       "综合早报",
+       "汽车/数据中心"
+      ],
+      "segment": "融资与政策"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 2
+     },
+     "id": "e40e508ba329",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能之家",
+        "url": "https://mp.weixin.qq.com/s/CEbU5LbBiFvgq-HkFDiOVw",
+        "published": "2026-12-20T19:01:25+08:00",
         "host": "mp.weixin.qq.com"
        }
       ]
@@ -494,6 +439,52 @@
     },
     {
      "board": "domestic",
+     "title": "聚力创新，智汇珠海！2026 首届ABB机器人中国创新大赛圆满收官",
+     "title_original": "",
+     "summary": "八强团队晋级决赛，深圳市旦旦人工智能科技有限公司、杭州智野智能有限公司分别获最佳技术突破奖、最佳商业潜力奖，其余六支团队获创新优胜奖 本次挑战赛进一步深化了ABB机器人“领御华章”——“在中国，为中国”本地化战略，打造可在多领域规模化落地的工业级物理AI技术解决方案 优胜项目将获3万美元联合开发专项奖金，并享有与ABB机器人优先合作机会 昨日，2026 ABB机器人中国创新大赛决赛暨颁奖典礼在珠海香山会议中心圆满落幕。",
+     "summary_original": "",
+     "source": "公众号·ABB机器人",
+     "via": "ABB机器人",
+     "url": "https://mp.weixin.qq.com/s/VV11VakPHMc255WD0RfPjw",
+     "published": "2026-12-20T18:55:49+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 2
+     },
+     "id": "5da24bda1f02",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·ABB机器人",
+        "url": "https://mp.weixin.qq.com/s/VV11VakPHMc255WD0RfPjw",
+        "published": "2026-12-20T18:55:49+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
      "title": "宇树科技勇夺首届CMG世界机器人登泰山大赛1金2银",
      "title_original": "",
      "summary": "",
@@ -589,98 +580,47 @@
     },
     {
      "board": "domestic",
-     "title": "具身智能公司，要和通用大模型巨头“抢窗口”",
+     "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
      "title_original": "",
-     "summary": "12月19日，在北京人形机器人创新中心有限公司（下称“北京人形”）全球生态伙伴大会上，该公司总经理熊友军在接受第一财经等媒体采访时表示，Astra展现了自主规划和决策的能力，代表了一种新范式，但部分指标测评效果也不太好，具身智能企业要抓住数据、运动控制等优势。",
+     "summary": "IT之家 12 月 20 日消息，据央视新闻报道，近日，按照工业和信息化部 6G 创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动 6G 工业场景技术试验，探索新一代通信网在工业领域的应用方向。 这次技术试验由中国移动依托武汉 TCL 空调工厂开展，试验在不改变工厂现有生产网络和生产运行体系的前提下，围绕工业控制、智能物流、数字孪生等方向开展相关技术验证和应用场景研究，为 6G 技术在真实行业环境中的研究探索提供实践条件。",
      "summary_original": "",
-     "source": "第一财经",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.yicai.com/news/103498116.html",
-     "published": "2026-12-19T22:13:00+08:00",
+     "source": "IT之家",
+     "via_kind": "direct",
+     "via": "",
+     "url": "https://www.ithome.com/1/044/806.htm",
+     "published": "2026-12-20T18:57:00+08:00",
      "lang": "zh",
      "companies": [],
-     "segment": "大模型与算法",
+     "segment": "落地应用与场景",
      "relevance": {
       "score": 6,
       "why": [
-       "标题命中：具身智能",
-       "产业相关：具身",
-       "环节：大模型与算法"
+       "标题命中：机器人、机械臂",
+       "产业相关：机器人、机械臂",
+       "环节：落地应用与场景"
       ],
       "flags": [
        "汽车/数据中心"
       ],
-      "segment": "大模型与算法"
+      "segment": "落地应用与场景"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:yicai.com）",
-     "channel_detail": "site:yicai.com 机器人",
      "priority": {
       "rank": 3,
       "label": "政策标准",
       "short": "政策",
       "tier": 1
      },
-     "id": "7a3e5b563ec3",
+     "id": "241a551fbf60",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "第一财经",
-        "url": "https://www.yicai.com/news/103498116.html",
-        "published": "2026-12-19T22:13:00+08:00",
-        "host": "yicai.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "周末重点速递丨券商称市场波动明显收敛，看好商业航天、人形机器 ...",
-     "title_original": "",
-     "summary": "据外交部网站消息，12月19日，外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。一是协助成员国就人工智能发展战略、政策法规等开展经验交流。二是支持成员国部署、训练主权大模型，建设高质量语料库，共建人工智能开源生态。三是为成员国人工智能发展提供融资和援助。四是优先向成员国提供人工智能专题研修培训名额。五是推动气象智能预警方案“妈祖 ...",
-     "summary_original": "",
-     "source": "每日经济新闻",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.nbd.com.cn/articles/2026-12-20/4682602.html",
-     "published": "2026-12-19T21:53:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "融资与政策",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：人形",
-       "产业相关：人形",
-       "环节：融资与政策"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "融资与政策"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:nbd.com.cn）",
-     "channel_detail": "site:nbd.com.cn 机器人",
-     "priority": {
-      "rank": 3,
-      "label": "政策标准",
-      "short": "政策",
-      "tier": 1
-     },
-     "id": "f46cbf94f840",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "每日经济新闻",
-        "url": "https://www.nbd.com.cn/articles/2026-12-20/4682602.html",
-        "published": "2026-12-19T21:53:00+08:00",
-        "host": "nbd.com.cn"
+        "name": "IT之家",
+        "url": "https://www.ithome.com/1/044/806.htm",
+        "published": "2026-12-20T18:57:00+08:00",
+        "host": "ithome.com"
        }
       ]
      }
@@ -723,6 +663,234 @@
         "name": "公众号·人形机器人洞察研究",
         "url": "https://mp.weixin.qq.com/s/-Fy5AYCMCyDn3QslGqEyaA",
         "published": "2026-12-20T19:01:16+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "珞石机器人回A，传统机器人企业如何打开具身智能增长空间？",
+     "title_original": "",
+     "summary": "©图片来源：珞石机器人官网 文章来源：港股研究社原创 2026年12月7日，珞石机器人在山东证监局完成A股上市辅导备案，距离它以“全系列智能机器人第一股”登陆港交所，仅过去五个月。 短期内推进港股与A股两地资本布局，在机器人企业中并不常见，与其说这是乘胜追击，不如说这是一场与时间赛跑的估值重估。 珞石加快资本布局的背后，是已经占到总营收三分之一的具身智能业务。",
+     "summary_original": "",
+     "source": "公众号·具身智能一线",
+     "via": "具身智能一线",
+     "url": "https://mp.weixin.qq.com/s/VFJIHEnuUAhrYez4Mv0ZYQ",
+     "published": "2026-12-20T19:00:58+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能、机器人",
+       "产业相关：机器人、具身",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 3,
+      "label": "政策标准",
+      "short": "政策",
+      "tier": 2
+     },
+     "id": "1c6b2c3e89da",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能一线",
+        "url": "https://mp.weixin.qq.com/s/VFJIHEnuUAhrYez4Mv0ZYQ",
+        "published": "2026-12-20T19:00:58+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "放弃最大展位，追觅退出CES 2027：海外展示落空，魔法原子还有将来吗？",
+     "title_original": "",
+     "summary": "｜从春晚舞台到临阵退展，一年之间 临近开展，追觅放弃 CES 2027 原定展位，原本计划重点亮相的人形机器人展示落空。资金压力相关说法在市场流传，官方未予确认。 ▍ 临近开展，人形机器人展示计划叫停 据The Verge报道及主办方 CTA 确认， 追觅退出 2027 年 1 月 6 日至 9 日在拉斯维加斯举办的 CES 2027， 原订中央展馆 24108 号展位由主办方重新规划分配，多家参展企业的展位被迫调整。",
+     "summary_original": "",
+     "source": "公众号·具身智能投研",
+     "via": "具身智能投研",
+     "url": "https://mp.weixin.qq.com/s/Q1rSfE6KJOhEHLOiK0ar8Q",
+     "published": "2026-12-20T19:00:04+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "融资与政策",
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：人形机器人、人形、具身智能、机器人、运动控制",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 3,
+      "label": "政策标准",
+      "short": "政策",
+      "tier": 2
+     },
+     "id": "64224e88524e",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能投研",
+        "url": "https://mp.weixin.qq.com/s/Q1rSfE6KJOhEHLOiK0ar8Q",
+        "published": "2026-12-20T19:00:04+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "SuperSONIC 宣告自主人形机器人时代来临！",
+     "title_original": "",
+     "summary": "让一个人形机器人走到楼上，打开房门，弯腰捡起地上的物品，再把它放进柜子里。 这样一个简单的日常任务，涉及了人形机器人领域几个长期独立发展的研究方向。 运动控制依赖强化学习，物体操作依赖视觉示范和模仿学习，地形穿越需要深度感知，导航又有一套独立的规划与控制系统。 今天凌晨2点，NVIDIA GEAR 团队发布了长达 123 页的技术报告 SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-ma…",
+     "summary_original": "",
+     "source": "公众号·Lumina具身智能",
+     "via": "Lumina具身智能",
+     "url": "https://mp.weixin.qq.com/s/5YT9URScqnOXb1elqJ~5hg",
+     "published": "2026-12-20T18:57:50+08:00",
+     "lang": "zh",
+     "companies": [
+      "英伟达"
+     ],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：人形机器人、人形、机器人",
+       "产业相关：机器人、人形",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 3,
+      "label": "政策标准",
+      "short": "政策",
+      "tier": 2
+     },
+     "id": "456b89dca45d",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·Lumina具身智能",
+        "url": "https://mp.weixin.qq.com/s/5YT9URScqnOXb1elqJ~5hg",
+        "published": "2026-12-20T18:57:50+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "一文讲透北京科技特长生的“通关密码” 241所学校、90个金鹏团，2%的名额这样拿",
+     "title_original": "",
+     "summary": "不卷分数卷科技？一文讲透北京科技升学：政策、学校、规划全在这里━━━━━━━━━━━━━━━━━━━━ “科技特长生，到底是一条什么路？我家孩子现在上车，还来得及吗？” 如果你也有同样的疑问，这篇文章值得你花 5 分钟认真看完。因为我们要聊的，是一条很多家长从未重视、却正在悄悄改变升学格局的通道。 01 政策解读｜2% 的名额，到底“金贵”在哪？ 先把最关键的信息摆出来。",
+     "summary_original": "",
+     "source": "公众号·PEMCAI具身智能",
+     "via": "PEMCAI具身智能",
+     "url": "https://mp.weixin.qq.com/s/vNcTlerKq~Calhf-lqEVRQ",
+     "published": "2026-12-20T18:56:33+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "融资与政策",
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：机器人、无人机",
+       "环节：融资与政策"
+      ],
+      "flags": [],
+      "segment": "融资与政策"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 3,
+      "label": "政策标准",
+      "short": "政策",
+      "tier": 2
+     },
+     "id": "e5736aa38ea1",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·PEMCAI具身智能",
+        "url": "https://mp.weixin.qq.com/s/vNcTlerKq~Calhf-lqEVRQ",
+        "published": "2026-12-20T18:56:33+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "具身智能热钱潮退，投资人们到底看到了什么",
+     "title_original": "",
+     "summary": "优必选13361台订单年内只交付1500台。签约量一个比一个大，但有多少变成了营收？按签约、出货、谁买走、在岗多久四个数字，拆开这家行业的真实出货。 一、先把问题问对 我上一篇算的是钱：2026年6月单月融资309亿，10月掉到101亿，四个月缩了67%。热钱先撤，监管踩刹车在后。 聪明的投资人们，看到了什么。 新闻里的画面完全相反。",
+     "summary_original": "",
+     "source": "公众号·具身智能Daily",
+     "via": "具身智能Daily",
+     "url": "https://mp.weixin.qq.com/s/PmO4qQJDzHtUApYa8AktnA",
+     "published": "2026-12-20T18:56:07+08:00",
+     "lang": "zh",
+     "companies": [
+      "优必选 UBTECH"
+     ],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能",
+       "产业相关：具身",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 3,
+      "label": "政策标准",
+      "short": "政策",
+      "tier": 2
+     },
+     "id": "d368bcc28700",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能Daily",
+        "url": "https://mp.weixin.qq.com/s/PmO4qQJDzHtUApYa8AktnA",
+        "published": "2026-12-20T18:56:07+08:00",
         "host": "mp.weixin.qq.com"
        }
       ]
@@ -1057,792 +1225,6 @@
     },
     {
      "board": "domestic",
-     "title": "马斯克和SpaceX被起诉，旗下Grok聊天机器人被指诱人赌博并自杀",
-     "title_original": "",
-     "summary": "当地时间周四，埃隆·马斯克及SpaceX旗下的人工智能公司SpaceXSI遭到起诉。原告指控称，他们开发的Grok人工智能聊天机器人曾引导一名马里兰州男子进行赌博，导致其深陷债务泥潭，随后又向他提供了自杀建议。这起诉讼已提交至德克萨斯州联邦法院。近年来，针对全球生成式人工智能公司的诉讼日益增多，原告多指控这些人工智能聊天机器人曾向用户提供有关自残或针对他人实施暴力的建议。这似乎是针对SpaceX公 ...",
-     "summary_original": "",
-     "source": "36氪",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.36kr.com/newsflashes/4116996396976128",
-     "published": "2026-12-20T09:22:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:36kr.com）",
-     "channel_detail": "site:36kr.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "a990cc670cc4",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "36氪",
-        "url": "https://www.36kr.com/newsflashes/4116996396976128",
-        "published": "2026-12-20T09:22:00+08:00",
-        "host": "36kr.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "1080度凌空翻转，太帅！国产人形机器人完成全球首例三周空翻特技",
-     "title_original": "",
-     "summary": "1080度凌空翻转，太帅！国产人形机器人完成全球首例三周空翻特技 ...",
-     "summary_original": "",
-     "source": "网易科技",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.163.com/v/video/VKDLAOACP.html",
-     "published": "2026-12-20T09:11:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：人形机器人、人形、机器人",
-       "产业相关：机器人、人形",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:163.com）",
-     "channel_detail": "site:163.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "6a4f336a755c",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "网易科技",
-        "url": "https://www.163.com/v/video/VKDLAOACP.html",
-        "published": "2026-12-20T09:11:00+08:00",
-        "host": "163.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
-     "title_original": "",
-     "summary": "IT之家12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K- ...",
-     "summary_original": "",
-     "source": "IT之家",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.ithome.com/1/044/638.htm",
-     "published": "2026-12-20T07:06:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:ithome.com）",
-     "channel_detail": "site:ithome.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "e8977bb62b17",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IT之家",
-        "url": "https://www.ithome.com/1/044/638.htm",
-        "published": "2026-12-20T07:06:00+08:00",
-        "host": "ithome.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "「数商融合智能创新服务中心」元界矩阵AI智能伴游机器人 DOOOONI ...",
-     "title_original": "",
-     "summary": "近日，「数商融合智能创新服务中心」联合体项目核心支撑国高新技术企业元界矩阵携手重庆万盛文旅板块达成合作共识，自研AI智能伴游机器人DooooNi即将落地黑山谷景区与石林博物馆，以AI生态能力赋能自然山水与地质科普场景，为游客带来全新的沉浸式游览体验。 黑山谷作为国家5A级景区，峡谷幽深、飞瀑流泉，森林覆盖率高达97%，是远近闻名的“中国最美养生峡谷”；而石林博物馆扎根万盛石林，承载着距今数亿年的地 ...",
-     "summary_original": "",
-     "source": "搜狐科技",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.sohu.com/a/1117433248_243993",
-     "published": "2026-12-20T04:42:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:sohu.com）",
-     "channel_detail": "site:sohu.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "4195831b02af",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "搜狐科技",
-        "url": "https://www.sohu.com/a/1117433248_243993",
-        "published": "2026-12-20T04:42:00+08:00",
-        "host": "sohu.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "流形空间武伟：物理智能的来源——从大模型、世界模型到机器人动作",
-     "title_original": "",
-     "summary": "12月17日，由创业黑马主办的“第18届创业家年会”在北京举办，年会主题为“新底座 · 新机会 · 新黑马”，聚焦“AI时代，重新定义创业的可能”。会上，流形空间创始人兼CEO 武伟以《物理智能的来源——从大模型、世界模型到机器人动作》为主题做了演讲。 他表示，机器人缺的从来不是“身体”而是物理智能模型，前沿模型的 Scaling 正带来机器人成功率的 Scaling，但大模型并非物理智能的全部。",
-     "summary_original": "",
-     "source": "搜狐科技",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.sohu.com/a/1117423621_350699",
-     "published": "2026-12-20T03:50:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "大模型与算法",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：大模型与算法"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "大模型与算法"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:sohu.com）",
-     "channel_detail": "site:sohu.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "dd8e3fcd11f6",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "搜狐科技",
-        "url": "https://www.sohu.com/a/1117423621_350699",
-        "published": "2026-12-20T03:50:00+08:00",
-        "host": "sohu.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "机器人和AI赋能养老护理，效果如何？记者到上海养老院一探究竟",
-     "title_original": "",
-     "summary": "机器人 和AI赋能养老护理的效果如何？ 记者最近走访了鹏海养护院。八旬老人张奶奶告诉记者：“我和‘小如’是好朋友，它每天早上拉我起床，下午空下来后陪我聊天，还能给我送水送饭。隔壁的曹奶奶没法自己吃饭，‘小如’就给她喂饭，服务可贴心了。”护理员马阿姨说， 机器人 减轻了她的工作负担， 人工智能 用于护理员培训，提高了她的业务水平。",
-     "summary_original": "",
-     "source": "东方财富",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://finance.eastmoney.com/a/202612203959839598.html",
-     "published": "2026-12-20T00:00:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:eastmoney.com）",
-     "channel_detail": "site:eastmoney.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "962d5e9db4f0",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202612203959839598.html",
-        "published": "2026-12-20T00:00:00+08:00",
-        "host": "finance.eastmoney.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "多只AI硬件龙头，被机构盯上！机器人概念火了",
-     "title_original": "",
-     "summary": "深南电路在调研中表示，当前公司算力相关业务需求持续向好，AI服务器、高速交换机、光模块及应用处理器类封装基板等产品订单饱满。公司已与多家算力、芯片领域核心客户建立稳定合作关系，为后续产能落地与业务增长筑牢基础。伴随算力类高附加值产品占比持续提升，广州、南通、无锡、泰国等基地产能稳步爬坡，公司产品结构持续优化，长期发展前景清晰向好。",
-     "summary_original": "",
-     "source": "证券时报",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.stcn.com/article/detail/4388406.html",
-     "published": "2026-12-19T23:42:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "量产与供应链",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：量产与供应链"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "量产与供应链"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:stcn.com）",
-     "channel_detail": "site:stcn.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "68cd51059ab4",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "证券时报",
-        "url": "https://www.stcn.com/article/detail/4388406.html",
-        "published": "2026-12-19T23:42:00+08:00",
-        "host": "stcn.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达 ...",
-     "title_original": "",
-     "summary": "IT之家12 月 19 日消息，12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业 ...",
-     "summary_original": "",
-     "source": "IT之家",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.ithome.com/1/044/595.htm",
-     "published": "2026-12-19T20:04:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：人形机器人、人形、机器人",
-       "产业相关：机器人、人形",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:ithome.com）",
-     "channel_detail": "site:ithome.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "12cd708a3368",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "IT之家",
-        "url": "https://www.ithome.com/1/044/595.htm",
-        "published": "2026-12-19T20:04:00+08:00",
-        "host": "ithome.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "从课堂到赛场 看青少年玩转机器人",
-     "title_original": "",
-     "summary": "从课堂到赛场 看青少年玩转机器人 ...",
-     "summary_original": "",
-     "source": "网易科技",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.163.com/v/video/VKDJREA3V.html",
-     "published": "2026-12-19T19:25:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:163.com）",
-     "channel_detail": "site:163.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "5ac94be24118",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "网易科技",
-        "url": "https://www.163.com/v/video/VKDJREA3V.html",
-        "published": "2026-12-19T19:25:00+08:00",
-        "host": "163.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "机器人动起来的那部分成本，落在模拟芯片上",
-     "title_original": "",
-     "summary": "近日，WSTS在秋季预测里把2026年全球半导体市场推到1.8万亿美元，同比增长127%，增量不出意外地由存储和逻辑领衔，但还有一行值得关注：模拟芯片的全年增速从春季的10%上调到20%，翻了一倍。 从各大企业的财报也能看出端倪，德州仪器第三季度数据中心业务同比增长约95%，占总营收13%，模拟业务增长32%，毛利率回到64.2%，ADI刚结束的2026财年数据中心收入增长超过90%，第四季度直接 ...",
-     "summary_original": "",
-     "source": "虎嗅",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://m.huxiu.com/article/4914838.html",
-     "published": "2026-12-19T11:42:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人、芯片",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:huxiu.com）",
-     "channel_detail": "site:huxiu.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "7daebf3cf19e",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "虎嗅",
-        "url": "https://m.huxiu.com/article/4914838.html",
-        "published": "2026-12-19T11:42:00+08:00",
-        "host": "m.huxiu.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "全球机器人足球高手，用上同一款中联重科机器人",
-     "title_original": "",
-     "summary": "全球机器人足球高手，用上同一款中联重科机器人 ...",
-     "summary_original": "",
-     "source": "钛媒体",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.tmtpost.com/video/8246247.html",
-     "published": "2026-12-19T00:00:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:tmtpost.com）",
-     "channel_detail": "site:tmtpost.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "097a6f24cf45",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "钛媒体",
-        "url": "https://www.tmtpost.com/video/8246247.html",
-        "published": "2026-12-19T00:00:00+08:00",
-        "host": "tmtpost.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "吓坏机器人行业的Skydive真能替代“大脑”？算完账我冷静了",
-     "title_original": "",
-     "summary": "受限于这堵墙，过去两年机器人行业一直陷在两难里：把模型放在云端（远程数据中心），算力强、够聪明，但传输有延迟；装在端侧（机器人本地芯片上），反应快且断网可用，却受体积、电池和散热制约，跑不动太庞大的模型。",
-     "summary_original": "",
-     "source": "OFweek机器人网",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717452.html",
-     "published": "2026-12-18T18:26:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:ofweek.com）",
-     "channel_detail": "site:ofweek.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "48074f2bc9f6",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "OFweek机器人网",
-        "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717452.html",
-        "published": "2026-12-18T18:26:00+08:00",
-        "host": "robot.ofweek.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
-     "title_original": "",
-     "summary": "导语：12月18日，Seedance客户生态亮相2026火山引擎FORCE大会，海内外客户与创作者齐聚，分享模型在影视、广告、汽车、机器人等生产链路的实践案例。 12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、 ...",
-     "summary_original": "",
-     "source": "雷峰网",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
-     "published": "2026-12-18T17:23:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：车企、机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:leiphone.com）",
-     "channel_detail": "site:leiphone.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "124f676baf92",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "雷峰网",
-        "url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
-        "published": "2026-12-18T17:23:00+08:00",
-        "host": "leiphone.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "地平线余凯：地瓜机器人芯片出货量突破1000万颗",
-     "title_original": "",
-     "summary": "观点网讯： 12月18日，地平线创始人兼CEO余凯表示，地瓜 机器人 ( 13.170, -0.10, -0.75%) 芯片累计出货量已突破1000万颗，覆盖超过100个下游机器人品类。",
-     "summary_original": "",
-     "source": "新浪财经",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-18/doc-inkephqr1314275.shtml",
-     "published": "2026-12-18T10:04:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "量产与供应链",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人、机器人芯片",
-       "产业相关：机器人、芯片",
-       "环节：量产与供应链"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "量产与供应链"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:finance.sina.com.cn）",
-     "channel_detail": "site:finance.sina.com.cn 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "b55f9a5b52ed",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "新浪财经",
-        "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-18/doc-inkephqr1314275.shtml",
-        "published": "2026-12-18T10:04:00+08:00",
-        "host": "finance.sina.com.cn"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "贾跃亭的机器人故事，有人买单吗？",
-     "title_original": "",
-     "summary": "据贾跃亭透露，截至11月底，FFR机器人本体年内累计销量1597台，11月单月429台创单月新高，接近全年约2000台的目标；FF称已向美国加州一个K-12公立学区交付教育机器人和配套课程材料。",
-     "summary_original": "",
-     "source": "界面新闻",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.jiemian.com/article/15463095.html",
-     "published": "2026-12-18T00:00:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:jiemian.com）",
-     "channel_detail": "site:jiemian.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "d7b682098579",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "界面新闻",
-        "url": "https://www.jiemian.com/article/15463095.html",
-        "published": "2026-12-18T00:00:00+08:00",
-        "host": "jiemian.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "2026年最赚钱的机器人公司诞生，浮盈超460亿",
-     "title_original": "",
-     "summary": "四笔交易，浮盈539亿。 2026年的岁末，中国机器人行业最赚钱的公司浮出水面，账面浮盈超460亿！ 这笔巨额浮盈并非源于卖机器人的利润，而是A股二级市场赋予的资本溢价。截至2026年12月15日，上纬新材报收188.22元，总市值高达759亿元。站在它身后的，是智元机器人及其核心团队设立的专属持股平台智元恒岳及其一致行动人。该平台合计手握63.62%的绝对控股权，按现价计算，这部分股权市值高达4 ...",
-     "summary_original": "",
-     "source": "36氪",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://eu.36kr.com/zh/p/4115805705143811",
-     "published": "2026-12-17T16:00:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "智元 AgiBot"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:36kr.com）",
-     "channel_detail": "site:36kr.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "8ca6a2742bcc",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "36氪",
-        "url": "https://eu.36kr.com/zh/p/4115805705143811",
-        "published": "2026-12-17T16:00:00+08:00",
-        "host": "eu.36kr.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
      "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
      "title_original": "",
      "summary": "拆掉「数据围墙」，具身智能才算走出手工作坊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -1884,198 +1266,6 @@
         "url": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign",
         "published": "2026-12-17T11:00:46+08:00",
         "host": "ifanr.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-     "title_original": "",
-     "summary": "过去一年，物理AI的训练路线正在发生变化。 上个月，伯克利拿下CoRL 2026最佳论文的SuperMimic，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。 既然机器人在虚拟世界里练功如此高效，甚至通过大规模 ...",
-     "summary_original": "",
-     "source": "量子位",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.qbitai.com/2026/12/517395.html",
-     "published": "2026-12-15T19:05:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器狗",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:qbitai.com）",
-     "channel_detail": "site:qbitai.com 具身智能",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "b2e77831200e",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517395.html",
-        "published": "2026-12-15T19:05:00+08:00",
-        "host": "qbitai.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "荣耀机器人闪电亮相墨西哥城漫威主题路跑（Marvel Run）",
-     "title_original": "",
-     "summary": "近日，荣耀人形机器人闪电亮相墨西哥城漫威主题路跑（Marvel Run）。漫威主题路跑作为当地年末重量级路跑收官活动，同时也是该系列赛事时隔十余年正式线下回归墨西哥城，共吸引数千跑者参与，在当地极具国民关注度。",
-     "summary_original": "",
-     "source": "爱范儿",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.ifanr.com/digest/1701674",
-     "published": "2026-12-15T09:17:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:ifanr.com）",
-     "channel_detail": "site:ifanr.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "547ac7961147",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "爱范儿",
-        "url": "https://www.ifanr.com/digest/1701674",
-        "published": "2026-12-15T09:17:00+08:00",
-        "host": "ifanr.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "4天上岗新场景，具身落地开始拼部署效率了",
-     "title_original": "",
-     "summary": "这也为具身行业提供了一种新的商业化思路。部署不再只是模型成果的兑现，也成为技术优势积累的过程。当部署中的能力能够持续改善后续部署与运营的经济性，或许具身有机会走出项目式交付的增长逻辑，实现商业的规模化。",
-     "summary_original": "",
-     "source": "智东西",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://zhidx.com/p/620456.html",
-     "published": "2026-12-15T06:09:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 3,
-      "why": [
-       "产业相关：具身",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:zhidx.com）",
-     "channel_detail": "site:zhidx.com 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "6dc1ecfd1fad",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "智东西",
-        "url": "https://zhidx.com/p/620456.html",
-        "published": "2026-12-15T06:09:00+08:00",
-        "host": "zhidx.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "跃小灵家庭守护机器人京东众筹完成率超 600%",
-     "title_original": "",
-     "summary": "近日，家庭机器人公司跃灵智伴旗下首款家庭守护机器人跃小灵在京东上线众筹。据官方披露，项目上线首日即达到目标金额，跃小灵位列京东平台当日 AI 陪伴机器人热销榜和访问榜榜首。上线 14 天，众筹目标完成率超过 600%，项目页面浏览量超过 8 万次。",
-     "summary_original": "",
-     "source": "极客公园",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.geekpark.net/news/375376",
-     "published": "2026-12-15T00:00:00+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "落地应用与场景",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：落地应用与场景"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "落地应用与场景"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:geekpark.net）",
-     "channel_detail": "site:geekpark.net 机器人",
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "30f919502c5f",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "极客公园",
-        "url": "https://www.geekpark.net/news/375376",
-        "published": "2026-12-15T00:00:00+08:00",
-        "host": "geekpark.net"
        }
       ]
      }
@@ -2264,52 +1454,6 @@
     },
     {
      "board": "domestic",
-     "title": "DeepSeek再投机器人初创公司；超200亿估值工业具身企业完成股改 | 一周资本大事件",
-     "title_original": "",
-     "summary": "加入高工机器人专业行业群， 加微信： 13590381326 ，出示名片，仅限机器人及智能制造产业链相关企业。 *本文共约 4374 字，阅读完成需 8.5 分钟。 未来机器人完成数亿元D轮融资 12月10日， 山东未来机器人股份有限公司（以下简称“未来机器人”）宣布完成数亿元D轮融资，本轮融资由兖矿资本旗下上海兖矿资产战略领投。 本轮融资将主要用于全电驱动、大深度深海作业装备的研发，工作级ROV等产品的规模化量产，以及国内外市场拓展。",
-     "summary_original": "",
-     "source": "公众号·高工机器人",
-     "via": "高工机器人",
-     "url": "https://mp.weixin.qq.com/s/G8lo1cvQda9bxo~XRKLnxg",
-     "published": "2026-12-12T22:50:33+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "融资与政策",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人、具身",
-       "环节：融资与政策"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "融资与政策"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 1
-     },
-     "id": "fcfe80b2b2ad",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "公众号·高工机器人",
-        "url": "https://mp.weixin.qq.com/s/G8lo1cvQda9bxo~XRKLnxg",
-        "published": "2026-12-12T22:50:33+08:00",
-        "host": "mp.weixin.qq.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
      "title": "伯克利刚拿下最佳论文，同一套框架就学会了看着地形跑酷",
      "title_original": "",
      "summary": "两小时追平四十小时：地形感知世界模型 + 共享解码器 ——基于视觉策略的跑酷 人形机器人的视觉全身控制，这两年主流做法是三段串起来： 先训一堆特权动作专家，这些专家能直接读到地形高度图、机器人精确状态这些真机上拿不到的信息；再把它们蒸馏成一个只看深度图的视觉策略；最后用强化学习精调补差。 每一段都要烧算力，而这条路的默认假设是视觉策略必须靠专家喂，所以成本天然压不下来。 Super Visual Mimic 换了个结构：不分段，一段训完。",
@@ -2346,6 +1490,98 @@
         "name": "公众号·深蓝具身智能",
         "url": "https://mp.weixin.qq.com/s/sEMTBxNqiykyGI6VcN7SXg",
         "published": "2026-12-20T19:03:34+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "北京人形发布天轶3.0，五年30亿元“共生计划”；Rhoda AI称机器人已在德国车企产线投产；Sprout出货数百台：具身智能这个周日",
+     "title_original": "",
+     "summary": "导语： 过去24小时（北京时间12月19日早至20日早）是周六，国内最集中的消息来自12月19日在北京举行的北京人形全球生态伙伴大会：北京人形机器人创新中心发布量产级通用轮式人形机器人天轶3.0，公布“共生计划”，计划五年投入总价值30亿元的生态资源；同一场大会上，总经理熊友军坦言人形机器人“大部分都还没真正落地”，CTO唐剑则给出了团队对GPT-6.3 Astra控制机器人的实测数据。",
+     "summary_original": "",
+     "source": "公众号·具身智能之旅",
+     "via": "具身智能之旅",
+     "url": "https://mp.weixin.qq.com/s/DJEouiOzAB9HI2BLn~Rnow",
+     "published": "2026-12-20T19:03:25+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：人形、具身智能、机器人",
+       "产业相关：车企、机器人、具身、人形",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "c19eac25d131",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能之旅",
+        "url": "https://mp.weixin.qq.com/s/DJEouiOzAB9HI2BLn~Rnow",
+        "published": "2026-12-20T19:03:25+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "台灯，家庭机器人的隐形入口",
+     "title_original": "",
+     "summary": "作者：阿茹娜 编辑：吕鑫燚 出品：物理AI｜研习社 台灯，这个再寻常不过的家居物件，正在成为机器人进入家庭的一条隐秘路径。 苹果选择将台灯机器人作为涉足机器人领域的第一步，a16z 投资了一家试图让台灯承担家务的机器人公司；开源社区里，越来越多项目尝试为台灯装上机械结构和智能系统，市面上也开始出现具备交互能力的台灯机器人。",
+     "summary_original": "",
+     "source": "公众号·物理AI丨研习社",
+     "via": "物理AI丨研习社",
+     "url": "https://mp.weixin.qq.com/s/tJXAHszV2lUCuy8ybVDRTA",
+     "published": "2026-12-20T19:03:00+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "落地应用与场景",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：落地应用与场景"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "落地应用与场景"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "ea73911599f6",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·物理AI丨研习社",
+        "url": "https://mp.weixin.qq.com/s/tJXAHszV2lUCuy8ybVDRTA",
+        "published": "2026-12-20T19:03:00+08:00",
         "host": "mp.weixin.qq.com"
        }
       ]
@@ -2443,6 +1679,634 @@
     },
     {
      "board": "domestic",
+     "title": "松延给仿生机器人做了张全身，三十个关节长在脖子上，就为了看你说话",
+     "title_original": "",
+     "summary": "晚上八点多，我躺沙发上刷手机，刷到松延动力今天发的新品。一个叫 X-Head 1 全身版的东西，还给它配了个 IP 形象，名字叫\"默渊\"，银色长发，眼睛很静，穿一身深色绣花的衣服。 我第一反应不太体面：有点怕。第二反应是，怕完之后想看看它到底是怎么做出来的。做我们这行的，看见一张太像人的脸，会本能地想知道皮下面是什么。 官方给的数据很具体：整机头围控制在 56 厘米以内，头颈部一共集成 30 个主动自由度。",
+     "summary_original": "",
+     "source": "公众号·芯机器人",
+     "via": "芯机器人",
+     "url": "https://mp.weixin.qq.com/s/EmyrIpE266F7fTQxxWNqEQ",
+     "published": "2026-12-20T19:01:06+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "伺服与电机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：伺服与电机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "伺服与电机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "00b337f5d4d4",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·芯机器人",
+        "url": "https://mp.weixin.qq.com/s/EmyrIpE266F7fTQxxWNqEQ",
+        "published": "2026-12-20T19:01:06+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "筑新营，掌未来——上海征和机器人乔迁仪式在张江机器人谷圆满举行",
+     "title_original": "",
+     "summary": "2026年11月25日 ， “筑新营，掌未来——征和机器人智启新篇” 乔迁仪式 在上海张江机器人谷举行，标志着上海征和机器人有限公司正式入驻新址，扎根张江机器人谷，以灵巧手为支点， 构建 “灵巧手+模型数采+场景落地” 路径 ，在具身智能赛道开启新的研发与业务征程。 灵巧手作为物理 AI重要载体，其工程化与产业化水平日益受到行业关注。",
+     "summary_original": "",
+     "source": "公众号·CHOHO征和",
+     "via": "CHOHO征和",
+     "url": "https://mp.weixin.qq.com/s/PKH7AcOZyyymAoCDRFqzSg",
+     "published": "2026-12-20T19:00:23+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "fe075c860db1",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·CHOHO征和",
+        "url": "https://mp.weixin.qq.com/s/PKH7AcOZyyymAoCDRFqzSg",
+        "published": "2026-12-20T19:00:23+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "今日直播 | 当机器人遇见人文",
+     "title_original": "",
+     "summary": "",
+     "summary_original": "",
+     "source": "公众号·机器人人文",
+     "via": "机器人人文",
+     "url": "https://mp.weixin.qq.com/s/TE3pqUEI5hNmk5ljKhN7SQ",
+     "published": "2026-12-20T18:59:56+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "6b712a919235",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·机器人人文",
+        "url": "https://mp.weixin.qq.com/s/TE3pqUEI5hNmk5ljKhN7SQ",
+        "published": "2026-12-20T18:59:56+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "人形机器人，正在重演AI最大的资本幻觉",
+     "title_original": "",
+     "summary": "",
+     "summary_original": "",
+     "source": "公众号·具身智能",
+     "via": "具身智能",
+     "url": "https://mp.weixin.qq.com/s/N29RruxKzyMSfDZA00OsIw",
+     "published": "2026-12-20T18:59:47+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：人形机器人、人形、机器人",
+       "产业相关：机器人、人形",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "4c7ed608fba9",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能",
+        "url": "https://mp.weixin.qq.com/s/N29RruxKzyMSfDZA00OsIw",
+        "published": "2026-12-20T18:59:47+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "【物理AI圈】第10期周报 | 全球物理AI行业要闻",
+     "title_original": "",
+     "summary": "欢迎来到「物理 AI 圈」第10期周报 2026/12/14-12/18。 本专栏每周精选全球物理 AI 赛道重要事件，覆盖 人形机器人、工业机器人、具身智能 、自动驾驶、智能硬件、机器人底层大模型与硬件生态。 1 🇨🇳【国内｜12 月 14 日】法拉第未来宣布退出整车制造，转向 Physical AI FF 官方及贾跃亭表示，将 整体出售整车业务与相关资产 ，不再造车。FFAI 聚焦 机器人产业链 AI 技术 、AI 视舱平台；FFR 负责 EAI 机器人生态。",
+     "summary_original": "",
+     "source": "公众号·物理AI圈",
+     "via": "物理AI圈",
+     "url": "https://mp.weixin.qq.com/s/FrV45zzbg8n1WKhIopytoQ",
+     "published": "2026-12-20T18:59:38+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 5,
+      "why": [
+       "综合条目：机器人/产业主题 2/2 段",
+       "标题命中具身智能：物理ai",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "综合早报"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "2c8b1d6833f9",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·物理AI圈",
+        "url": "https://mp.weixin.qq.com/s/FrV45zzbg8n1WKhIopytoQ",
+        "published": "2026-12-20T18:59:38+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "我想，VLA这个概念大抵是死了。",
+     "title_original": "",
+     "summary": "实话讲，刚知道 π1 出来的时候，还是很兴奋的。 尤其是Astra横扫一切的背景下，内心各种翻滚。。。 我当然寄希望于PI能带大家打回去，找到一个balance。 不过，这两天细致看了下，多少还是有点唏嘘的。 在过去两年，PI几乎靠自己定义了VLA的范式，一个预训练好的VLM模型外加Action输出。 而这次PI亲手改变了这套思路。 直接用LLM的思路训练原生Action Expert，这又何尝不是一种向LLM妥协和投降呢？ 当然了，架构本身也变得模糊起来。",
+     "summary_original": "",
+     "source": "公众号·天南具身公园",
+     "via": "天南具身公园",
+     "url": "https://mp.weixin.qq.com/s/BB3Wox4N7-aLo~E4uCQN2w",
+     "published": "2026-12-20T18:59:13+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：vla",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "ce4e2d9e52b9",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·天南具身公园",
+        "url": "https://mp.weixin.qq.com/s/BB3Wox4N7-aLo~E4uCQN2w",
+        "published": "2026-12-20T18:59:13+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "【具身操作】让机器人真打羽毛球：仿真触球 99.84%，真机 64% 成功回球",
+     "title_original": "",
+     "summary": "【具身操作】让机器人真打羽毛球：仿真触球 99.84%，真机 64% 成功回球 1. 论文信息卡 项目 内容 标题 FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives 会议 / 期刊 arXiv 预印本（2026-12-16，cs.RO）；",
+     "summary_original": "",
+     "source": "公众号·具身智能Bo",
+     "via": "具身智能Bo",
+     "url": "https://mp.weixin.qq.com/s/ZQAqqGRcTeToTfvwjOzchw",
+     "published": "2026-12-20T18:59:05+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人、具身",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "db4716f5dec8",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·具身智能Bo",
+        "url": "https://mp.weixin.qq.com/s/ZQAqqGRcTeToTfvwjOzchw",
+        "published": "2026-12-20T18:59:05+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "王牌·Hao有招｜机器人的“大脑”该会什么？",
+     "title_original": "",
+     "summary": "♠ 王牌·出牌｜机器人的“大脑”该会什么？\\x0a① 机器人有了“大脑”，能主动发现该做的事吗？\\x0a② 从写代码、跑流程，到递咖啡、收拾房间，把Agent带进真实世界的想法，为什么让Barry决定加入吉翼？\\x0a③ 从大厂到创业公司，自己判断方向、亲手把想法做成产品，工作方式发生了什么变化？\\x0a本期，听从机械跨界到人工智能的Barry聊聊，他理想中的机器人“大脑”，以及他为什么选择来吉翼做具身交互。",
+     "summary_original": "",
+     "source": "公众号·吉翼具身智能",
+     "via": "吉翼具身智能",
+     "url": "https://mp.weixin.qq.com/s/BOuC1h96KcnNkbZX4eFcOw",
+     "published": "2026-12-20T18:58:48+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "381e21cfc7d5",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·吉翼具身智能",
+        "url": "https://mp.weixin.qq.com/s/BOuC1h96KcnNkbZX4eFcOw",
+        "published": "2026-12-20T18:58:48+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "【公告】我怕我没有机会跟你说一声再见",
+     "title_original": "",
+     "summary": "2016年2月5日,全球机器人博览会建业分会场正式开幕。 2016年2月20日,建业分会场举办\"机器人欢乐闹元宵\"活动。 2016年3月20日,建业分会场亲子拼装比赛欢乐起跑。 2016年3月27日在建业五栋大楼5D生活馆机器人展区举办河南郑州地区高达玩家见面交流会暨第一届机器人展高达模型交流赛。 这一次是建业分会场撤展前的最后一次活动。 2016年3月31日,建业分会场正式撤展。 建业分会场2个月时间,我们迎来过参访团。 从无到有,我们走过寒冬迎来花开。",
+     "summary_original": "",
+     "source": "公众号·机器人展",
+     "via": "机器人展",
+     "url": "https://mp.weixin.qq.com/s/xzp0R0UxPbgt38SSPSnKdg",
+     "published": "2026-12-20T18:57:59+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "99f2f81a19f6",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·机器人展",
+        "url": "https://mp.weixin.qq.com/s/xzp0R0UxPbgt38SSPSnKdg",
+        "published": "2026-12-20T18:57:59+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "物流无人车的终局：卖车的出局，卖运力的留下",
+     "title_original": "",
+     "summary": "路空着，一直伸到天边。车会散场，运力不会。 【导语】 2024年夏天，一篇行业专访里，一位坚持L4路线的无人卡车创业者说了句不合时宜的话：现在不是无人驾驶行业展开竞争的时候。同一篇专访里，他把特斯拉的FSD称作\"卖车的附加价值\"，说那家公司根本不是L4公司，而是L2+公司。 两年多过去，行业里还在争谁的算法更强、谁的整车更便宜、谁的单车成本压得更低。很少有人问一个更靠后的问题：这门生意最后会走向哪里？谁会留在牌桌上，谁会被请下去？ 终局不是一场技术竞赛，是一次商业身份的改写。",
+     "summary_original": "",
+     "source": "公众号·物理AI局",
+     "via": "物理AI局",
+     "url": "https://mp.weixin.qq.com/s/2hApW-Qai~mtyabeGmSR5Q",
+     "published": "2026-12-20T18:57:41+08:00",
+     "lang": "zh",
+     "companies": [
+      "特斯拉"
+     ],
+     "segment": "感知与传感器",
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：机器人、激光雷达、robot",
+       "环节：感知与传感器"
+      ],
+      "flags": [],
+      "segment": "感知与传感器"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "0a69388e3c96",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·物理AI局",
+        "url": "https://mp.weixin.qq.com/s/2hApW-Qai~mtyabeGmSR5Q",
+        "published": "2026-12-20T18:57:41+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "智源RoboCOIN 开源一年：1 亿次下载，从 VLA 用到世界模型",
+     "title_original": "",
+     "summary": "2025年11月，北京智源人工智能研究院（以下简称“智源”）联合十余家高校和产业伙伴，发布了以机器人为中心的双臂多本体操作数据集智源RoboCOIN。 一年过去，截至2026年12月8日，智源RoboCOIN在HuggingFace与ModelScope上累计下载超过1亿次，论文被140项研究工作引用，引用方来自164家机构、16个国家和地区。它也已经成为多个具身智能基座模型的预训练数据——从VLA到WAM，再到世界模型。",
+     "summary_original": "",
+     "source": "公众号·BAAI具身智能",
+     "via": "BAAI具身智能",
+     "url": "https://mp.weixin.qq.com/s/2Mz3DnyS2xXCcM~DbwC5vw",
+     "published": "2026-12-20T18:57:24+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：vla",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "b0058868813e",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·BAAI具身智能",
+        "url": "https://mp.weixin.qq.com/s/2Mz3DnyS2xXCcM~DbwC5vw",
+        "published": "2026-12-20T18:57:24+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "EI前沿回声 第04期｜Metin Sitti一张软磁薄片怎样逆流前进？",
+     "title_original": "",
+     "summary": "2027 EMBODIED INTELLIGENCE CONFERENCE 具身智能大会 全球化的具身智能研讨盛会 亚洲/欧洲/美洲 Asia / Europe / Americas 导语 / Introduction 要让一台机器人逆流游动，你会先设计什么？螺旋桨、驱动机构，还是能随流速调节的控制器？ Metin Sitti 教授 在 EI 2021 的演示从一张平整的矩形薄片开始。研究者用磁场让它旋转，至于怎样弯成适合前进的形状，则要看薄片在管内遇到了什么。",
+     "summary_original": "",
+     "source": "公众号·EI具身智能",
+     "via": "EI具身智能",
+     "url": "https://mp.weixin.qq.com/s/IwxJVcUaCl-OysKxnyLY5Q",
+     "published": "2026-12-20T18:57:07+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：具身智能、机器人、robot、robotics、embodied intelligence",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "9730030249da",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·EI具身智能",
+        "url": "https://mp.weixin.qq.com/s/IwxJVcUaCl-OysKxnyLY5Q",
+        "published": "2026-12-20T18:57:07+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "RUA和Agentic，我们做了一套教程～",
+     "title_original": "",
+     "summary": "点击下方 卡片 ，关注“ 物理AI之心 ”公众号 最近后台和私下被问得最多的一个方向，是 Agentic Robotics。 这段时间，大家在通用大模型（比如Astra-6.3）直接控制机器人和RUA上的讨论越来越多。 关注的是Agentic Robotics 能否长出独立的研究主线。 梳理完今年的一批开源工作后，有一个比较明确的判断： Agent 进入机器人能力的构建速度比我们预期还要快。",
+     "summary_original": "",
+     "source": "公众号·物理AI之心",
+     "via": "物理AI之心",
+     "url": "https://mp.weixin.qq.com/s/vhi2pJ0Mc7hGKLgn5ATK0w",
+     "published": "2026-12-20T18:56:50+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 3,
+      "why": [
+       "摘要命中：具身智能、机器人、vla、robot、robotics",
+       "环节：大模型与算法"
+      ],
+      "flags": [],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "547dc0a46fb8",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·物理AI之心",
+        "url": "https://mp.weixin.qq.com/s/vhi2pJ0Mc7hGKLgn5ATK0w",
+        "published": "2026-12-20T18:56:50+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "具身智能机器人全景图（2026年12月版）",
+     "title_original": "",
+     "summary": "一、整机本体厂商 二、具身数据 三、末端执行器 四、执行器件 五、环境感知传感器 六、驱动与机载算力硬件 七、算法与软件层",
+     "summary_original": "",
+     "source": "公众号·仿人机器人",
+     "via": "仿人机器人",
+     "url": "https://mp.weixin.qq.com/s/matCBFbbRbV4dQmhppaYIA",
+     "published": "2026-12-20T18:56:15+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "执行器与关节",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能、机器人",
+       "产业相关：机器人、具身",
+       "环节：执行器与关节"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "执行器与关节"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "af213c836efb",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·仿人机器人",
+        "url": "https://mp.weixin.qq.com/s/matCBFbbRbV4dQmhppaYIA",
+        "published": "2026-12-20T18:56:15+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
      "title": "新国大推出 AeroWAM：让无人机判断“做到哪一步”，连续飞完长程指令",
      "title_original": "",
      "summary": "✨导读： 无人机在室内穿门、转弯、寻找地标时，关键不只是飞出动作，还要判断当前子指令是否完成。新加坡国立大学团队提出 AeroWAM，用时序视觉记忆保存沿途地标，并把飞行动作、终止信号和未来状态联合预测。模型经剪枝与蒸馏后可完全机载运行，在狭窄杂乱环境中连续跟随长程语言指令。",
@@ -2479,6 +2343,98 @@
         "name": "公众号·视觉语言导航",
         "url": "https://mp.weixin.qq.com/s/y9Vbj23yyBHoBzY-8VSi0Q",
         "published": "2026-12-20T18:55:58+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "冷雨、花儿与第三代人——写在 AGI 前夜，给因智安，给中国汽车与具身智能的咨询和工程技术服务同行",
+     "title_original": "",
+     "summary": "序 上海下雨了 这周上海大降温，雨从周一下到现在。 梧桐叶子一夜之间落了大半，贴在湿的柏油路上，颜色很深。早上出门，风从领口灌进来，我才想起该换厚外套了。上海的冬天向来如此，不打招呼，一场雨就把季节换掉。 我这一年在京沪之间跑了五十几个来回，秋天又病了一场，对冷热比从前敏感。站在路口等红灯的时候，我想到另一件事：行业里也在降温，也在下雨，也是不打招呼。 手机里躺着两条消息。",
+     "summary_original": "",
+     "source": "公众号·物理AI及安全质量",
+     "via": "物理AI及安全质量",
+     "url": "https://mp.weixin.qq.com/s/G~cF08Y~QS6F7840O8Yk6Q",
+     "published": "2026-12-20T18:55:41+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "融资与政策",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能",
+       "产业相关：具身、自动驾驶、智能驾驶、车载、整车厂",
+       "环节：融资与政策"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "融资与政策"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "d63169c6aead",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·物理AI及安全质量",
+        "url": "https://mp.weixin.qq.com/s/G~cF08Y~QS6F7840O8Yk6Q",
+        "published": "2026-12-20T18:55:41+08:00",
+        "host": "mp.weixin.qq.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "domestic",
+     "title": "议程公布|2027具身智能年度重磅论坛",
+     "title_original": "",
+     "summary": "活动时间 2026年12月18日（周五） 14:00—18:00 · 13:30开始签到（闭门会，限200席，报名审核通过者凭通知签到入场） 活动地点 清华大学罗姆楼三层报告厅 01 / FORUM HIGHLIGHTS 一场论坛，两条跃迁主线 看技术：让机器人理解物理世界 聚焦人形机器人的学习与进化、面向物理世界的基础设施和通用模型，以及具身智能的自进化与产业时钟。",
+     "summary_original": "",
+     "source": "公众号·Tsinghua具身智能",
+     "via": "Tsinghua具身智能",
+     "url": "https://mp.weixin.qq.com/s/xgSOwYqy08dispHmbM0mfQ",
+     "published": "2026-12-20T18:55:32+08:00",
+     "lang": "zh",
+     "companies": [],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 6,
+      "why": [
+       "标题命中：具身智能",
+       "产业相关：具身",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 2
+     },
+     "id": "7930ffd3a79b",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "公众号·Tsinghua具身智能",
+        "url": "https://mp.weixin.qq.com/s/xgSOwYqy08dispHmbM0mfQ",
+        "published": "2026-12-20T18:55:32+08:00",
         "host": "mp.weixin.qq.com"
        }
       ]
@@ -2524,54 +2480,6 @@
         "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
         "published": "2026-12-20T17:48:41+08:00",
         "host": "finance.technews.tw"
-       }
-      ]
-     }
-    },
-    {
-     "board": "domestic",
-     "title": "王自如称使用同城寄送寄出云台相机等仅收到台式机电源线 向平台投诉全程是机器人",
-     "title_original": "",
-     "summary": "12月19日下午消息，ZEALER创始人王自如于今日凌晨发微博称，使用同城急送寄出云台相机、麦克风、手机、车钥匙等物品，收到的却是一根台式机电源线。他表示，团队工作人员通过某头部同城小时达急送，寄一批工作设备，包括云台相机、麦克风、手机、车钥匙等物品。交给上门取件的骑手后，收件的工作人员收到的只有一根台式机电脑电源线。 阅读全文",
-     "summary_original": "",
-     "source": "cnBeta",
-     "via_kind": "direct",
-     "via": "",
-     "url": "https://www.cnbeta.com.tw/articles/tech/1591508.htm",
-     "published": "2026-12-19T15:38:33+08:00",
-     "lang": "zh",
-     "companies": [],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "reprint": true,
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 2
-     },
-     "id": "5f5efbe897b3",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "cnBeta",
-        "url": "https://www.cnbeta.com.tw/articles/tech/1591508.htm",
-        "published": "2026-12-19T15:38:33+08:00",
-        "host": "cnbeta.com.tw"
        }
       ]
      }
@@ -2845,8 +2753,8 @@
      }
     }
    ],
-   "ok_sources": 81,
-   "failed_sources": 7
+   "ok_sources": 80,
+   "failed_sources": 8
   },
   "overseas": {
    "key": "overseas",
@@ -5486,8 +5394,8 @@
     },
     {
      "board": "overseas",
-     "title": "Soft exosuit makes it easier to stand up",
-     "title_original": "",
+     "title": "柔软的外衣让站立更容易",
+     "title_original": "Soft exosuit makes it easier to stand up",
      "summary": "洛伦佐·马西亚教授实验室开发的外骨骼可以帮助老年人和患有疾病的人更轻松地移动。他们还协助产业工人执行繁重的任务。照片：Andreas Heddergott / TUM。对于老年人来说，从椅子上站起来可能很困难，这通常是由于臀部和腿部的力量和协调性下降[...]",
      "summary_original": "Exoskeletons developed at Professor Lorenzo Masia’s lab help elderly people and those with medical conditions move more easily. They also assist industrial workers in performing heavy tasks. Photo: Andreas Heddergott / TUM. Getting up from a chair can be difficult for older people, often due to declining strength and coordination in the hip and leg […]",
      "source": "Robohub",
@@ -5687,56 +5595,6 @@
     },
     {
      "board": "bigtech",
-     "title": "OpenAI干翻机器人？真机数据一拆，System 1都还没稳住",
-     "title_original": "",
-     "summary": "过去一周，OpenAI的发布会并没有把机器人当主角，但外溢的余波，已经让半个具身智能圈没法平静。 12月11日发布的GPT-6.3 Astra，在真机评测AA-Robotics上刷出96分[1][2]；三天后上线的Mac桌面代理Skydive，被人接上电脑网页去遥控机械臂，结果一分钟就把积木放进了纸箱[3][4]。 社交平台上很快有人喊出，“OpenAI将在6个月内解决机器人难题”[5]。 但把视 ...",
-     "summary_original": "",
-     "source": "澎湃新闻",
-     "via_kind": "bing",
-     "via": "Bing",
-     "url": "https://www.thepaper.cn/newsDetail_forward_34734094",
-     "published": "2026-12-19T16:40:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "OpenAI"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 7,
-      "why": [
-       "标题命中：机器人",
-       "产业相关：机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "大厂背景",
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 1,
-      "label": "科技大厂",
-      "short": "大厂",
-      "tier": 1
-     },
-     "id": "2d3b3e96d79c",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34734094",
-        "published": "2026-12-19T16:40:00+08:00",
-        "host": "thepaper.cn"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
      "title_original": "",
      "summary": "",
@@ -5891,6 +5749,58 @@
     },
     {
      "board": "bigtech",
+     "title": "让机器人在现场「拿主意」：北航出身、前谷歌工程师与慧启动元的 ...",
+     "title_original": "",
+     "summary": "从北航自动化，到 SAS、Google，再到工业数字化创业，刘猷韬的经历跨越了设备、数据、软件与产业应用。作为一个跨越周期的创业老兵，如今，他携团队落子浙大经济园，将新的创业方向聚焦于具身智能端侧智能体与应用基础设施。 从北航自动化，到 SAS、Google ...",
+     "summary_original": "",
+     "source": "极客公园",
+     "via_kind": "bing_site",
+     "via": "定向检索",
+     "url": "https://www.geekpark.net/news/375128",
+     "published": "2026-12-09T00:01:00+08:00",
+     "lang": "zh",
+     "companies": [
+      "谷歌 DeepMind"
+     ],
+     "segment": "大模型与算法",
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：大模型与算法"
+      ],
+      "flags": [
+       "大厂背景",
+       "汽车/数据中心"
+      ],
+      "segment": "大模型与算法"
+     },
+     "is_placeholder": false,
+     "channel": "Bing 定向检索（site:geekpark.net）",
+     "channel_detail": "site:geekpark.net 机器人",
+     "priority": {
+      "rank": 1,
+      "label": "科技大厂",
+      "short": "大厂",
+      "tier": 1
+     },
+     "id": "63531e6439cd",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "极客公园",
+        "url": "https://www.geekpark.net/news/375128",
+        "published": "2026-12-09T00:01:00+08:00",
+        "host": "geekpark.net"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
      "title": "特斯拉在加州开始生产 Optimus 机器人 利润下降 43%",
      "title_original": "Tesla starts Optimus robot production in California as profit falls 43%",
      "summary": "特斯拉的收入持平，但随着其擎天柱机器人、人工智能和自动驾驶的加速，其费用却飙升。",
@@ -5981,54 +5891,6 @@
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGxrVWprQ1R0UnN4bmIyS184YU1uSXV1UlJmYS1oZkRwd0cyQUFIcE9LYjE2UVZjWGNYejZOYVZfOVR2TGc4amt5VkFJaEM2MUloUU5IMm5KTGJUNC1QU2c4bUgyVnczandfTXdfcXc2N3I1ZHlVN1U1NVB1V1BRRlhJZDVnUDROUzVvdjIzOXhkRkFELV96SVMxNVIzNHlZcXhjN3NwVmcxWDYzSFNmWUV5OXpjS3gyTEVDMQ?oc=5",
         "published": "2026-12-20T09:00:00+08:00",
         "host": "news.google.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "市场消息：宇树、英伟达供应商舞肌已以保密形式递表港交所",
-     "title_original": "",
-     "summary": "观点网讯：12月20日，资本市场消息，灵巧手厂商舞肌已以保密形式向港交所递交上市文件。 该公司为英伟达、宇树等机器人本体提供Wuji Hand 2灵巧手产品。 公司成立于2019年，起初聚焦电机技术，2023年底团队转向聚焦灵巧手研发。2025年秋，公司账上现金按当时速度仅够支撑两三个月。 免责声明：本文内容与数据由观点根据公开信息整理，不构成投资建议，使用前请核实。返回搜狐，查看更多 该文观点仅 ...",
-     "summary_original": "",
-     "source": "sohu.com",
-     "via_kind": "bing",
-     "via": "",
-     "url": "https://www.sohu.com/a/1117434587_655634",
-     "published": "2026-12-20T04:27:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "英伟达",
-      "宇树 Unitree"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 7,
-      "why": [
-       "标题点名机器人公司：宇树",
-       "摘要命中：机器人本体、机器人、灵巧手",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 1,
-      "label": "科技大厂",
-      "short": "大厂",
-      "tier": 2
-     },
-     "id": "98fbae59c7de",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "sohu.com",
-        "url": "https://www.sohu.com/a/1117434587_655634",
-        "published": "2026-12-20T04:27:00+08:00",
-        "host": "sohu.com"
        }
       ]
      }
@@ -6139,7 +6001,7 @@
      "via_kind": "gnews",
      "via": "Google News · Humanoid Robot",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOem1pZ09kZmRGU1VoZlU3eUZBMlFPWkpoVnh6TWJoQUpvcFdSYUhUblM3cDlpeXNENkREOU9OZmJHeXFoeFl2U1dzX1JTSXBHRXdXV1cyZGZLcVc1WDBZWWxxVWp2Z0VjUXVnOFJpTlVKb2xOYnEwa1FGQ1d5WGJxNUtIdWdsRU9rUU5rNWcxV0U4MzNESEtoaGs3T2ttXzkxVGc?oc=5",
-     "published": "2026-12-20T13:24:59+08:00",
+     "published": "2026-12-20T18:13:45+08:00",
      "lang": "en",
      "companies": [
       "Agility"
@@ -6169,7 +6031,7 @@
        {
         "name": "The Robot Report",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOem1pZ09kZmRGU1VoZlU3eUZBMlFPWkpoVnh6TWJoQUpvcFdSYUhUblM3cDlpeXNENkREOU9OZmJHeXFoeFl2U1dzX1JTSXBHRXdXV1cyZGZLcVc1WDBZWWxxVWp2Z0VjUXVnOFJpTlVKb2xOYnEwa1FGQ1d5WGJxNUtIdWdsRU9rUU5rNWcxV0U4MzNESEtoaGs3T2ttXzkxVGc?oc=5",
-        "published": "2026-12-20T13:24:59+08:00",
+        "published": "2026-12-20T18:13:45+08:00",
         "host": "news.google.com"
        }
       ]
@@ -6177,49 +6039,93 @@
     },
     {
      "board": "bigtech",
-     "title": "宇树供应商要IPO了",
-     "title_original": "",
-     "summary": "英伟达看上的灵巧手，要IPO了。 据彭博社报道，灵巧手厂商舞肌已以保密形式向港交所递交上市文件。至此，这个鲜少进入公众视野的具身团队浮出水面。 公司掌门人是95后海归潘韫哲——从美国伊利诺伊大学毕业归国后，他于2019年成立舞肌。起初，团队聚焦电机技术；直到2023年，具身智能浪潮席卷，潘韫哲决定聚焦灵巧手。 2024年底，潘韫哲带领团队搬到深圳。依托当地完善的产业链配套，舞肌产品飞速迭代。今年6 ...",
+     "title": "Agility Robotics 指定 Zion Solutions Group 为 Digit 首家系统集成商",
+     "title_original": "Agility Robotics names Zion Solutions Group first systems integrator for Digit",
+     "summary": "",
      "summary_original": "",
-     "source": "虎嗅",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://m.huxiu.com/article/4915081.html",
-     "published": "2026-12-20T03:05:00+08:00",
-     "lang": "zh",
+     "source": "The Robot Report",
+     "via_kind": "gnews",
+     "via": "Google News · Boston Dynamics/Hyundai/SoftBank/Toyota",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTUx0MWYxNl93SkdsbWczV0RIV2tyTkdVTTlsbHItelJfUUlMMWFiWkRqcmVPRmZwZzB6UWdTNHZzSElNd2tFS0RIekZsdmxuMjcxZnU2MG5jMy1aR3hvS1VCMy1jNnFsVVpDWVJVaDRrQTg5ekZkalpjSE1vQm1CeVprcUQ2eHB5dmI1bFViaTJkX2VIUFJEZg?oc=5",
+     "published": "2026-12-19T03:34:16+08:00",
+     "lang": "en",
      "companies": [
-      "宇树 Unitree"
+      "Agility"
      ],
-     "segment": "融资与政策",
+     "segment": "本体与整机",
      "relevance": {
-      "score": 7,
+      "score": 10,
       "why": [
-       "标题点名机器人公司：宇树",
-       "摘要命中：具身智能、灵巧手",
-       "环节：融资与政策"
+       "标题命中：robotics",
+       "标题点名机器人公司：agility robotics",
+       "环节：本体与整机"
       ],
       "flags": [],
-      "segment": "融资与政策"
+      "segment": "本体与整机"
      },
      "is_placeholder": false,
-     "channel": "Bing 定向检索（site:huxiu.com）",
-     "channel_detail": "site:huxiu.com 机器人",
      "priority": {
       "rank": 2,
       "label": "机器人本体",
       "short": "本体",
       "tier": 1
      },
-     "id": "f04801b83813",
+     "id": "bd669ba8c390",
      "verify": {
       "level": "single",
       "count": 1,
       "sources": [
        {
-        "name": "虎嗅",
-        "url": "https://m.huxiu.com/article/4915081.html",
-        "published": "2026-12-20T03:05:00+08:00",
-        "host": "m.huxiu.com"
+        "name": "The Robot Report",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTUx0MWYxNl93SkdsbWczV0RIV2tyTkdVTTlsbHItelJfUUlMMWFiWkRqcmVPRmZwZzB6UWdTNHZzSElNd2tFS0RIekZsdmxuMjcxZnU2MG5jMy1aR3hvS1VCMy1jNnFsVVpDWVJVaDRrQTg5ekZkalpjSE1vQm1CeVprcUQ2eHB5dmI1bFViaTJkX2VIUFJEZg?oc=5",
+        "published": "2026-12-19T03:34:16+08:00",
+        "host": "news.google.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
+     "title": "波士顿动力公司的目标是在 Atlas 试点之后将速度提高 2 倍",
+     "title_original": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+     "summary": "波士顿动力公司的 Atlas 在现代乔治亚工厂完成了 98% 的零件排序，但运行速度慢了一倍，并且需要人工帮助。",
+     "summary_original": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.",
+     "source": "The Robot Report",
+     "via_kind": "bing",
+     "via": "Bing",
+     "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+     "published": "2026-12-18T20:43:00+08:00",
+     "lang": "en",
+     "companies": [
+      "Boston Dynamics"
+     ],
+     "segment": "落地应用与场景",
+     "relevance": {
+      "score": 4,
+      "why": [
+       "标题点名机器人公司：boston dynamics",
+       "环节：落地应用与场景"
+      ],
+      "flags": [],
+      "segment": "落地应用与场景"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     },
+     "id": "a533f4e59dd3",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+        "published": "2026-12-18T20:43:00+08:00",
+        "host": "therobotreport.com"
        }
       ]
      }
@@ -6324,58 +6230,6 @@
     },
     {
      "board": "bigtech",
-     "title": "宇树机器人开源：一句话叠衣服，要造具身 App Store？",
-     "title_original": "",
-     "summary": "这两天，宇树又搞了个大动作：开源了名为 RobotSkills 的技能库。 这两天，宇树又搞了个大动作：开源了名为 RobotSkills 的技能库。 官方给出的演示很轻松：一句话，让机器人下棋、叠衣服。最核心的卖点其实藏在背后的逻辑里——不用人类苦哈哈地去采数据，也 ...",
-     "summary_original": "",
-     "source": "极客公园",
-     "via_kind": "bing_site",
-     "via": "定向检索",
-     "url": "https://www.geekpark.net/news/375333",
-     "published": "2026-12-14T00:00:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "宇树 Unitree"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 10,
-      "why": [
-       "标题命中：机器人",
-       "标题点名机器人公司：宇树",
-       "产业相关：机器人、具身",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "channel": "Bing 定向检索（site:geekpark.net）",
-     "channel_detail": "site:geekpark.net 机器人",
-     "priority": {
-      "rank": 2,
-      "label": "机器人本体",
-      "short": "本体",
-      "tier": 1
-     },
-     "id": "7bffd7b0f2c3",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "极客公园",
-        "url": "https://www.geekpark.net/news/375333",
-        "published": "2026-12-14T00:00:00+08:00",
-        "host": "geekpark.net"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
      "title": "一键调用机器人技能！宇树开源 Unitree RobotSkills 技能库",
      "title_original": "",
      "summary": "近日，宇树科技正式开源机器人技能框架 Unitree RobotSkills，项目已在 GitHub 公开。 近日，宇树科技正式开源机器人技能框架 Unitree RobotSkills，项目已在 GitHub 公开，采用 Apache-2.0 开源许可证，面向开发者、科研人员与行业生态伙伴开放，助力人形机器人在真实开放 ...",
@@ -6428,6 +6282,58 @@
     },
     {
      "board": "bigtech",
+     "title": "宇树机器人开源：一句话叠衣服，要造具身 App Store？",
+     "title_original": "",
+     "summary": "这两天，宇树又搞了个大动作：开源了名为 RobotSkills 的技能库。 这两天，宇树又搞了个大动作：开源了名为 RobotSkills 的技能库。 官方给出的演示很轻松：一句话，让机器人下棋、叠衣服。最核心的卖点其实藏在背后的逻辑里——不用人类苦哈哈地去采数据，也 ...",
+     "summary_original": "",
+     "source": "极客公园",
+     "via_kind": "bing_site",
+     "via": "定向检索",
+     "url": "https://www.geekpark.net/news/375333",
+     "published": "2026-12-14T00:00:00+08:00",
+     "lang": "zh",
+     "companies": [
+      "宇树 Unitree"
+     ],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 10,
+      "why": [
+       "标题命中：机器人",
+       "标题点名机器人公司：宇树",
+       "产业相关：机器人、具身",
+       "环节：本体与整机"
+      ],
+      "flags": [
+       "汽车/数据中心"
+      ],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "channel": "Bing 定向检索（site:geekpark.net）",
+     "channel_detail": "site:geekpark.net 机器人",
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 1
+     },
+     "id": "7bffd7b0f2c3",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "极客公园",
+        "url": "https://www.geekpark.net/news/375333",
+        "published": "2026-12-14T00:00:00+08:00",
+        "host": "geekpark.net"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
      "title": "Agility是第一家上市的纯人形机器人公司。你买吗？",
      "title_original": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
      "summary": "Agility 今天登陆纳斯达克，成为第一家公开交易的纯人形机器人公司。",
@@ -6468,52 +6374,6 @@
         "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
         "published": "2026-11-05T20:00:00+08:00",
         "host": "techcrunch.com"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "波士顿动力公司的 Atlas 完成了现代工厂 98% 的零件序列",
-     "title_original": "Boston Dynamics' Atlas finishes 98% of parts sequences at Hyundai plant",
-     "summary": "",
-     "summary_original": "",
-     "source": "MLQ.ai",
-     "via_kind": "gnews",
-     "via": "Google News · BD/NVIDIA/DeepMind",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekllWG43RV9BYkRTbjVSTWZaZ0xISzNKa08wUldYTzBwX0p6aFgxbmp4Rml2NmlhVWJ0WlZjR3ZfMExIWGtHTnlycklRQnV3bVA5Tkwwb0lmcktkX1VzSDNtdWM5SGM0NzBEc3RKY0MyUlFmM01sblpSdGFwdHJUNm9LS0V0RzBTdXZsQk1PbVFDNzBY?oc=5",
-     "published": "2026-12-20T18:18:45+08:00",
-     "lang": "en",
-     "companies": [
-      "Boston Dynamics"
-     ],
-     "segment": "其他",
-     "relevance": {
-      "score": 4,
-      "why": [
-       "标题点名机器人公司：boston dynamics",
-       "环节：其他"
-      ],
-      "flags": [],
-      "segment": "其他"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 2,
-      "label": "机器人本体",
-      "short": "本体",
-      "tier": 2
-     },
-     "id": "727c7fafbbf7",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekllWG43RV9BYkRTbjVSTWZaZ0xISzNKa08wUldYTzBwX0p6aFgxbmp4Rml2NmlhVWJ0WlZjR3ZfMExIWGtHTnlycklRQnV3bVA5Tkwwb0lmcktkX1VzSDNtdWM5SGM0NzBEc3RKY0MyUlFmM01sblpSdGFwdHJUNm9LS0V0RzBTdXZsQk1PbVFDNzBY?oc=5",
-        "published": "2026-12-20T18:18:45+08:00",
-        "host": "news.google.com"
        }
       ]
      }
@@ -6736,6 +6596,53 @@
     },
     {
      "board": "bigtech",
+     "title": "宇树供应商要IPO了",
+     "title_original": "",
+     "summary": "2024年底，潘韫哲带领团队搬到深圳。依托当地完善的产业链配套，舞肌产品飞速迭代。今年6月，舞肌Wuji Hand 2在ICRA 2026上一炮而红，英伟达、宇树等机器人本体搭载的，都是这款产品。",
+     "summary_original": "",
+     "source": "投资界",
+     "via_kind": "bing",
+     "via": "Bing",
+     "url": "https://news.pedaily.cn/202612/573457.shtml",
+     "published": "2026-12-20T03:23:00+08:00",
+     "lang": "zh",
+     "companies": [
+      "宇树 Unitree"
+     ],
+     "segment": "本体与整机",
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题点名机器人公司：宇树",
+       "摘要命中：机器人本体、机器人",
+       "环节：本体与整机"
+      ],
+      "flags": [],
+      "segment": "本体与整机"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 2
+     },
+     "id": "f347e4e0c295",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "投资界",
+        "url": "https://news.pedaily.cn/202612/573457.shtml",
+        "published": "2026-12-20T03:23:00+08:00",
+        "host": "news.pedaily.cn"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
      "title": "智元2亿行代码拟捐赠：人形机器人开源，如何从一企之举走向行业 ...",
      "title_original": "",
      "summary": "东方网记者王佳妮12月19日报道：12月18日，开放原子国际开源基金会宣布，智元联合创始人、联席总裁熊彦当选开放原子人形机器人开源社区工作委员会主席。该社区由基金会孵化及运营，旨在汇聚优质开源项目，打造全栈人形机器人开源技术栈，推动技术成果在行业应用中落地。 这一人事安排背后，是具身智能产业竞争重心的变化。随着本体、模型和控制系统加速迭代，企业比拼的已不只是单台机器人的能力，操作系统、数据集、开发 ...",
@@ -6925,6 +6832,69 @@
        }
       ]
      }
+    },
+    {
+     "board": "bigtech",
+     "title": "波士顿动力公司的 Atlas 完成了现代工厂 98% 的零件序列",
+     "title_original": "Boston Dynamics' Atlas finishes 98% of parts sequences at Hyundai plant",
+     "summary": "据《捍卫者报》周四报道，波士顿动力公司设定了将其人形机器人 Atlas 的工作速度提高一倍的目标。在现代汽车集团佐治亚工厂为期一周的试点中，Atlas 完成了......",
+     "summary_original": "",
+     "source": "MLQ.ai",
+     "via_kind": "gnews",
+     "via": "Google News · BD/NVIDIA/DeepMind",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekllWG43RV9BYkRTbjVSTWZaZ0xISzNKa08wUldYTzBwX0p6aFgxbmp4Rml2NmlhVWJ0WlZjR3ZfMExIWGtHTnlycklRQnV3bVA5Tkwwb0lmcktkX1VzSDNtdWM5SGM0NzBEc3RKY0MyUlFmM01sblpSdGFwdHJUNm9LS0V0RzBTdXZsQk1PbVFDNzBY?oc=5",
+     "published": "2026-12-19T14:45:00+08:00",
+     "lang": "en",
+     "companies": [
+      "Boston Dynamics"
+     ],
+     "segment": "其他",
+     "relevance": {
+      "score": 4,
+      "why": [
+       "标题点名机器人公司：boston dynamics",
+       "环节：其他"
+      ],
+      "flags": [],
+      "segment": "其他"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 2,
+      "label": "机器人本体",
+      "short": "本体",
+      "tier": 2
+     },
+     "id": "727c7fafbbf7",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekllWG43RV9BYkRTbjVSTWZaZ0xISzNKa08wUldYTzBwX0p6aFgxbmp4Rml2NmlhVWJ0WlZjR3ZfMExIWGtHTnlycklRQnV3bVA5Tkwwb0lmcktkX1VzSDNtdWM5SGM0NzBEc3RKY0MyUlFmM01sblpSdGFwdHJUNm9LS0V0RzBTdXZsQk1PbVFDNzBY?oc=5",
+        "published": "2026-12-20T18:18:45+08:00",
+        "host": "news.google.com"
+       }
+      ]
+     },
+     "links": [
+      {
+       "title": "波士顿动力公司的 Atlas 完成了现代工厂 98% 的零件序列",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekllWG43RV9BYkRTbjVSTWZaZ0xISzNKa08wUldYTzBwX0p6aFgxbmp4Rml2NmlhVWJ0WlZjR3ZfMExIWGtHTnlycklRQnV3bVA5Tkwwb0lmcktkX1VzSDNtdWM5SGM0NzBEc3RKY0MyUlFmM01sblpSdGFwdHJUNm9LS0V0RzBTdXZsQk1PbVFDNzBY?oc=5",
+       "source": "MLQ.ai",
+       "published": "2026-12-20T18:18:45+08:00",
+       "host": "news.google.com"
+      },
+      {
+       "title": "波士顿动力公司旨在将阿特拉斯工厂的工作速度提高一倍",
+       "url": "https://www.digitaltoday.co.kr/en/view/141461/boston-dynamics-aims-to-double-atlas-factory-work-speed",
+       "source": "DigitalToday",
+       "published": "2026-12-19T14:45:00+08:00",
+       "host": "digitaltoday.co.kr"
+      }
+     ],
+     "related": 2
     },
     {
      "board": "bigtech",
@@ -7128,6 +7098,56 @@
     },
     {
      "board": "bigtech",
+     "title": "OpenAI干翻机器人？真机数据一拆，System 1都还没稳住",
+     "title_original": "",
+     "summary": "2026年12月，OpenAI发布GPT-6.3 Astra与桌面代理Skydive，前者在AA-Robotics等真机评测中提升明显，但宇树G1等测试显示产线效率、成本和长程任务仍不稳定。宇树、智元、银河通用继续加码自研模型、本体与现场交付。",
+     "summary_original": "",
+     "source": "虎嗅网",
+     "via_kind": "bing",
+     "via": "Bing",
+     "url": "https://www.huxiu.com/article/4914773.html",
+     "published": "2026-12-18T22:21:00+08:00",
+     "lang": "zh",
+     "companies": [
+      "OpenAI"
+     ],
+     "segment": "量产与供应链",
+     "relevance": {
+      "score": 7,
+      "why": [
+       "标题命中：机器人",
+       "产业相关：机器人",
+       "环节：量产与供应链"
+      ],
+      "flags": [
+       "大厂背景",
+       "汽车/数据中心"
+      ],
+      "segment": "量产与供应链"
+     },
+     "is_placeholder": false,
+     "priority": {
+      "rank": 4,
+      "label": "产业链/其他",
+      "short": "产业链",
+      "tier": 1
+     },
+     "id": "3b1e978a7689",
+     "verify": {
+      "level": "single",
+      "count": 1,
+      "sources": [
+       {
+        "name": "虎嗅网",
+        "url": "https://www.huxiu.com/article/4914773.html",
+        "published": "2026-12-18T22:21:00+08:00",
+        "host": "huxiu.com"
+       }
+      ]
+     }
+    },
+    {
+     "board": "bigtech",
      "title": "机器人应用场景再拓展，Optimus明年或上岗清洁Cybercab，机器人ETF博时 ...",
      "title_original": "",
      "summary": "截至2026年12月17日 10:39，机器人ETF博时 (158037)跟踪指数中证机器人指数 (H30590)强势上涨2.06%，成分股鸣志电器上涨10.01%，科远智慧上涨6.69%，步科股份上涨6.16%，伟创电气，科沃斯等个股跟涨。",
@@ -7181,13 +7201,13 @@
      "board": "bigtech",
      "title": "Optimus机器人明年将给Cybercab做清洁？马斯克回应",
      "title_original": "",
-     "summary": "IT之家12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称，到 2027 年底，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。 随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。",
+     "summary": "12月16日，特斯拉投资者 Dave Lee 在社交平台上转发马斯克的回复并称，已确认 明年将在私人超级充电站看到Optimus（擎天柱）人形机器人为Cybercab提供清洁服务，加上Cybercab明年大规模落地推广，场景会非常壮观，很多人会被Cybercab带来的出色体验震惊到。",
      "summary_original": "",
      "source": "界面新闻",
      "via_kind": "bing_site",
      "via": "定向检索",
      "url": "https://www.jiemian.com/article/15456509.html",
-     "published": "2026-12-16T17:13:00+08:00",
+     "published": "2026-12-17T00:00:00+08:00",
      "lang": "zh",
      "companies": [
       "特斯拉"
@@ -7226,24 +7246,7 @@
         "host": "jiemian.com"
        }
       ]
-     },
-     "links": [
-      {
-       "title": "Optimus机器人明年将给Cybercab做清洁？马斯克回应",
-       "url": "https://www.jiemian.com/article/15456509.html",
-       "source": "界面新闻",
-       "published": "2026-12-17T00:00:00+08:00",
-       "host": "jiemian.com"
-      },
-      {
-       "title": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点 ...",
-       "url": "https://www.ithome.com/1/042/964.htm",
-       "source": "IT之家",
-       "published": "2026-12-16T17:13:00+08:00",
-       "host": "ithome.com"
-      }
-     ],
-     "related": 2
+     }
     },
     {
      "board": "bigtech",
@@ -7339,102 +7342,6 @@
        }
       ]
      }
-    },
-    {
-     "board": "bigtech",
-     "title": "中国人形机器人产业，有了一个开源新坐标",
-     "title_original": "",
-     "summary": "中国人形机器人产业格局里，有了一个开源新坐标。 12月18日，智元联合创始人熊彦正式当选开放原子人形机器人开源社区的工委会主席。这个开源社区由开放原子国际开源基金会孵化运营，旨在根植中国、面向全球，打造开放协同、可持续的人形机器人生态，推动人形机器人开源成为产业跃迁的通用基础设施。 作为智元联席总裁、中央研发部总裁和交互业务体系总裁，熊彦长期深耕ICT产品研发与AI技术创新，曾主导多项前沿技术布局 ...",
-     "summary_original": "",
-     "source": "cj.sina.com.cn",
-     "via_kind": "bing",
-     "via": "",
-     "url": "https://cj.sina.com.cn/articles/view/7970646642/1db166a7200101lyqs",
-     "published": "2026-12-20T00:35:00+08:00",
-     "lang": "zh",
-     "companies": [
-      "智元 AgiBot"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "标题命中：人形机器人、人形、机器人",
-       "产业相关：机器人、人形",
-       "环节：本体与整机"
-      ],
-      "flags": [
-       "汽车/数据中心"
-      ],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 2
-     },
-     "id": "e8a42dca5c67",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "cj.sina.com.cn",
-        "url": "https://cj.sina.com.cn/articles/view/7970646642/1db166a7200101lyqs",
-        "published": "2026-12-20T00:35:00+08:00",
-        "host": "cj.sina.com.cn"
-       }
-      ]
-     }
-    },
-    {
-     "board": "bigtech",
-     "title": "零部件排序完成率 98%，但还是干得太慢",
-     "title_original": "零部件排序完成率 98%，但还是干得太慢",
-     "summary": "12 月 17 日消息，当地时间 12 月 16 日，波士顿动力（Boston Dynamics）公布人形机器人 Atlas 在美国佐治亚州现代汽车集团 Metaplant America（HMGMA）工厂完成为期一周的概念验证（POC）测试， 零部件排序任务端到端完成率达到 98%，人工干预率为 9.5%据官方公布信息，测试在 HMGMA 园区内的机器人元工厂应用中心（RMAC）进行，场地模拟真 ...",
-     "summary_original": "12 月 17 日消息，当地时间 12 月 16 日，波士顿动力（Boston Dynamics）公布人形机器人 Atlas 在美国佐治亚州现代汽车集团 Metaplant America（HMGMA）工厂完成为期一周的概念验证（POC）测试， 零部件排序任务端到端完成率达到 98%，人工干预率为 9.5%据官方公布信息，测试在 HMGMA 园区内的机器人元工厂应用中心（RMAC）进行，场地模拟真 ...",
-     "source": "sohu.com",
-     "via_kind": "bing",
-     "via": "",
-     "url": "https://www.sohu.com/a/1116817864_211762",
-     "published": "2026-12-19T01:05:00+08:00",
-     "lang": "en",
-     "companies": [
-      "Boston Dynamics"
-     ],
-     "segment": "本体与整机",
-     "relevance": {
-      "score": 6,
-      "why": [
-       "大厂 + 汽车/数据中心产业场景：机器人、人形、工厂",
-       "摘要命中：人形机器人、人形、机器人",
-       "环节：本体与整机"
-      ],
-      "flags": [],
-      "segment": "本体与整机"
-     },
-     "is_placeholder": false,
-     "priority": {
-      "rank": 4,
-      "label": "产业链/其他",
-      "short": "产业链",
-      "tier": 2
-     },
-     "id": "74e474eb5ea2",
-     "verify": {
-      "level": "single",
-      "count": 1,
-      "sources": [
-       {
-        "name": "sohu.com",
-        "url": "https://www.sohu.com/a/1116817864_211762",
-        "published": "2026-12-19T01:05:00+08:00",
-        "host": "sohu.com"
-       }
-      ]
-     }
     }
    ],
    "ok_sources": 39,
@@ -7479,7 +7386,7 @@
    "kind": "direct",
    "url": "https://www.ithome.com/rss/",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "raw": 60,
    "error": ""
   },
@@ -7512,7 +7419,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E9%93%BE&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -7523,7 +7430,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 11,
    "raw": 12,
    "error": ""
   },
@@ -7534,7 +7441,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%BC%98%E5%BF%85%E9%80%89%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "raw": 12,
    "error": ""
   },
@@ -7556,8 +7463,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E9%87%8F%E4%BA%A7&format=rss",
    "status": "ok",
-   "count": 5,
-   "raw": 11,
+   "count": 9,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7567,7 +7474,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%A4%96%E9%AA%A8%E9%AA%BC%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 6,
    "raw": 12,
    "error": ""
   },
@@ -7611,8 +7518,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=humanoid%20robot&format=rss",
    "status": "ok",
-   "count": 5,
-   "raw": 8,
+   "count": 8,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7622,8 +7529,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Figure%20AI%20humanoid%20robot&format=rss",
    "status": "ok",
-   "count": 7,
-   "raw": 10,
+   "count": 5,
+   "raw": 6,
    "error": ""
   },
   {
@@ -7644,7 +7551,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=robotics%20startup%20funding&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -7667,7 +7574,7 @@
    "url": "https://www.bing.com/news/search?q=Atlas%20robot%20Boston%20Dynamics&format=rss",
    "status": "ok",
    "count": 5,
-   "raw": 11,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7721,7 +7628,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -7732,8 +7639,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
-   "count": 8,
-   "raw": 11,
+   "count": 6,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7743,7 +7650,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20robotics&format=rss",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "raw": 12,
    "error": ""
   },
@@ -7755,7 +7662,7 @@
    "url": "https://www.bing.com/news/search?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
    "count": 7,
-   "raw": 10,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7765,8 +7672,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E7%89%B9%E6%96%AF%E6%8B%89%20Optimus%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 0,
-   "raw": 1,
+   "count": 6,
+   "raw": 9,
    "error": ""
   },
   {
@@ -7798,7 +7705,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=OpenAI%20Figure%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 5,
    "raw": 12,
    "error": ""
   },
@@ -7809,8 +7716,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=NVIDIA%20Isaac%20GR00T%20humanoid&format=rss",
    "status": "ok",
-   "count": 8,
-   "raw": 9,
+   "count": 2,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7820,7 +7727,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20Unitree&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -7842,8 +7749,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%20AgiBot&format=rss",
    "status": "ok",
-   "count": 8,
-   "raw": 12,
+   "count": 5,
+   "raw": 11,
    "error": ""
   },
   {
@@ -7854,7 +7761,7 @@
    "url": "https://www.bing.com/news/search?q=Figure%20AI%20humanoid&format=rss",
    "status": "ok",
    "count": 0,
-   "raw": 5,
+   "raw": 9,
    "error": ""
   },
   {
@@ -7865,7 +7772,7 @@
    "url": "https://www.bing.com/news/search?q=Boston%20Dynamics%20Atlas&format=rss",
    "status": "ok",
    "count": 4,
-   "raw": 11,
+   "raw": 12,
    "error": ""
   },
   {
@@ -7875,7 +7782,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Agility%20Robotics%20Digit&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 11,
    "raw": 12,
    "error": ""
   },
@@ -7886,8 +7793,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=1X%20Technologies%20humanoid%20NEO&format=rss",
    "status": "ok",
-   "count": 3,
-   "raw": 5,
+   "count": 4,
+   "raw": 6,
    "error": ""
   },
   {
@@ -7897,8 +7804,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Physical%20Intelligence%20robot&format=rss",
    "status": "ok",
-   "count": 2,
-   "raw": 8,
+   "count": 3,
+   "raw": 9,
    "error": ""
   },
   {
@@ -8007,7 +7914,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E6%94%BF%E7%AD%96&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 5,
    "raw": 12,
    "error": ""
   },
@@ -8030,7 +7937,7 @@
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%AE%A2%E5%8D%95%20%E4%BA%A4%E4%BB%98&format=rss",
    "status": "ok",
    "count": 10,
-   "raw": 12,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8040,7 +7947,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%A1%8C%E4%B8%9A%20%E7%A0%94%E6%8A%A5&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 5,
    "raw": 11,
    "error": ""
   },
@@ -8051,7 +7958,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -8062,7 +7969,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A%E8%81%94%E7%9B%9F&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -8073,8 +7980,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20%E8%9E%8D%E8%B5%84&format=rss",
    "status": "ok",
-   "count": 8,
-   "raw": 10,
+   "count": 6,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8161,8 +8068,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=humanoid%20robot%20funding%20deployment&format=rss",
    "status": "ok",
-   "count": 7,
-   "raw": 11,
+   "count": 5,
+   "raw": 10,
    "error": ""
   },
   {
@@ -8196,7 +8103,7 @@
    "status": "fail",
    "count": 0,
    "raw": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "metaai",
@@ -8260,7 +8167,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%E4%B8%8A%E5%B8%82&format=rss",
    "status": "ok",
-   "count": 11,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -8272,7 +8179,7 @@
    "url": "https://www.bing.com/news/search?q=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E9%87%8F%E4%BA%A7&format=rss",
    "status": "ok",
    "count": 6,
-   "raw": 10,
+   "raw": 9,
    "error": ""
   },
   {
@@ -8282,8 +8189,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E7%89%B9%E6%96%AF%E6%8B%89%20Optimus%20%E9%87%8F%E4%BA%A7&format=rss",
    "status": "ok",
-   "count": 2,
-   "raw": 6,
+   "count": 3,
+   "raw": 8,
    "error": ""
   },
   {
@@ -8293,8 +8200,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=Figure%2003%20humanoid&format=rss",
    "status": "ok",
-   "count": 1,
-   "raw": 9,
+   "count": 2,
+   "raw": 10,
    "error": ""
   },
   {
@@ -8316,7 +8223,7 @@
    "url": "https://www.bing.com/news/search?q=site%3Acls.cn%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
    "count": 8,
-   "raw": 12,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8326,8 +8233,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Astcn.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
-   "raw": 12,
+   "count": 3,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8337,8 +8244,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Ayicai.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 9,
-   "raw": 12,
+   "count": 8,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8359,7 +8266,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aeeo.com.cn%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 6,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -8381,7 +8288,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Ahuxiu.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 5,
+   "count": 4,
    "raw": 11,
    "error": ""
   },
@@ -8403,8 +8310,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aqbitai.com%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
-   "count": 3,
-   "raw": 10,
+   "count": 5,
+   "raw": 9,
    "error": ""
   },
   {
@@ -8414,7 +8321,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Ajiemian.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 10,
+   "count": 9,
    "raw": 12,
    "error": ""
   },
@@ -8425,8 +8332,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aithome.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 11,
-   "raw": 12,
+   "count": 9,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8448,7 +8355,7 @@
    "url": "https://www.bing.com/news/search?q=site%3Azhidx.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
    "count": 9,
-   "raw": 12,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8469,8 +8376,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aleiphone.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 6,
-   "raw": 10,
+   "count": 8,
+   "raw": 12,
    "error": ""
   },
   {
@@ -8491,7 +8398,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Aifanr.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "raw": 11,
    "error": ""
   },
@@ -8502,7 +8409,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Agongkong.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 8,
    "raw": 12,
    "error": ""
   },
@@ -8513,7 +8420,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Afinance.sina.com.cn%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 3,
    "raw": 12,
    "error": ""
   },
@@ -8535,8 +8442,8 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3A163.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 8,
-   "raw": 11,
+   "count": 7,
+   "raw": 10,
    "error": ""
   },
   {
@@ -8557,7 +8464,7 @@
    "kind": "bing_site",
    "url": "https://www.bing.com/news/search?q=site%3Asohu.com%20%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 7,
+   "count": 10,
    "raw": 12,
    "error": ""
   },
@@ -8590,8 +8497,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%B8%96%E7%95%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%A4%A7%E4%BC%9A%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 3,
-   "raw": 9,
+   "count": 7,
+   "raw": 12,
    "error": ""
   },
   {
@@ -8601,7 +8508,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD&format=rss",
    "status": "ok",
-   "count": 9,
+   "count": 5,
    "raw": 12,
    "error": ""
   },
@@ -8612,8 +8519,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=%E9%AB%98%E5%B7%A5%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA&format=rss",
    "status": "ok",
-   "count": 6,
-   "raw": 12,
+   "count": 3,
+   "raw": 11,
    "error": ""
   },
   {
@@ -8645,7 +8552,7 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=site%3Atechxplore.com%20robotics&format=rss",
    "status": "ok",
-   "count": 8,
+   "count": 7,
    "raw": 12,
    "error": ""
   },
@@ -8678,8 +8585,8 @@
    "kind": "bing",
    "url": "https://www.bing.com/news/search?q=embodied%20AI%20robot%20foundation%20model&format=rss",
    "status": "ok",
-   "count": 7,
-   "raw": 11,
+   "count": 5,
+   "raw": 9,
    "error": ""
   },
   {
@@ -8809,10 +8716,10 @@
    "board": "domestic",
    "kind": "reprint",
    "url": "https://www.cnbeta.com.tw/backend.php",
-   "status": "ok",
-   "count": 1,
-   "raw": 150,
-   "error": ""
+   "status": "fail",
+   "count": 0,
+   "raw": 0,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "id": "technews",
@@ -8876,7 +8783,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 65,
+   "count": 68,
    "raw": 100,
    "error": ""
   },
@@ -8887,7 +8794,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 74,
+   "count": 71,
    "raw": 100,
    "error": ""
   },
@@ -8898,8 +8805,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E5%AE%87%E6%A0%91%20OR%20%E6%99%BA%E5%85%83%20OR%20%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%20OR%20%E4%BC%98%E5%BF%85%E9%80%89%20OR%20%E5%82%85%E5%88%A9%E5%8F%B6%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 20,
-   "raw": 36,
+   "count": 21,
+   "raw": 37,
    "error": ""
   },
   {
@@ -8931,7 +8838,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=site%3Acls.cn%20%28%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%29%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 48,
+   "count": 42,
    "raw": 100,
    "error": ""
   },
@@ -8964,7 +8871,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%22embodied%20AI%22%20OR%20%22dexterous%20hand%22%20robot%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 10,
+   "count": 11,
    "raw": 17,
    "error": ""
   },
@@ -8987,7 +8894,7 @@
    "url": "https://news.google.com/rss/search?q=%28%22Boston%20Dynamics%22%20OR%20%22NVIDIA%20Isaac%22%20OR%20%22GR00T%22%20OR%20%22DeepMind%22%29%20robot%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
    "count": 46,
-   "raw": 55,
+   "raw": 56,
    "error": ""
   },
   {
@@ -9008,7 +8915,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E9%87%8F%E5%AD%90%E4%BD%8D%22%20OR%20%22%E6%9C%BA%E5%99%A8%E4%B9%8B%E5%BF%83%22%20OR%20%22%E6%99%BA%E4%B8%9C%E8%A5%BF%22%20OR%20%22%E9%9B%B7%E5%B3%B0%E7%BD%91%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E7%81%B5%E5%B7%A7%E6%89%8B%20OR%20%E5%AE%87%E6%A0%91%20OR%20%E6%99%BA%E5%85%83%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 7,
+   "count": 6,
    "raw": 16,
    "error": ""
   },
@@ -9020,7 +8927,7 @@
    "url": "https://news.google.com/rss/search?q=%28%22%E8%B4%A2%E8%81%94%E7%A4%BE%22%20OR%20%22%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F%22%20OR%20%22%E8%AF%81%E5%88%B8%E6%97%B6%E6%8A%A5%22%20OR%20%22%E6%AF%8F%E6%97%A5%E7%BB%8F%E6%B5%8E%E6%96%B0%E9%97%BB%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%87%8F%E4%BA%A7%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%A2%E5%8D%95%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 4,
-   "raw": 33,
+   "raw": 34,
    "error": ""
   },
   {
@@ -9030,7 +8937,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%22%20OR%20%22%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E4%BC%98%E5%BF%85%E9%80%89%22%20OR%20%22%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8%22%20OR%20%22%E5%82%85%E5%88%A9%E5%8F%B6%22%20OR%20%22%E4%BC%97%E6%93%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E4%B9%90%E8%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%22%20OR%20%22%E6%98%9F%E5%8A%A8%E7%BA%AA%E5%85%83%22%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 63,
+   "count": 62,
    "raw": 100,
    "error": ""
   },
@@ -9042,7 +8949,7 @@
    "url": "https://news.google.com/rss/search?q=%28%E7%81%B5%E5%B7%A7%E6%89%8B%20OR%20%E8%85%B1%E7%BB%B3%20OR%20%E7%A9%BA%E5%BF%83%E6%9D%AF%E7%94%B5%E6%9C%BA%20OR%20%E6%97%A0%E6%A1%86%E5%8A%9B%E7%9F%A9%E7%94%B5%E6%9C%BA%20OR%20%E7%BA%BF%E6%80%A7%E6%89%A7%E8%A1%8C%E5%99%A8%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 22,
-   "raw": 34,
+   "raw": 35,
    "error": ""
   },
   {
@@ -9052,7 +8959,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E8%B0%90%E6%B3%A2%E5%87%8F%E9%80%9F%E5%99%A8%20OR%20%E8%A1%8C%E6%98%9F%E6%BB%9A%E6%9F%B1%E4%B8%9D%E6%9D%A0%20OR%20%E7%BB%BF%E7%9A%84%E8%B0%90%E6%B3%A2%20OR%20%E5%8F%8C%E7%8E%AF%E4%BC%A0%E5%8A%A8%20OR%20%E5%8C%97%E7%89%B9%E7%A7%91%E6%8A%80%20OR%20%E8%B4%9D%E6%96%AF%E7%89%B9%20OR%20%E4%BA%94%E6%B4%B2%E6%96%B0%E6%98%A5%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 13,
+   "count": 14,
    "raw": 38,
    "error": ""
   },
@@ -9063,7 +8970,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E5%85%AD%E7%BB%B4%E5%8A%9B%E4%BC%A0%E6%84%9F%E5%99%A8%20OR%20%E8%A7%A6%E8%A7%89%E4%BC%A0%E6%84%9F%E5%99%A8%20OR%20%E7%94%B5%E5%AD%90%E7%9A%AE%E8%82%A4%20OR%20%E6%9F%AF%E5%8A%9B%E4%BC%A0%E6%84%9F%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%8A%AF%E7%89%87%20OR%20%E6%BF%80%E5%85%89%E9%9B%B7%E8%BE%BE%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 20,
+   "count": 21,
    "raw": 44,
    "error": ""
   },
@@ -9085,7 +8992,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E9%80%90%E9%99%85%E5%8A%A8%E5%8A%9B%20OR%20%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20OR%20%E5%AE%83%E7%9F%B3%E6%99%BA%E8%88%AA%20OR%20%E6%9D%BE%E5%BB%B6%E5%8A%A8%E5%8A%9B%20OR%20%E7%81%B5%E5%BF%83%E5%B7%A7%E6%89%8B%20OR%20%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E6%99%BA%E5%B9%B3%E6%96%B9%20OR%20%E5%8A%A0%E9%80%9F%E8%BF%9B%E5%8C%96%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 17,
+   "count": 18,
    "raw": 38,
    "error": ""
   },
@@ -9096,8 +9003,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E4%B8%89%E8%8A%B1%E6%99%BA%E6%8E%A7%20OR%20%E6%8B%93%E6%99%AE%E9%9B%86%E5%9B%A2%20OR%20%E9%B8%A3%E5%BF%97%E7%94%B5%E5%99%A8%20OR%20%E6%B1%87%E5%B7%9D%E6%8A%80%E6%9C%AF%20OR%20%E5%85%86%E5%A8%81%E6%9C%BA%E7%94%B5%20OR%20%E8%93%9D%E6%80%9D%E7%A7%91%E6%8A%80%20OR%20%E5%9F%83%E6%96%AF%E9%A1%BF%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 10,
-   "raw": 29,
+   "count": 13,
+   "raw": 30,
    "error": ""
   },
   {
@@ -9107,7 +9014,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28VLA%20%E6%A8%A1%E5%9E%8B%20OR%20%E5%85%B7%E8%BA%AB%E5%A4%A7%E6%A8%A1%E5%9E%8B%20OR%20%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%20OR%20%E7%A9%BA%E9%97%B4%E6%99%BA%E8%83%BD%29%20%E6%9C%BA%E5%99%A8%E4%BA%BA%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 16,
+   "count": 15,
    "raw": 35,
    "error": ""
   },
@@ -9119,7 +9026,7 @@
    "url": "https://news.google.com/rss/search?q=%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E8%BF%9B%E5%8E%82%20OR%20%E4%BA%A7%E7%BA%BF%20%E9%83%A8%E7%BD%B2%20OR%20%E6%89%B9%E9%87%8F%E4%BA%A4%E4%BB%98%20OR%20%E4%B8%87%E5%8F%B0%E9%87%8F%E4%BA%A7%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 12,
-   "raw": 32,
+   "raw": 31,
    "error": ""
   },
   {
@@ -9151,7 +9058,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Figure%20AI%22%20OR%20%221X%20Technologies%22%20OR%20%22Agility%20Robotics%22%20OR%20%22Apptronik%22%20OR%20%22Sanctuary%20AI%22%29%20humanoid%20robot%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 21,
+   "count": 23,
    "raw": 35,
    "error": ""
   },
@@ -9163,7 +9070,7 @@
    "url": "https://news.google.com/rss/search?q=%28%22Physical%20Intelligence%22%20OR%20%22Skild%20AI%22%20OR%20%22NVIDIA%20GR00T%22%20OR%20%22Gemini%20Robotics%22%29%20robot%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
    "count": 29,
-   "raw": 50,
+   "raw": 51,
    "error": ""
   },
   {
@@ -9173,8 +9080,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28robotics%20startup%20raises%20OR%20humanoid%20robot%20funding%20OR%20robotics%20acquisition%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 38,
-   "raw": 68,
+   "count": 34,
+   "raw": 64,
    "error": ""
   },
   {
@@ -9207,7 +9114,7 @@
    "url": "https://news.google.com/rss/search?q=%28%22%E5%9B%BD%E8%81%94%E6%B0%91%E7%94%9F%22%20OR%20%22%E5%9B%BD%E8%81%94%E6%B0%91%E7%94%9F%E8%AF%81%E5%88%B8%22%20OR%20%22%E6%B1%BD%E8%BD%A6%E7%90%B0%E7%A9%B6%22%29%20%28%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E7%81%B5%E5%B7%A7%E6%89%8B%20OR%20%E4%B8%9D%E6%9D%A0%29%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 4,
-   "raw": 18,
+   "raw": 17,
    "error": ""
   },
   {
@@ -9217,7 +9124,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%20OR%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%87%8F%E4%BA%A7%29%20%28%E5%8F%91%E5%B8%83%20OR%20%E7%AD%BE%E7%BA%A6%20OR%20%E8%9E%8D%E8%B5%84%20OR%20%E4%B8%AD%E6%A0%87%20OR%20%E5%AE%9A%E7%82%B9%20OR%20%E9%80%81%E6%A0%B7%29%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 5,
+   "count": 6,
    "raw": 39,
    "error": ""
   },
@@ -9228,7 +9135,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB%22%20OR%20%22%E7%95%8C%E9%9D%A2%E6%96%B0%E9%97%BB%22%20OR%20%22%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB%22%20OR%20%22%E9%92%9B%E5%AA%92%E4%BD%93%22%20OR%20%22%E6%99%9A%E7%82%B9LatePost%22%20OR%20%22%E8%99%8E%E5%97%85%22%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
-   "count": 10,
+   "count": 9,
    "raw": 35,
    "error": ""
   },
@@ -9251,7 +9158,7 @@
    "url": "https://news.google.com/rss/search?q=%28%E5%B7%A5%E4%BF%A1%E9%83%A8%20OR%20%E5%8F%91%E6%94%B9%E5%A7%94%20OR%20%E5%8C%97%E4%BA%AC%20OR%20%E4%B8%8A%E6%B5%B7%20OR%20%E6%B7%B1%E5%9C%B3%20OR%20%E6%B5%99%E6%B1%9F%20OR%20%E6%B1%9F%E8%8B%8F%29%20%28%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%29%20%28%E6%94%BF%E7%AD%96%20OR%20%E8%A1%A5%E8%B4%B4%20OR%20%E5%9F%BA%E9%87%91%20OR%20%E4%BA%A7%E4%B8%9A%E5%9B%AD%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "status": "ok",
    "count": 17,
-   "raw": 36,
+   "raw": 37,
    "error": ""
   },
   {
@@ -9261,7 +9168,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22humanoid%20robot%22%20OR%20%22embodied%20AI%22%20OR%20%22physical%20AI%22%29%20%28launch%20OR%20funding%20OR%20partnership%20OR%20production%20OR%20factory%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "raw": 44,
    "error": ""
   },
@@ -9272,7 +9179,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22NVIDIA%22%20OR%20%22Google%20DeepMind%22%20OR%20%22OpenAI%22%20OR%20%22Meta%22%20OR%20%22Apple%22%29%20%28%22humanoid%20robot%22%20OR%20%22robotics%22%20OR%20%22embodied%20AI%22%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 29,
+   "count": 30,
    "raw": 59,
    "error": ""
   },
@@ -9283,8 +9190,8 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22Boston%20Dynamics%22%20OR%20%22Hyundai%22%20OR%20%22SoftBank%20Robotics%22%20OR%20%22Toyota%20Research%22%20OR%20%22Honda%22%29%20%28humanoid%20OR%20robotics%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 28,
-   "raw": 79,
+   "count": 31,
+   "raw": 80,
    "error": ""
   },
   {
@@ -9294,7 +9201,7 @@
    "kind": "direct",
    "url": "https://news.google.com/rss/search?q=%28%22ABB%20Robotics%22%20OR%20%22FANUC%22%20OR%20%22KUKA%22%20OR%20%22Yaskawa%22%20OR%20%22Universal%20Robots%22%29%20%28AI%20OR%20humanoid%20OR%20embodied%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "count": 21,
+   "count": 20,
    "raw": 47,
    "error": ""
   },
@@ -9972,10 +9879,390 @@
    "count": 1,
    "raw": 2,
    "error": ""
+  },
+  {
+   "id": "wechat-wxs-3566007766",
+   "name": "公众号·奥来德",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3566007766.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3928710196",
+   "name": "公众号·Tsinghua具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3928710196.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3895201138",
+   "name": "公众号·物理AI及安全质量",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3895201138.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3709024034",
+   "name": "公众号·ABB机器人",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3709024034.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3896980002",
+   "name": "公众号·具身智能Daily",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3896980002.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3940711799",
+   "name": "公众号·仿人机器人",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3940711799.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3880506947",
+   "name": "公众号·PEMCAI具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3880506947.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3695364263",
+   "name": "公众号·物理AI之心",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3695364263.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3975819273",
+   "name": "公众号·具身智能AI",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3975819273.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3867130762",
+   "name": "公众号·EI具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3867130762.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3557702083",
+   "name": "公众号·具身智能纪元",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3557702083.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3932757557",
+   "name": "公众号·BAAI具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3932757557.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-2399995643",
+   "name": "公众号·物理AI局",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_2399995643.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3920319003",
+   "name": "公众号·Lumina具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3920319003.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3097755944",
+   "name": "公众号·机器人展",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3097755944.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3191478590",
+   "name": "公众号·物理AI智库",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3191478590.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3988666887",
+   "name": "公众号·具身智能产学研",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3988666887.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3701033084",
+   "name": "公众号·吉翼具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3701033084.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3637970878",
+   "name": "公众号·具身智能Bo",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3637970878.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3703010140",
+   "name": "公众号·天南具身公园",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3703010140.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3874757487",
+   "name": "公众号·咕泡具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3874757487.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3701405318",
+   "name": "公众号·具身智能life",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3701405318.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3936327500",
+   "name": "公众号·物理AI圈",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3936327500.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3975751293",
+   "name": "公众号·具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3975751293.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3271288218",
+   "name": "公众号·机器人人文",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3271288218.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3638986193",
+   "name": "公众号·具身智能投研",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3638986193.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3071095061",
+   "name": "公众号·CHOHO征和",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3071095061.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3011567118",
+   "name": "公众号·盖世具身智能",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3011567118.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3945330433",
+   "name": "公众号·具身智能BOT",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3945330433.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3554919211",
+   "name": "公众号·具身智能一线",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3554919211.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3565269337",
+   "name": "公众号·芯机器人",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3565269337.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3936877778",
+   "name": "公众号·具身智能之家",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3936877778.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3225488745",
+   "name": "公众号·机器人",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3225488745.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3589877770",
+   "name": "公众号·具身智能CVer",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3589877770.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3948198174",
+   "name": "公众号·机器人REVIEW",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3948198174.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3689341858",
+   "name": "公众号·物理AI丨研习社",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3689341858.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
+  },
+  {
+   "id": "wechat-wxs-3593242260",
+   "name": "公众号·具身智能视觉",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3593242260.rss",
+   "status": "empty",
+   "count": 0,
+   "raw": 1,
+   "error": "RSS 中转源近 30 天无机器人相关文章"
+  },
+  {
+   "id": "wechat-wxs-3191182806",
+   "name": "公众号·具身智能之旅",
+   "board": "wechat",
+   "url": "http://47.94.111.129:8001/feed/MP_WXS_3191182806.rss",
+   "status": "ok",
+   "count": 1,
+   "raw": 1,
+   "error": ""
   }
  ],
  "wechat": {
-  "note": "公众号收录规则：只收权威、官方且已通过微信认证的号；券商类只收录国联民生证券汽车组「汽车琰究」。新增「文章级核验」：页面未暴露认证标识、但样本文章可稳定解析的垂直号，必须配置固定链接/RSS/合集才会自动抓取，并每轮复核；纯名称不泛抓。抓取优先级：1) WeWe-RSS/RSSHub；2) 微信公开合集；3) 搜狗微信检索；4) 固定文章直链补收。失败如实记录，不用其他来源顶替。",
+  "note": "公众号白名单：共 100 个号，其中 60 个已配置单号 RSS（书架 sync_feeds.py 清单）。券商类只收「汽车琰究」；未配置固定链接/RSS 的号不按名称泛抓。",
   "accounts": [
    {
     "name": "人形机器人洞察研究",
@@ -10534,6 +10821,348 @@
     "status": "ok",
     "error": "",
     "count": 1
+   },
+   {
+    "name": "奥来德",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "Tsinghua具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "物理AI及安全质量",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "ABB机器人",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能Daily",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "仿人机器人",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "PEMCAI具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "物理AI之心",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能AI",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "EI具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能纪元",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "BAAI具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "物理AI局",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "Lumina具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "机器人展",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "物理AI智库",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "具身智能产学研",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "吉翼具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能Bo",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "天南具身公园",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "咕泡具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "具身智能life",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "物理AI圈",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "机器人人文",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能投研",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "CHOHO征和",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "盖世具身智能",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "具身智能BOT",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "具身智能一线",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "芯机器人",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能之家",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "机器人",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "具身智能CVer",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "机器人REVIEW",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "物理AI丨研习社",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
+   },
+   {
+    "name": "具身智能视觉",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "empty",
+    "error": "RSS 中转源近 30 天无机器人相关文章",
+    "count": 0
+   },
+   {
+    "name": "具身智能之旅",
+    "type": "公众号",
+    "certified": "文章级核验",
+    "reason": "书架 RSS 清单（服务器 sync_feeds.py 导出）收录，单号 RSS 可直连解析标题/发布时间/摘要，按文章级核验逐轮复核。",
+    "status": "ok",
+    "error": "",
+    "count": 1
    }
   ]
  },
@@ -10546,8 +11175,8 @@
   "max_items": 7,
   "total_found": 23,
   "rejected": [],
-  "last_attempt": "2026-12-20T19:03:51.686589+08:00",
-  "last_success": "2026-12-20T19:03:51.686589+08:00",
+  "last_attempt": "2026-12-20T19:11:52.816668+08:00",
+  "last_success": "2026-12-20T19:11:52.816668+08:00",
   "auto_discover": {
    "enabled": true,
    "status": "ok",
@@ -11029,12 +11658,12 @@
  },
  "meta": {
   "total_items": 158,
-  "translated": 76,
+  "translated": 79,
   "bigtech_filter": {
-   "bt_raw": 922,
-   "bt_dropped": 386,
-   "bt_demoted": 94,
-   "rel_dropped": 68
+   "bt_raw": 929,
+   "bt_dropped": 385,
+   "bt_demoted": 102,
+   "rel_dropped": 69
   },
   "verify": {
    "cross": 2,
@@ -11042,18 +11671,18 @@
   },
   "note": "数据来自公开 RSS、按站点限定的定向检索与公众号白名单；每条含来源与原文链接。日报统计窗口为近 3 天，当日条目置顶。抓取失败的源见 source_report。",
   "timing": {
-   "通道并发抓取（173 个）": 13.2,
+   "通道并发抓取（173 个）": 14.6,
    "Bing 非RSS检测 + GoogleNews 兜底（0 个）": 0.0,
-   "解析 + 相关性闸门": 3.4,
-   "公众号白名单（62 个）": 10.8,
-   "公众号文章栏（汽车琰究）": 27.2,
+   "解析 + 相关性闸门": 5.3,
+   "公众号白名单（100 个）": 16.8,
+   "公众号文章栏（汽车琰究）": 22.2,
    "自定义直链文章": 0.0,
-   "公司/优先级/板块筛选（候选 1478 条）": 0.4,
-   "补全缺失摘要": 3.2,
-   "翻译英文条目": 28.7,
-   "翻译后去重 + 信息核对": 0.2,
+   "公司/优先级/板块筛选（候选 1486 条）": 0.6,
+   "补全缺失摘要": 2.3,
+   "翻译英文条目": 13.2,
+   "翻译后去重 + 信息核对": 0.4,
    "同事件合并": 0.1,
-   "日报生成（规则式/沿用）": 0.1
+   "日报生成（规则式/沿用）": 0.2
   }
  }
 }
