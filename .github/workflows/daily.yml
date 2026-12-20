@@ -39,7 +39,7 @@ jobs:
           WEWE_RSS_BASE_URL: ${{ vars.WEWE_RSS_BASE_URL || secrets.WEWE_RSS_BASE_URL }}
         # --daily 内部会重新执行一次完整抓取（网页/检索、公众号白名单、
         # 汽车琰究文章栏），因此即使 8:50 那轮延迟或未完成，也不会用旧数据。
-        # 板块条数上限统一由 config.json 的 max 决定（当前 200），这里不再传 --max。
+        # 板块条数上限统一由 config.json 的 max 决定（当前 400），这里不再传 --max。
         run: python fetch_news.py --daily --per-source 16
 
       - name: 校验本轮数据新鲜度
