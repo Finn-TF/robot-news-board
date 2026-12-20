@@ -40,7 +40,7 @@ jobs:
           WEWE_RSS_BASE_URL: ${{ vars.WEWE_RSS_BASE_URL || secrets.WEWE_RSS_BASE_URL }}
         # 周日前一天的数据可能来自常规抓取而非正式日报；这里补跑一次正式日报，
         # 保证周日这一期 top_news / 主线 / 上市公司字段齐全，周报内容完整。
-        run: python fetch_news.py --daily --max 60 --per-source 16
+        run: python fetch_news.py --daily --per-source 16
 
       - name: 生成科技风每周画报（5 张）
         # --weekly 只汇总 archive/ 中当前自然周（周一至周日），不生成每日海报。

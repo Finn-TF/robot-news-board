@@ -39,7 +39,8 @@ jobs:
           WEWE_RSS_BASE_URL: ${{ vars.WEWE_RSS_BASE_URL || secrets.WEWE_RSS_BASE_URL }}
         # --daily 内部会重新执行一次完整抓取（网页/检索、公众号白名单、
         # 汽车琰究文章栏），因此即使 8:50 那轮延迟或未完成，也不会用旧数据。
-        run: python fetch_news.py --daily --max 60 --per-source 16
+        # 板块条数上限统一由 config.json 的 max 决定（当前 200），这里不再传 --max。
+        run: python fetch_news.py --daily --per-source 16
 
       - name: 校验本轮数据新鲜度
         run: |
@@ -64,6 +65,61 @@ jobs:
             echo "日报无变化，跳过提交"
           else
             git commit -m "chore: 机器人产业日报（$(date -u +'%Y-%m-%d') UTC）"
+            git push
+          fi
+
+      # 周报兜底：weekly.yml 的周日 17:00 定时在 GitHub 侧会被延迟甚至丢触发
+      # （实测同日 daily 延迟近 5 小时、fetch 的 30 分钟触发大量丢失），
+      # 所以每天日报归档后检查当周画报，缺就补生成，避免整周没画报。
+      # 周区间与 make_posters.py --weekly 一致：以最近一个已结束的周日为 end。
+      - name: 检查当周画报是否齐全
+        id: wk
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+
+          CST = timezone(timedelta(hours=8))
+          ref = datetime.now(CST).date()
+          end = ref - timedelta(days=(ref.weekday() + 1) % 7)
+          iso = end.isocalendar()
+          key = f"{iso[0]}-W{iso[1]:02d}"
+          need = ["01-cover.png", "02-companies.png", "03-technology.png",
+                  "04-policy.png", "05-market.png"]
+          d = os.path.join("posters", "weekly", key)
+          have = [f for f in need if os.path.isfile(os.path.join(d, f))]
+          latest = ""
+          try:
+              latest = json.load(open("posters/manifest.json", encoding="utf-8")).get("latest_weekly") or ""
+          except Exception:  # noqa: BLE001
+              pass
+          missing = len(have) < len(need) or latest != key
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write("key=" + key + "\n")
+              fh.write("missing=" + ("true" if missing else "false") + "\n")
+          print("当周画报 %s（%s — %s）：%d/5 页，manifest 最新 %s，%s"
+                % (key, end - timedelta(days=6), end, len(have), latest or "（空）",
+                   "需要补生成" if missing else "无需补生成"))
+          PY
+
+      - name: 安装画报依赖
+        if: steps.wk.outputs.missing == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          python -m pip install --upgrade Pillow
+
+      - name: 补生成当周画报并提交
+        if: steps.wk.outputs.missing == 'true'
+        run: |
+          python make_posters.py --weekly
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posters
+          if git diff --cached --quiet; then
+            echo "画报无变化，跳过提交"
+          else
+            git commit -m "chore: 补齐当周画报（${{ steps.wk.outputs.key }}）"
             git push
           fi
 
