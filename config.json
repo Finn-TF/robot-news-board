@@ -1,7 +1,7 @@
 {
   "interval_minutes": 30,
   "retries": 2,
-  "max": 200,
+  "max": 400,
   "per_source": 16,
   "translate": true,
   "llm": {
