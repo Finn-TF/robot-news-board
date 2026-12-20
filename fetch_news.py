@@ -14,7 +14,7 @@
 用法：
     python fetch_news.py                 # 抓取 + 翻译英文条目 + 写入 data.json / data.js
     python fetch_news.py --no-translate  # 不调用翻译，英文摘要保留原文
-    python fetch_news.py --max 60        # 每个板块最多保留条数
+    python fetch_news.py --max 200       # 每个板块最多保留条数
 """
 
 import argparse
@@ -3784,7 +3784,7 @@ def translate_records(records, verbose=True, budget=180):
 
 def load_config():
     """读取 config.json；缺失或损坏时回落到默认值，不让进程因此退出。"""
-    cfg = {"interval_minutes": 60, "retries": 1, "max": 60,
+    cfg = {"interval_minutes": 60, "retries": 1, "max": 200,
            "per_source": 16, "translate": True,
            "llm": {"enabled": False, "provider": "deepseek",
                    "model": "deepseek-chat",
@@ -4045,7 +4045,8 @@ def run_round(args, cfg, daily=False):
     daily=True：每日 9:00 的正式日报任务，允许调用 DeepSeek 并强制归档当日一期；
     daily=False：每 30 分钟的常规抓取，只更新列表与规则式日报，不调用大模型。
     """
-    max_items = args.max or int(cfg.get("max", 60))
+    # 板块条数上限以 config.json 的 max 为准；--max 仅保留兼容，只能抬高、不再压低
+    max_items = max(int(cfg.get("max", 200)), int(args.max or 0))
     per_source = args.per_source or int(cfg.get("per_source", 16))
     do_translate = (not args.no_translate) and bool(cfg.get("translate", True))
     reset_timing()
