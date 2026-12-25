@@ -1641,12 +1641,6 @@ def priority_info(rec):
     return {"rank": 4, "label": "产业链/其他", "short": "产业链", "tier": tier}
 
 
-def priority_sort_key(rec):
-    """先按 ①大厂 ②本体 ③政策 ④其他，再按官方 > 权威媒体 > 自媒体。"""
-    p = rec.get("priority") or priority_info(rec)
-    return (p.get("rank") or 4, p.get("tier", 2))
-
-
 def fresh_hours(published, now):
     """条目距本轮抓取时间的时长（小时）；时间解析失败按最旧处理。"""
     try:
@@ -4038,8 +4032,11 @@ def merge_board_events(items):
                                   default=rep.get("published") or "")
         merged["priority"] = priority_info(merged)
         out.append(merged)
+    # 列表排序：严格按发布时间从新到旧；无时间的沉到末尾（不丢条目）；
+    # 同时间戳用「标题|链接」定序，保证每次抓取顺序稳定不抖动。
+    out.sort(key=lambda r: (r.get("title") or "") + "|" + (r.get("url") or ""))
     out.sort(key=lambda r: r.get("published") or "", reverse=True)
-    out.sort(key=priority_sort_key)
+    out.sort(key=lambda r: 0 if (r.get("published") or "") else 1)
     return out
 
 

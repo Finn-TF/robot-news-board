@@ -301,11 +301,12 @@ function currentList(){
     if(!q) return true;
     return ((it.title||"")+" "+(it.summary||"")+" "+(it.source||"")).toLowerCase().indexOf(q)>=0;
   }).sort(function(a,b){
-    var pa=(a.priority&&a.priority.rank)||4, pb=(b.priority&&b.priority.rank)||4;
-    if(pa!==pb) return pa-pb;
-    var ta=(a.priority&&a.priority.tier!=null)?a.priority.tier:2, tb=(b.priority&&b.priority.tier!=null)?b.priority.tier:2;
-    if(ta!==tb) return ta-tb;
-    return String(b.published||"").localeCompare(String(a.published||""));
+    // 严格按发布时间倒序；缺时间的沉到末尾；同时间用标题/链接定序，避免每次刷新顺序抖动
+    var pa=a.published||"", pb=b.published||"";
+    if(!pa && pb) return 1;
+    if(pa && !pb) return -1;
+    if(pa!==pb) return pb.localeCompare(pa);
+    return ((a.title||"")+"|"+(a.url||"")).localeCompare((b.title||"")+"|"+(b.url||""));
   });
 }
 function fmt(iso){
