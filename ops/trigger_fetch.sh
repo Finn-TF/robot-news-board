@@ -25,6 +25,17 @@ MAX_PER_DAY="${MAX_PER_DAY:-44}"      # 30 分钟一次约 48 次/天，留一�
 DRY_RUN="${DRY_RUN:-0}"               # 1 = 只判断不真正触发
 
 mkdir -p "$LOG_DIR" "$STATE_DIR" 2>/dev/null || true
+# /var/log、/var/lib 通常要 root 才能建；若当前用户不可写，自动退回 $HOME/we-mp-rss，
+# 避免日志/计数静默丢失（此时需在脚本里或 crontab 里保持一致路径）
+if ! ( : >> "$LOG_FILE" ) 2>/dev/null; then
+  LOG_DIR="$HOME/we-mp-rss"; LOG_FILE="$LOG_DIR/trigger_fetch.log"
+  mkdir -p "$LOG_DIR" 2>/dev/null || true
+fi
+if ! ( : >> "$COUNT_FILE" ) 2>/dev/null; then
+  STATE_DIR="$HOME/we-mp-rss"; COUNT_FILE="$STATE_DIR/trigger_count"
+  LOCK_FILE="$STATE_DIR/trigger_fetch.lock"
+  mkdir -p "$STATE_DIR" 2>/dev/null || true
+fi
 
 log() { echo "$(date '+%F %T') $*" >> "$LOG_FILE"; }
 
@@ -90,10 +101,21 @@ REST="${PARSED#*|}"
 LAST_EVENT="${REST%%|*}"
 LAST_AT="${REST#*|}"
 
+ERR_MSG=$(printf '%s' "$RUNS_JSON" | tr '\n' ' ' | cut -c1-200)
+
 case "$LAST_STATUS" in
   PARSE_ERROR|"")
-    log "ERROR 解析运行状态失败：${RUNS_JSON:0:200}"
+    log "ERROR 解析运行状态失败：$ERR_MSG"
     exit 3
+    ;;
+  "-")
+    # 正常返回里 workflow_runs 为空数组时是 "-"；但 token 无效/无权限时是带 message 的错误体
+    case "$RUNS_JSON" in
+      *'"message"'*)
+        log "ERROR 查询运行状态被拒（token 无效或无权限）：$ERR_MSG"
+        exit 3
+        ;;
+    esac
     ;;
   queued|in_progress|pending|waiting|requested)
     log "SKIP 已有运行中任务（status=$LAST_STATUS event=$LAST_EVENT at=$LAST_AT）"
