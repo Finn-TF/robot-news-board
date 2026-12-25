@@ -1,9 +1,12 @@
 name: 定时抓取并发布
 
-# 每 30 分钟抓取一次（cron 用 UTC；*/30 对每个整点和半点都触发）
+# 触发方式：只保留 workflow_dispatch，由外部定时器（服务器 cron :05/:35）调用 API 触发。
+# 原 */30 schedule 已关闭：GitHub 调度会把它拉长到 4–9 小时，且与外部触发并发时
+# 会在「提交数据变更」步骤撞 git push（fetch first）。
+# 数据兜底仍由 daily（每天 08:00 UTC 前后）与 morning 的 schedule 负责。
 on:
-  schedule:
-    - cron: "*/30 * * * *"
+  # schedule:
+  #   - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
